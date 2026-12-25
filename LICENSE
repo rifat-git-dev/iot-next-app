@@ -1,0 +1,48 @@
+IoT NEXT
+Copyright (c) 2026 Md Shahriar Rifat. All rights reserved.
+
+This is not open-source software. The code, the design, the texts, the
+pictures, the name IoT NEXT and its logo belong to the copyright holder.
+Being able to see them does not give you any right to use them.
+
+1. What you may do
+   You may install and run the official releases of IoT NEXT, free of charge,
+   for learning, teaching and your own projects.
+
+2. What you may not do without written permission from the copyright holder
+   a. copy, publish, share, rent or sell IoT NEXT or any part of it;
+   b. change it, translate it into another program, or build something new
+      from its code, design or content;
+   c. use its code, design or content in another product, school work,
+      dataset or service, or present it as your own;
+   d. take the released apps apart to get at the source code, except where the
+      law gives you that right no matter what a licence says;
+   e. remove or change this notice, or use the name or the logo.
+
+3. What you make is yours
+   Programs, wiring and projects that you create with IoT NEXT belong to you.
+   Example and generated code that ends up in your project may be used,
+   changed and shared as part of that project.
+
+4. Websites that host the code
+   If this code is on a site such as GitHub, the terms of that site may let
+   its users view it and make a copy inside that site. Nothing beyond that is
+   allowed.
+
+5. Parts made by others
+   Open-source libraries inside IoT NEXT keep their own licences. They are
+   listed in THIRD-PARTY.md, and nothing here limits the rights those
+   licences give you.
+
+6. No promise and no liability
+   IoT NEXT comes as it is, without any warranty. As far as the law allows,
+   the copyright holder is not liable for damage that comes from using it.
+   It is a learning tool. Do not rely on it where a fault could hurt a person
+   or damage property.
+
+7. Ending
+   Your permission ends by itself if you break these terms. Then you must stop
+   using IoT NEXT and delete your copies.
+
+To ask for permission, contact the copyright holder at
+https://github.com/rifat-git-dev
