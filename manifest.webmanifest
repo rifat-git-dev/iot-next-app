@@ -1,0 +1,10 @@
+{
+  "name": "IoT NEXT", "short_name": "IoT NEXT", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "description": "Build things with Arduino, ESP32 and friends, with an assistant that works offline.",
+  "background_color": "#0b3b27", "theme_color": "#0b3b27", "categories": ["education", "developer"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

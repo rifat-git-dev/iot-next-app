@@ -1,0 +1,631 @@
+var e=`
+Close|Закрыть
+Install|Установить
+Install the app|Установить приложение
+Put it on your iPhone|Добавь на iPhone
+Put it on your iPad|Добавь на iPad
+Open this page in Safari and tap the share button|Открой эту страницу в Safari и нажми кнопку «Поделиться»
+Choose "Add to Home Screen"|Выбери «На экран „Домой“»
+Tap Add. It opens like an app and works offline.|Нажми «Добавить». Откроется как приложение и работает без интернета.
+It gets its own window and works offline.|Открывается в своём окне и работает без интернета.
+Start|Начало
+Build|Сборка
+Guide|Учебник
+Parts|Детали
+Control|Контроль
+Operate|Пульт
+Drones|Дроны
+Projects|Проекты
+Settings|Настройки
+More|Ещё
+Ask|Спросить
+Run|Запуск
+Stop|Стоп
+Undo|Отменить
+Done|Готово
+Remove|Убрать
+Delete|Удалить
+Copy|Копировать
+Copied.|Скопировано.
+Open|Открыть
+Add|Добавить
+Send|Отправить
+Next|Дальше
+Continue|Продолжить
+Change|Изменить
+Clear|Очистить
+Name|Имя
+Board|Плата
+Code|Код
+Steps|Шаги
+Blocks|Блоки
+Mission|Задание
+Messages|Сообщения
+Message|Сообщение
+Check|Проверка
+Try it|Попробовать
+Real board|Настоящая плата
+Wires|Провода
+Files|Файлы
+Tools|Инструменты
+Add a part|Добавить деталь
+Add a step|Добавить шаг
+Move up|Выше
+Move down|Ниже
+Edit as code|Править как код
+Which pin?|Какой контакт?
+How long?|Как долго?
+seconds|секунд
+days|дней
+Reset button|Кнопка сброса
+Project name|Имя проекта
+Nothing wrong found in this program.|Ошибок в этой программе не найдено.
+The bench is empty. Add a part to start.|Стол пуст. Добавь деталь, чтобы начать.
+Say what it should do. Watch it work.|Скажи, что делать. Смотри, как работает.
+What should it do?|Что она должна делать?
+Turn on a lamp when it gets dark|Включи лампу, когда темно
+Make it|Создать
+I have never done this|Я никогда этого не делал
+Ten small steps, nothing to buy.|Десять маленьких шагов, покупать ничего не нужно.
+I can write code|Я умею писать код
+C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript или блоки.
+I want to control a device|Хочу управлять прибором
+A fan, a TV, a pump, a machine nobody knows.|Вентилятор, телевизор, насос, неизвестная машина.
+Guidebook|Учебник
+Missions|Задания
+Student projects|Проекты для учёбы
+Project ideas|Идеи проектов
+Questions|Вопросы
+Start here|Начни здесь
+Continue here|Продолжи здесь
+Check my work|Проверить мою работу
+Show the answer|Показать ответ
+Hide the answer|Скрыть ответ
+It works!|Работает!
+Not yet|Пока нет
+Build it|Собрать
+School|Школа
+College|Колледж
+University|Университет
+Search parts|Поиск деталей
+My part is not here|Моей детали здесь нет
+Try it on the bench|Попробовать на столе
+Control any device|Управлять любым прибором
+What is it?|Что это?
+Where does its power come from?|Откуда идёт питание?
+How do you control it today?|Как ты управляешь им сейчас?
+Ways to do it, safest first|Способы, сначала самый безопасный
+What to do|Что делать
+Stay safe|Безопасность
+Get my control buttons|Получить мои кнопки
+Ceiling fan|Потолочный вентилятор
+TV|Телевизор
+Water pump|Водяной насос
+Desk lamp|Настольная лампа
+Garage door|Гаражные ворота
+Old radio|Старое радио
+Unknown machine|Неизвестная машина
+Batteries|Батарейки
+A small adapter|Маленький адаптер
+Straight from the wall|Прямо из розетки
+I do not know|Не знаю
+Panel|Панель
+Camera|Камера
+Alerts and care|Тревоги и уход
+Virtual board|Виртуальная плата
+By cable|По кабелю
+By WiFi|По WiFi
+Connected|Подключено
+Not connected|Не подключено
+Connect|Подключить
+Disconnect|Отключить
+is connected|подключена
+Stop all|Остановить всё
+Start again|Начать заново
+See it on the bench|Смотреть на столе
+Add a control|Добавить элемент
+On|Вкл
+Off|Выкл
+Hold|Удерживать
+Power|Мощность
+Angle|Угол
+No reading yet|Показаний пока нет
+Closed|Закрыто
+Warnings|Предупреждения
+With sound|Со звуком
+I have seen it|Я видел
+Everything was switched off.|Всё было выключено.
+Above the limit of|Выше предела
+Looking after the parts|Уход за деталями
+Checked|Проверено
+This device|Это устройство
+Camera board|Плата с камерой
+Switch it on|Включить
+Switch it off|Выключить
+Photo|Фото
+Film|Видео
+Other camera|Другая камера
+Look for|Искать
+Then|Затем
+Warn me|Предупредить меня
+Only watch|Только смотреть
+Movement|Движение
+A colour|Цвет
+QR code|QR-код
+Darkness|Темнота
+Plug the board into the computer|Подключи плату к компьютеру
+Board found on|Плата найдена на
+It is plugged in, but nothing happens|Подключена, но ничего не происходит
+Put the program on it|Записать программу
+Send to my board|Отправить на мою плату
+Only check it|Только проверить
+Read its messages|Читать её сообщения
+Save as an Arduino project|Сохранить как проект Arduino
+Sky show|Небесное шоу
+Fly one|Полетать одним
+Real drone|Настоящий дрон
+Take off|Взлёт
+Land|Посадка
+Play|Пуск
+Pause|Пауза
+New project|Новый проект
+Open a file|Открыть файл
+Unlock|Разблокировать
+Lock with my vault|Запереть в моём сейфе
+Vault|Сейф
+Create a vault|Создать сейф
+Password|Пароль
+Password again|Пароль ещё раз
+The two passwords are not the same.|Пароли не совпадают.
+Look|Вид
+Day|День
+Night|Ночь
+Language|Язык
+About|О программе
+Department of CSE|Кафедра CSE
+Bangladesh University|Bangladesh University
+Use it from my phone|Открыть с телефона
+Made by|Автор
+No account, no tracking, no ads.|Без аккаунта, без слежки, без рекламы.
+Press Run first.|Сначала нажми «Запуск».
+Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Напиши одно предложение. IoT NEXT подберёт детали, нарисует провода, напишет код и запустит его на плате рядом. Интернет и детали не нужны.
+It is running. Touch the parts, or look inside.|Работает. Потрогай детали или загляни внутрь.
+Ready to run.|Готово к запуску.
+Look inside|Заглянуть внутрь
+Assistant|Помощник
+Ask anything|Спроси что угодно
+Your question|Твой вопрос
+Put it in my project|Вставить в мой проект
+Show me|Показать
+Take it off the bench|Убрать со стола
+These parts only show something. Press Run and watch them.|Эти детали только показывают. Нажми «Запуск» и смотри.
+What the board prints with Serial appears here.|Здесь появится то, что плата пишет через Serial.
+Type a message to the board|Напиши сообщение плате
+pin|контакт
+Which camera|Какая камера
+The camera is off.|Камера выключена.
+Save a photo|Сохранить фото
+Every picture is looked at on this device and never sent anywhere. Tell people when a camera watches them.|Каждый снимок обрабатывается на этом устройстве и никуда не отправляется. Предупреждай людей, что на них смотрит камера.
+Download the board tools|Скачать инструменты для плат
+Something is missing|Чего-то не хватает
+Download and go on|Скачать и продолжить
+Type the code|Введи код
+Drone|Дрон
+Land now.|Сажай сейчас.
+battery|батарея
+Cut the motors|Отключить моторы
+Cutting the motors makes it fall like a stone. Only for a finger or a face in danger.|Без моторов он упадёт камнем. Только если в опасности палец или лицо.
+There is 2 metres of free space around it, and nobody is close.|Вокруг 2 метра свободного места, и рядом никого нет.
+New password|Новый пароль
+Not safe yet|Пока не безопасно
+The board does not answer.|Плата не отвечает.
+Press Start first.|Сначала нажми «Начало».
+No board is connected.|Плата не подключена.
+This board has no WiFi|У этой платы нет WiFi
+The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Стоп на этом экране — помощь, а не защитное устройство. Всему, что может ранить человека, нужен настоящий аварийный выключатель, отключающий питание.
+Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Предупреждения приходят, только пока приложение открыто. Они не заменяют сертифицированный датчик дыма или газа.
+Make a driver|Создать драйвер
+Show the program|Показать программу
+This project is locked|Этот проект заперт
+Everything you make is saved here by itself.|Всё, что ты делаешь, сохраняется здесь само.
+Save as a zip file|Сохранить как zip-файл
+Make a copy|Сделать копию
+Locked project|Запертый проект
+Say it in words|Сказать словами
+Choose one|Выбери
+Locked projects are encrypted with this password on this device. Nobody can recover it, not even us, so write it down somewhere safe.|Запертые проекты шифруются этим паролем на этом устройстве. Восстановить его не может никто, даже мы, поэтому запиши его в надёжном месте.
+Enter the password of your vault.|Введи пароль сейфа.
+Create the vault|Создать сейф
+Open the vault|Открыть сейф
+All rights reserved. What you build with it is yours.|Все права защищены. То, что ты создашь с её помощью, принадлежит тебе.
+Beep when something comes close|Пищи, когда что-то приближается
+Turn on a fan when it gets above 30 degrees|Включи вентилятор, когда теплее 30 градусов
+Move a servo with a knob|Двигай сервопривод ручкой
+Show the temperature on an LCD|Покажи температуру на LCD
+Traffic lights|Светофор
+Write it in English, or tap an example. The words of the code stay English too.|Пиши по-английски или нажми пример. Слова кода тоже остаются английскими.
+Water my plants when the soil is dry|Полей растения, когда земля сухая
+Search by name or by what it does: distance, HC-SR04, rain|Поиск по имени или назначению: distance, HC-SR04, rain
+Which chips work?|Какие чипы работают?
+Works here|Работает здесь
+Works with one more library or board package|Работает с ещё одной библиотекой или пакетом плат
+Needs its own tool|Нужна своя программа
+Nothing to program|Программировать нечего
+No longer made|Больше не выпускается
+Older part|Старая деталь
+Wires to the|Провода к плате
+Library|Библиотека
+How does it talk?|Как она общается?
+Write the driver|Написать драйвер
+Open it as a project|Открыть как проект
+All|Все
+Buttons and controls|Кнопки и управление
+Temperature and weather|Температура и погода
+Air and gas|Воздух и газ
+Light and colour|Свет и цвет
+Distance and movement|Расстояние и движение
+Weight, power and water|Вес, энергия и вода
+Body signals|Сигналы тела
+Lights and screens|Лампы и экраны
+Sound|Звук
+Motors|Моторы
+Switching power|Силовые ключи
+Radio and network|Радио и сеть
+Tags, position and people|Карты, место и люди
+Memory, clocks and helper chips|Память, часы и вспомогательные чипы
+Works on the virtual board|Работает на виртуальной плате
+Its pins show on the virtual board|На виртуальной плате видны только контакты
+Needs the real part|Нужна настоящая деталь
+This part does not work directly with the|Эта деталь не работает напрямую с платой
+Your board|Твоя плата
+My control panel|Мой пульт
+What do you want to add?|Что добавить?
+Put this panel on my board|Записать этот пульт на мою плату
+Put it on the board once, by cable|Запиши его на плату один раз, по кабелю
+Address of the board|Адрес платы
+This link is protected in three stages|Эта связь защищена в три ступени
+Every order and every reading is encrypted.|Каждая команда и каждое показание зашифрованы.
+The contact opened or its wire is cut.|Контакт разомкнут, или его провод перерезан.
+Someone may be trying to take over. The board refused them. Change the key and your WiFi password.|Возможно, кто-то пытается перехватить управление. Плата ему отказала. Смени ключ и пароль WiFi.
+Switch everything off when it warns|Выключить всё при предупреждении
+Warn above|Предупредить выше
+It is time to check it|Пора проверить
+Flying a swarm can hurt people. The check on this screen knows nothing about wind, weak batteries or lost signals.|Полёт роя может ранить людей. Проверка на этом экране ничего не знает о ветре, слабых батареях и потере сигнала.
+The drone does not answer any more. It lands by itself after 15 seconds.|Дрон больше не отвечает. Через 15 секунд он сядет сам.
+Locked projects are encrypted on this device with AES-256. The password never leaves it and cannot be recovered.|Запертые проекты шифруются на этом устройстве с помощью AES-256. Пароль не покидает устройство, и восстановить его нельзя.
+Close the vault|Закрыть сейф
+Change the password|Сменить пароль
+Old password|Старый пароль
+Enter the password it was locked with.|Введи пароль, которым он заперт.
+It is downloaded once.|Скачивается один раз.
+Newer boards|Новые платы
+Classic boards|Классические платы
+Older boards|Старые платы
+What do you want to know?|Что ты хочешь узнать?
+Buttons, menus and warnings are translated. Missions, part descriptions and the assistant are in English.|Кнопки, меню и предупреждения переведены. Задания, описания деталей и помощник — на английском.
+No native speaker has checked this translation yet.|Носитель языка ещё не проверял этот перевод.
+{0} equals {1}|{0} равно {1}
+{0} is not {1}|{0} не равно {1}
+{0} is below {1}|{0} меньше {1}
+{0} is above {1}|{0} больше {1}
+{0} is at most {1}|{0} не больше {1}
+{0} is at least {1}|{0} не меньше {1}
+{0} and {1}|{0} и {1}
+{0} or {1}|{0} или {1}
+the pin|вывод
+the on-board LED|светодиод на плате
+{0} seconds|{0} с
+a while|некоторое время
+1 second|1 секунду
+{0} is on (HIGH)|{0} включён (HIGH)
+{0} is off (LOW)|{0} выключен (LOW)
+not ({0})|не ({0})
+{0} is true|{0} верно
+nothing|ничего
+the opposite of {0}|обратное к {0}
+item {0} of {1}|элемент {0} из {1}
+{1} if {0}, otherwise {2}|{1}, если {0}, иначе {2}
+a list of {0} values|список, значений: {0}
+the state of {0}|состояние {0}
+the level on {0}|уровень на {0}
+the time since start in ms|время с запуска в ms
+the time since start in µs|время с запуска в µs
+a random number from {0} to just below {1}|случайное число от {0} и меньше {1}
+a random number below {0}|случайное число меньше {0}
+{0} rescaled from {1}..{2} to {3}..{4}|{0}, пересчитанное из {1}..{2} в {3}..{4}
+{0} kept between {1} and {2}|{0} в пределах от {1} до {2}
+the length of a pulse on {0}|длина импульса на {0}
+{0} without its sign|{0} без знака
+{0} as text|{0} в виде текста
+the temperature|температура
+the humidity|влажность
+the number of waiting letters from {0}|число ожидающих букв из {0}
+a value|значение
+get {0} ready to switch something on and off|подготовить {0}, чтобы что-то включать и выключать
+get {0} ready for a button. It reads HIGH until the button connects it to GND|подготовить {0} для кнопки. Читается HIGH, пока кнопка не соединит его с GND
+get {0} ready to listen|подготовить {0} для чтения
+turn {0} on|включить {0}
+turn {0} off|выключить {0}
+flip {0}: on becomes off, off becomes on|переключить {0}: включённое выключится, выключенное включится
+set {0} to {1}|присвоить {0} значение {1}
+set the strength of {0} to {1} out of 255|установить силу {0}: {1} из 255
+set the strength of {0} to {1}|установить силу {0}: {1}
+wait for {0}|подождать {0}
+play a {0} Hz tone on {1} for {2}|играть звук {0} Hz на {1} в течение {2}
+play a {0} Hz tone on {1}|играть звук {0} Hz на {1}
+stop the sound on {0}|остановить звук на {0}
+run {0}() the moment {1} changes|выполнить {0}(), как только изменится {1}
+send {0} bit by bit to the shift register|отправить {0} бит за битом в сдвиговый регистр
+mix up the random numbers, so they differ each time|перемешать случайные числа, чтобы каждый раз они были разными
+run {0}|выполнить {0}
+open the link to the computer at {0} baud|открыть связь с компьютером на скорости {0} бод
+send {0} to the computer and start a new line|отправить {0} на компьютер и начать новую строку
+send {0} to the computer|отправить {0} на компьютер
+start a new line on the computer|начать новую строку на компьютере
+start {0}|запустить {0}
+connect {0} to {1}|подключить {0} к {1}
+move the writing position on {0} to {1}|переместить место записи на {0} в {1}
+write {0} on {1}|написать {0} на {1}
+write {0} on {1} and start a new line|написать {0} на {1} и начать новую строку
+clear {0}|очистить {0}
+show the picture on {0}|показать картинку на {0}
+send the colours to {0}|отправить цвета на {0}
+choose the colour of light {0}|выбрать цвет огонька {0}
+let {0} handle its messages|дать {0} обработать свои сообщения
+clear the picture in memory|стереть картинку в памяти
+turn on the backlight|включить подсветку
+publish {0} to {1}|опубликовать {0} в {1}
+listen for messages on {0}|слушать сообщения {0}
+turn {0} to {1} degrees|повернуть {0} на {1} градусов
+write {0} to {1}|записать {0} в {1}
+close {0}|закрыть {0}
+answer waiting web requests|ответить на ожидающие веб-запросы
+ask {0} to {1}|попросить {0} выполнить {1}
+run a function|выполнить функцию
+a {0}|объект {0}
+a list|список
+some text|текст
+add {0} to {1}|прибавить {0} к {1}
+take {0} from {1}|вычесть {0} из {1}
+change {0} by {1}|изменить {0} на {1}
+remember {0} as {1}|запомнить {0} под именем {1}
+make room for {0} called {1}|выделить место, {0}, под именем {1}
+if {0}:|если {0}:
+otherwise:|иначе:
+keep repeating while {0}:|повторять, пока {0}:
+always|всегда
+repeat this forever:|повторять это без конца:
+again while {0}|снова, пока {0}
+do this once, then|сделать это один раз, затем
+count {0} from {1} while {2}, and each time:|считать {0} от {1}, пока {2}, и каждый раз:
+repeat:|повторять:
+for every {0} in {1}:|для каждого {0} из {1}:
+look at {0}:|посмотреть на {0}:
+when it is {0}:|когда это {0}:
+anything else:|всё остальное:
+give back {0}|вернуть {0}
+stop here and go back|остановиться здесь и вернуться
+leave the repetition|выйти из повторения
+skip to the next round|перейти к следующему кругу
+use the {0} library|использовать библиотеку {0}
+keep a function in {0}|хранить функцию в {0}
+create {0}, {1}, with {2}|создать {0}, {1}, с параметрами {2}
+create {0}, {1}|создать {0}, {1}
+{0} always means {1}|{0} всегда означает {1}
+start {0} at {1}|начать {0} с {1}
+{0}() is a function of your own. It needs {1}:|{0}() — своя функция. Ей нужно: {1}:
+{0}() is a function of your own:|{0}() — своя функция:
+setup() runs once, when the board gets power:|setup() выполняется один раз, когда на плату подано питание:
+loop() then runs again and again:|затем loop() повторяется снова и снова:
+a whole number|целое число
+a large whole number|большое целое число
+a large positive number|большое положительное число
+a decimal number|дробное число
+a yes or no value|значение «да» или «нет»
+a number from 0 to 255|число от 0 до 255
+one letter|одна буква
+Summary|Кратко
+This project uses the {0} board. Number of parts: {1}.|В проекте используется плата {0}. Количество деталей: {1}.
+It reads: {0}.|Он считывает: {0}.
+It controls: {0}.|Он управляет: {0}.
+It also uses: {0}.|Он также использует: {0}.
+Components|Детали
+Part|Деталь
+Amount|Количество
+What it is for|Для чего нужна
+The board. It runs the program.|Плата. Выполняет программу.
+Jumper wires|Соединительные провода
+They join the parts to the board.|Соединяют детали с платой.
+USB cable|Кабель USB
+It brings the program and the power from the computer.|Передаёт программу и питание от компьютера.
+How it is connected|Как всё подключено
+Pin of the part|Вывод детали
+Goes to|Куда идёт
+no free pin|нет свободного вывода
+How it works|Как это работает
+Reads|Считывает
+Decides|Решает
+Controls|Управляет
+These are the steps of the program, in order. A step that belongs to the one above it is moved in.|Это шаги программы по порядку. Шаг, который относится к верхнему, сдвинут внутрь.
+What has been done|Что сделано
+Started on {0}.|Начато: {0}.
+Parts connected: {0}. Wires: {1}.|Подключено деталей: {0}. Проводов: {1}.
+Lines in the program: {0}.|Строк в программе: {0}.
+The program was checked. Points still open: {0}.|Программа проверена. Осталось замечаний: {0}.
+The program was checked. Nothing wrong was found.|Программа проверена. Ошибок не найдено.
+Test runs on the virtual board: {0}. The last one lasted {1} seconds.|Запусков на виртуальной плате: {0}. Последний длился {1} с.
+It has not been tried on the virtual board yet.|На виртуальной плате ещё не проверялось.
+The last run stopped at a mistake in line {0}.|Последний запуск остановился из-за ошибки в строке {0}.
+Put on a real board on {0}.|Записано на настоящую плату: {0}.
+It has not been put on a real board yet.|На настоящую плату ещё не записано.
+Last changed on {0}.|Последнее изменение: {0}.
+Results|Результаты
+The parts were set like this during the test:|Во время проверки детали были настроены так:
+Setting|Настройка
+Value|Значение
+The last messages from the board:|Последние сообщения платы:
+What comes next|Что дальше
+Program|Программа
+Project report|Отчёт о проекте
+Made with IoT NEXT|Сделано в IoT NEXT
+High voltage can kill. Only a qualified person may connect it, in a closed box.|Высокое напряжение может убить. Подключать его может только специалист, в закрытом корпусе.
+It can get hot or burn. Do not leave it on without someone near it.|Может нагреться или загореться. Не оставляй включённым без присмотра.
+This is a learning model, not a medical device.|Это учебная модель, а не медицинский прибор.
+Never point it at eyes, cars or aircraft.|Никогда не направляй на глаза, автомобили или самолёты.
+Moving parts can injure. Keep a switch within reach that cuts the power.|Движущиеся части могут поранить. Держи под рукой выключатель, который отключает питание.
+Lets a person give orders.|Позволяет человеку отдавать команды.
+Measures temperature, humidity or weather.|Измеряет температуру, влажность или погоду.
+Notices gas, smoke or dust in the air.|Замечает газ, дым или пыль в воздухе.
+Measures light or colour.|Измеряет свет или цвет.
+Measures distance or notices movement.|Измеряет расстояние или замечает движение.
+Measures weight, current or water.|Измеряет вес, ток или воду.
+Reads signals from the body.|Считывает сигналы тела.
+Shows light, numbers or text.|Показывает свет, числа или текст.
+Makes or hears sound.|Издаёт или слышит звук.
+Moves something.|Приводит что-то в движение.
+Switches or supplies power.|Включает или подаёт питание.
+Sends and receives messages.|Отправляет и принимает сообщения.
+Recognises a tag, a position or a person.|Узнаёт метку, место или человека.
+Helps the board with memory, time or extra pins.|Помогает плате памятью, временем или дополнительными выводами.
+Class or student number|Класс или номер студента
+Department|Кафедра
+School or university|Школа или университет
+Teacher|Преподаватель
+Date|Дата
+This board works at 3.3 V. Take 5 V from its USB pin (VIN, VBUS or 5V) and keep 5 V signals away from its inputs.|Эта плата работает от 3.3 V. Бери 5 V с её вывода USB (VIN, VBUS или 5V) и не подавай сигналы 5 V на её входы.
+Use 3.3 V here. 5 V can damage this part.|Здесь нужно 3.3 V. От 5 V деталь может сломаться.
+May carry 5 V. Use two resistors (1k and 2k) to bring it down to 3.3 V.|Здесь может быть 5 V. Поставь два резистора (1k и 2k), чтобы снизить до 3.3 V.
+not to the board|не к плате
+leave open|оставить свободным
+The Word file is saved.|Файл Word сохранён.
+The file could not be saved.|Не удалось сохранить файл.
+Back to the project|Назад к проекту
+The facts come from your project. The rest is yours to write. What you leave empty is left out.|Факты берутся из проекта. Остальное пишешь ты. Пустые поля в отчёт не попадают.
+Language of the report|Язык отчёта
+In your own words|Своими словами
+About you|О тебе
+Explain the program step by step|Объяснить программу по шагам
+Add the whole program|Добавить программу целиком
+Save as a Word file|Сохранить как файл Word
+Print or save as PDF|Напечатать или сохранить как PDF
+Your name|Твоё имя
+Why did you make it?|Зачем ты это сделал(а)?
+What did you do, and what happened?|Что ты сделал(а) и что получилось?
+What would you do next?|Что бы ты сделал(а) дальше?
+Write a report|Написать отчёт
+pin {0}|вывод {0}
+Press|Нажать
+Switch|Переключатель
+open|открыто
+closed|закрыто
+Hit the lever|Ударить по рычагу
+Turn|Повернуть
+Left and right|Влево и вправо
+Up and down|Вверх и вниз
+Keys|Клавиши
+Touch|Коснуться
+Tilt|Наклон
+tilted|наклонён
+upright|прямо
+Door|Дверь
+Hold a magnet to it|Поднести магнит
+Magnet|Магнит
+Temperature|Температура
+Humidity|Влажность
+Air pressure|Давление воздуха
+Wetness|Намокание
+UV index|Индекс UV, ультрафиолет
+Smoke|Дым
+Vapour|Пар
+Gas|Газ
+Bad air|Плохой воздух
+Show it a flame|Поднести пламя
+Light|Свет
+Red|Красный
+Green|Зелёный
+Blue|Синий
+Black line below|Чёрная линия внизу
+no|нет
+yes|да
+Distance|Расстояние
+Walk past|Пройти мимо
+Tilt sideways|Наклонить вбок
+Tilt forward|Наклонить вперёд
+Compass heading|Направление компаса
+Knock|Стук
+Weight|Вес
+Current|Ток
+Voltage|Напряжение
+Battery|Батарея
+Moisture|Влажность почвы
+Water level|Уровень воды
+Water flow|Поток воды
+Dissolved salts|Растворённые соли
+Heart rate|Пульс
+Skin moisture|Влажность кожи
+Clap|Хлопок
+Remote|Пульт
+Card|Карта
+Finger|Палец
+Input|Вход
+Signal on the other side|Сигнал с другой стороны
+Emergency stop|Аварийная остановка
+ready|готово
+pressed|нажато
+Bend|Согнуть
+Laser beam|Лазерный луч
+cut|прерван
+arrives|доходит
+Object|Предмет
+Thermostat|Термостат
+cool|прохладно
+hot|горячо
+Wind|Ветер
+Direction|Направление
+Rain|Дождь
+Methane|Метан
+Bottled gas|Газ в баллоне
+Hydrogen|Водород
+Ozone|Озон
+Hydrogen sulfide|Сероводород
+Ammonia|Аммиак
+Solvent|Растворитель
+Vapours|Пары
+Air, 1 is best|Воздух, 1 лучше всего
+Dust|Пыль
+Black line in the middle|Чёрная линия посередине
+Put your hand in front|Поднести руку
+Put something in front|Поставить что-то впереди
+Bring metal close|Поднести металл
+Bring something close|Поднести предмет
+Walk through|Пройти сквозь
+Speed|Скорость
+Room|Комната
+empty|пусто
+somebody|кто-то есть
+Pressure|Давление
+Difference|Разница
+Water|Вода
+below|ниже
+reached|достигнуто
+Water behind the wall|Вода за стеной
+Floor|Пол
+dry|сухо
+wet|мокро
+Clear water|Чистая вода
+Conductivity|Проводимость
+Oxygen|Кислород
+Redox|Окисление и восстановление
+Tighten the muscle|Напрячь мышцу
+Skin|Кожа
+Real speed|Настоящая скорость
+Input 0|Вход 0
+low|низкий
+Charger|Зарядное устройство
+unplugged|отключено
+plugged in|подключено
+Signal|Сигнал
+Higher voltage|Более высокое напряжение
+Font|Шрифт
+This font belongs to your device. A device without it shows the closest one it has.|Этот шрифт взят с твоего устройства. Где его нет, появится самый похожий.
+`;export{e as default};

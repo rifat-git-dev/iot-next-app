@@ -1,0 +1,631 @@
+var e=`
+Close|Chiudi
+Install|Installa
+Install the app|Installa l'app
+Put it on your iPhone|Mettila sul tuo iPhone
+Put it on your iPad|Mettila sul tuo iPad
+Open this page in Safari and tap the share button|Apri questa pagina in Safari e tocca il pulsante di condivisione
+Choose "Add to Home Screen"|Scegli "Aggiungi alla schermata Home"
+Tap Add. It opens like an app and works offline.|Tocca Aggiungi. Si apre come un'app e funziona senza internet.
+It gets its own window and works offline.|Ha una finestra tutta sua e funziona senza internet.
+Start|Inizio
+Build|Crea
+Guide|Guida
+Parts|Pezzi
+Control|Controllo
+Operate|Comandi
+Drones|Droni
+Projects|Progetti
+Settings|Impostazioni
+More|Altro
+Ask|Chiedi
+Run|Avvia
+Stop|Ferma
+Undo|Annulla
+Done|Fatto
+Remove|Togli
+Delete|Elimina
+Copy|Copia
+Copied.|Copiato.
+Open|Apri
+Add|Aggiungi
+Send|Invia
+Next|Avanti
+Continue|Continua
+Change|Cambia
+Clear|Cancella
+Name|Nome
+Board|Scheda
+Code|Codice
+Steps|Passi
+Blocks|Blocchi
+Mission|Missione
+Messages|Messaggi
+Message|Messaggio
+Check|Controlla
+Try it|Prova
+Real board|Scheda vera
+Wires|Fili
+Files|File
+Tools|Strumenti
+Add a part|Aggiungi un pezzo
+Add a step|Aggiungi un passo
+Move up|Sposta su
+Move down|Sposta giù
+Edit as code|Modifica come codice
+Which pin?|Quale pin?
+How long?|Per quanto tempo?
+seconds|secondi
+days|giorni
+Reset button|Pulsante di reset
+Project name|Nome del progetto
+Nothing wrong found in this program.|Nessun errore trovato in questo programma.
+The bench is empty. Add a part to start.|Il banco è vuoto. Aggiungi un pezzo per iniziare.
+Say what it should do. Watch it work.|Di' cosa deve fare. Guardalo funzionare.
+What should it do?|Che cosa deve fare?
+Turn on a lamp when it gets dark|Accendi una lampada quando fa buio
+Make it|Crealo
+I have never done this|Non l'ho mai fatto
+Ten small steps, nothing to buy.|Dieci piccoli passi, niente da comprare.
+I can write code|So scrivere codice
+C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript o blocchi.
+I want to control a device|Voglio controllare un apparecchio
+A fan, a TV, a pump, a machine nobody knows.|Un ventilatore, una TV, una pompa, una macchina sconosciuta.
+Guidebook|Manuale
+Missions|Missioni
+Student projects|Progetti per studenti
+Project ideas|Idee di progetto
+Questions|Domande
+Start here|Inizia qui
+Continue here|Continua qui
+Check my work|Controlla il mio lavoro
+Show the answer|Mostra la risposta
+Hide the answer|Nascondi la risposta
+It works!|Funziona!
+Not yet|Non ancora
+Build it|Costruiscilo
+School|Scuola
+College|Scuola superiore
+University|Università
+Search parts|Cerca un pezzo
+My part is not here|Il mio pezzo non c'è
+Try it on the bench|Provalo sul banco
+Control any device|Controlla qualsiasi apparecchio
+What is it?|Che cos'è?
+Where does its power come from?|Da dove prende la corrente?
+How do you control it today?|Come lo comandi oggi?
+Ways to do it, safest first|I modi, dal più sicuro
+What to do|Che cosa fare
+Stay safe|Attenzione
+Get my control buttons|Crea i miei pulsanti
+Ceiling fan|Ventilatore da soffitto
+TV|TV
+Water pump|Pompa dell'acqua
+Desk lamp|Lampada da tavolo
+Garage door|Porta del garage
+Old radio|Vecchia radio
+Unknown machine|Macchina sconosciuta
+Batteries|Batterie
+A small adapter|Un piccolo alimentatore
+Straight from the wall|Direttamente dalla presa
+I do not know|Non lo so
+Panel|Pannello
+Camera|Videocamera
+Alerts and care|Avvisi e cura
+Virtual board|Scheda virtuale
+By cable|Via cavo
+By WiFi|Via WiFi
+Connected|Collegato
+Not connected|Non collegato
+Connect|Collega
+Disconnect|Scollega
+is connected|è collegato
+Stop all|Ferma tutto
+Start again|Ricomincia
+See it on the bench|Guardalo sul banco
+Add a control|Aggiungi un comando
+On|Acceso
+Off|Spento
+Hold|Tieni premuto
+Power|Potenza
+Angle|Angolo
+No reading yet|Ancora nessuna misura
+Closed|Chiuso
+Warnings|Avvisi
+With sound|Con suono
+I have seen it|Ho visto
+Everything was switched off.|È stato spento tutto.
+Above the limit of|Sopra il limite di
+Looking after the parts|Cura dei pezzi
+Checked|Controllato
+This device|Questo dispositivo
+Camera board|Scheda con videocamera
+Switch it on|Accendila
+Switch it off|Spegnila
+Photo|Foto
+Film|Video
+Other camera|Altra videocamera
+Look for|Cerca
+Then|Poi
+Warn me|Avvisami
+Only watch|Guarda soltanto
+Movement|Movimento
+A colour|Un colore
+QR code|Codice QR
+Darkness|Buio
+Plug the board into the computer|Collega la scheda al computer
+Board found on|Scheda trovata su
+It is plugged in, but nothing happens|È collegata ma non succede nulla
+Put the program on it|Metti il programma sulla scheda
+Send to my board|Invia alla mia scheda
+Only check it|Controlla soltanto
+Read its messages|Leggi i suoi messaggi
+Save as an Arduino project|Salva come progetto Arduino
+Sky show|Spettacolo in cielo
+Fly one|Pilotane uno
+Real drone|Drone vero
+Take off|Decolla
+Land|Atterra
+Play|Riproduci
+Pause|Pausa
+New project|Nuovo progetto
+Open a file|Apri un file
+Unlock|Sblocca
+Lock with my vault|Blocca con la mia cassaforte
+Vault|Cassaforte
+Create a vault|Crea una cassaforte
+Password|Password
+Password again|Ripeti la password
+The two passwords are not the same.|Le due password sono diverse.
+Look|Aspetto
+Day|Giorno
+Night|Notte
+Language|Lingua
+About|Informazioni
+Department of CSE|Dipartimento di CSE
+Bangladesh University|Bangladesh University
+Use it from my phone|Usalo dal mio telefono
+Made by|Creato da
+No account, no tracking, no ads.|Nessun account, nessun tracciamento, nessuna pubblicità.
+Press Run first.|Prima premi Avvia.
+Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Scrivi una frase. IoT NEXT sceglie i pezzi, disegna i fili, scrive il codice e lo avvia sulla scheda qui accanto. Senza internet e senza componenti.
+It is running. Touch the parts, or look inside.|È in funzione. Tocca i pezzi o guarda dentro.
+Ready to run.|Pronto per partire.
+Look inside|Guarda dentro
+Assistant|Assistente
+Ask anything|Chiedi quello che vuoi
+Your question|La tua domanda
+Put it in my project|Mettilo nel mio progetto
+Show me|Fammi vedere
+Take it off the bench|Togli dal banco
+These parts only show something. Press Run and watch them.|Questi pezzi mostrano soltanto qualcosa. Premi Avvia e guardali.
+What the board prints with Serial appears here.|Qui appare ciò che la scheda scrive con Serial.
+Type a message to the board|Scrivi un messaggio alla scheda
+pin|pin
+Which camera|Quale videocamera
+The camera is off.|La videocamera è spenta.
+Save a photo|Salva una foto
+Every picture is looked at on this device and never sent anywhere. Tell people when a camera watches them.|Ogni immagine viene analizzata su questo dispositivo e non viene mai inviata. Avvisa le persone quando una videocamera le guarda.
+Download the board tools|Scarica gli strumenti per le schede
+Something is missing|Manca qualcosa
+Download and go on|Scarica e continua
+Type the code|Scrivi il codice
+Drone|Drone
+Land now.|Atterra subito.
+battery|batteria
+Cut the motors|Spegni i motori
+Cutting the motors makes it fall like a stone. Only for a finger or a face in danger.|A motori spenti cade come un sasso. Solo se un dito o un viso è in pericolo.
+There is 2 metres of free space around it, and nobody is close.|Ci sono 2 metri liberi intorno e nessuno è vicino.
+New password|Nuova password
+Not safe yet|Non ancora sicuro
+The board does not answer.|La scheda non risponde.
+Press Start first.|Prima premi Inizio.
+No board is connected.|Nessuna scheda collegata.
+This board has no WiFi|Questa scheda non ha il WiFi
+The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Lo stop su questo schermo è un aiuto, non un dispositivo di sicurezza. Tutto ciò che può ferire ha bisogno di un vero interruttore di emergenza che toglie la corrente.
+Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Gli avvisi arrivano solo mentre l'app è aperta. Non sostituiscono un rilevatore di fumo o gas certificato.
+Make a driver|Crea un driver
+Show the program|Mostra il programma
+This project is locked|Questo progetto è bloccato
+Everything you make is saved here by itself.|Tutto ciò che crei si salva qui da solo.
+Save as a zip file|Salva come file zip
+Make a copy|Fai una copia
+Locked project|Progetto bloccato
+Say it in words|Dillo a parole
+Choose one|Scegline uno
+Locked projects are encrypted with this password on this device. Nobody can recover it, not even us, so write it down somewhere safe.|I progetti bloccati sono cifrati su questo dispositivo con questa password. Nessuno può recuperarla, nemmeno noi: scrivila in un posto sicuro.
+Enter the password of your vault.|Inserisci la password della cassaforte.
+Create the vault|Crea la cassaforte
+Open the vault|Apri la cassaforte
+All rights reserved. What you build with it is yours.|Tutti i diritti riservati. Ciò che costruisci è tuo.
+Beep when something comes close|Suona quando qualcosa si avvicina
+Turn on a fan when it gets above 30 degrees|Accendi una ventola sopra i 30 gradi
+Move a servo with a knob|Muovi un servo con una manopola
+Show the temperature on an LCD|Mostra la temperatura su un LCD
+Traffic lights|Semaforo
+Write it in English, or tap an example. The words of the code stay English too.|Scrivi in inglese o tocca un esempio. Anche le parole del codice restano in inglese.
+Water my plants when the soil is dry|Annaffia le piante quando la terra è asciutta
+Search by name or by what it does: distance, HC-SR04, rain|Cerca per nome o funzione: distance, HC-SR04, rain
+Which chips work?|Quali chip funzionano?
+Works here|Funziona qui
+Works with one more library or board package|Funziona con una libreria o un pacchetto schede in più
+Needs its own tool|Richiede il suo strumento
+Nothing to program|Niente da programmare
+No longer made|Non più prodotto
+Older part|Pezzo vecchio
+Wires to the|Fili verso la scheda
+Library|Libreria
+How does it talk?|Come comunica?
+Write the driver|Scrivi il driver
+Open it as a project|Apri come progetto
+All|Tutto
+Buttons and controls|Pulsanti e comandi
+Temperature and weather|Temperatura e meteo
+Air and gas|Aria e gas
+Light and colour|Luce e colore
+Distance and movement|Distanza e movimento
+Weight, power and water|Peso, energia e acqua
+Body signals|Segnali del corpo
+Lights and screens|Luci e schermi
+Sound|Suono
+Motors|Motori
+Switching power|Interruttori di potenza
+Radio and network|Radio e rete
+Tags, position and people|Tessere, posizione e persone
+Memory, clocks and helper chips|Memorie, orologi e chip di aiuto
+Works on the virtual board|Funziona sulla scheda virtuale
+Its pins show on the virtual board|I suoi pin si vedono sulla scheda virtuale
+Needs the real part|Serve il pezzo vero
+This part does not work directly with the|Questo pezzo non funziona direttamente con
+Your board|La tua scheda
+My control panel|Il mio pannello
+What do you want to add?|Che cosa vuoi aggiungere?
+Put this panel on my board|Metti questo pannello sulla mia scheda
+Put it on the board once, by cable|Mettilo sulla scheda una volta, via cavo
+Address of the board|Indirizzo della scheda
+This link is protected in three stages|Questo collegamento è protetto in tre fasi
+Every order and every reading is encrypted.|Ogni ordine e ogni misura sono cifrati.
+The contact opened or its wire is cut.|Il contatto si è aperto o il filo è tagliato.
+Someone may be trying to take over. The board refused them. Change the key and your WiFi password.|Qualcuno forse cerca di prendere il controllo. La scheda lo ha rifiutato. Cambia la chiave e la password del WiFi.
+Switch everything off when it warns|Spegni tutto quando avvisa
+Warn above|Avvisa sopra
+It is time to check it|È ora di controllarlo
+Flying a swarm can hurt people. The check on this screen knows nothing about wind, weak batteries or lost signals.|Far volare uno sciame può ferire le persone. Il controllo su questo schermo non sa nulla di vento, batterie deboli o segnali persi.
+The drone does not answer any more. It lands by itself after 15 seconds.|Il drone non risponde più. Atterra da solo dopo 15 secondi.
+Locked projects are encrypted on this device with AES-256. The password never leaves it and cannot be recovered.|I progetti bloccati sono cifrati su questo dispositivo con AES-256. La password non esce mai da qui e non si può recuperare.
+Close the vault|Chiudi la cassaforte
+Change the password|Cambia la password
+Old password|Vecchia password
+Enter the password it was locked with.|Inserisci la password usata per bloccarlo.
+It is downloaded once.|Si scarica una volta sola.
+Newer boards|Schede nuove
+Classic boards|Schede classiche
+Older boards|Schede vecchie
+What do you want to know?|Che cosa vuoi sapere?
+Buttons, menus and warnings are translated. Missions, part descriptions and the assistant are in English.|Pulsanti, menu e avvisi sono tradotti. Missioni, descrizioni dei pezzi e assistente sono in inglese.
+No native speaker has checked this translation yet.|Nessun madrelingua ha ancora controllato questa traduzione.
+{0} equals {1}|{0} è uguale a {1}
+{0} is not {1}|{0} non è {1}
+{0} is below {1}|{0} è minore di {1}
+{0} is above {1}|{0} è maggiore di {1}
+{0} is at most {1}|{0} è al massimo {1}
+{0} is at least {1}|{0} è almeno {1}
+{0} and {1}|{0} e {1}
+{0} or {1}|{0} o {1}
+the pin|il pin
+the on-board LED|il LED della scheda
+{0} seconds|{0} secondi
+a while|un momento
+1 second|1 secondo
+{0} is on (HIGH)|{0} è acceso (HIGH)
+{0} is off (LOW)|{0} è spento (LOW)
+not ({0})|non ({0})
+{0} is true|{0} è vero
+nothing|niente
+the opposite of {0}|il contrario di {0}
+item {0} of {1}|l'elemento {0} di {1}
+{1} if {0}, otherwise {2}|{1} se {0}, altrimenti {2}
+a list of {0} values|un elenco di {0} valori
+the state of {0}|lo stato di {0}
+the level on {0}|il livello su {0}
+the time since start in ms|il tempo dall'avvio in ms
+the time since start in µs|il tempo dall'avvio in µs
+a random number from {0} to just below {1}|un numero a caso da {0} fino a poco prima di {1}
+a random number below {0}|un numero a caso minore di {0}
+{0} rescaled from {1}..{2} to {3}..{4}|{0} riportato dalla scala {1}..{2} a {3}..{4}
+{0} kept between {1} and {2}|{0} tenuto tra {1} e {2}
+the length of a pulse on {0}|la durata di un impulso su {0}
+{0} without its sign|{0} senza segno
+{0} as text|{0} come testo
+the temperature|la temperatura
+the humidity|l'umidità
+the number of waiting letters from {0}|il numero di lettere in attesa da {0}
+a value|un valore
+get {0} ready to switch something on and off|preparare {0} per accendere e spegnere qualcosa
+get {0} ready for a button. It reads HIGH until the button connects it to GND|preparare {0} per un pulsante. Si legge HIGH finché il pulsante non lo collega a GND
+get {0} ready to listen|preparare {0} per ascoltare
+turn {0} on|accendere {0}
+turn {0} off|spegnere {0}
+flip {0}: on becomes off, off becomes on|invertire {0}: acceso diventa spento, spento diventa acceso
+set {0} to {1}|impostare {0} a {1}
+set the strength of {0} to {1} out of 255|impostare la forza di {0} a {1} su 255
+set the strength of {0} to {1}|impostare la forza di {0} a {1}
+wait for {0}|aspettare {0}
+play a {0} Hz tone on {1} for {2}|suonare un tono di {0} Hz su {1} per {2}
+play a {0} Hz tone on {1}|suonare un tono di {0} Hz su {1}
+stop the sound on {0}|fermare il suono su {0}
+run {0}() the moment {1} changes|eseguire {0}() appena {1} cambia
+send {0} bit by bit to the shift register|inviare {0} bit per bit al registro a scorrimento
+mix up the random numbers, so they differ each time|mescolare i numeri casuali, così cambiano ogni volta
+run {0}|eseguire {0}
+open the link to the computer at {0} baud|aprire il collegamento con il computer a {0} baud
+send {0} to the computer and start a new line|inviare {0} al computer e iniziare una nuova riga
+send {0} to the computer|inviare {0} al computer
+start a new line on the computer|iniziare una nuova riga sul computer
+start {0}|avviare {0}
+connect {0} to {1}|collegare {0} a {1}
+move the writing position on {0} to {1}|spostare la posizione di scrittura su {0} a {1}
+write {0} on {1}|scrivere {0} su {1}
+write {0} on {1} and start a new line|scrivere {0} su {1} e iniziare una nuova riga
+clear {0}|cancellare {0}
+show the picture on {0}|mostrare l'immagine su {0}
+send the colours to {0}|inviare i colori a {0}
+choose the colour of light {0}|scegliere il colore della luce {0}
+let {0} handle its messages|lasciare che {0} gestisca i suoi messaggi
+clear the picture in memory|cancellare l'immagine in memoria
+turn on the backlight|accendere la retroilluminazione
+publish {0} to {1}|pubblicare {0} su {1}
+listen for messages on {0}|ascoltare i messaggi di {0}
+turn {0} to {1} degrees|girare {0} a {1} gradi
+write {0} to {1}|scrivere {0} verso {1}
+close {0}|chiudere {0}
+answer waiting web requests|rispondere alle richieste web in attesa
+ask {0} to {1}|chiedere a {0} di fare {1}
+run a function|eseguire una funzione
+a {0}|un oggetto {0}
+a list|un elenco
+some text|un testo
+add {0} to {1}|aggiungere {0} a {1}
+take {0} from {1}|togliere {0} da {1}
+change {0} by {1}|cambiare {0} con {1}
+remember {0} as {1}|ricordare {0} come {1}
+make room for {0} called {1}|fare posto a {0} con il nome {1}
+if {0}:|se {0}:
+otherwise:|altrimenti:
+keep repeating while {0}:|continuare a ripetere finché {0}:
+always|sempre
+repeat this forever:|ripetere questo senza fine:
+again while {0}|di nuovo finché {0}
+do this once, then|fare questo una volta, poi
+count {0} from {1} while {2}, and each time:|contare {0} da {1} finché {2}, e ogni volta:
+repeat:|ripetere:
+for every {0} in {1}:|per ogni {0} in {1}:
+look at {0}:|guardare {0}:
+when it is {0}:|quando è {0}:
+anything else:|tutto il resto:
+give back {0}|restituire {0}
+stop here and go back|fermarsi qui e tornare indietro
+leave the repetition|uscire dalla ripetizione
+skip to the next round|passare al giro successivo
+use the {0} library|usare la libreria {0}
+keep a function in {0}|tenere una funzione in {0}
+create {0}, {1}, with {2}|creare {0}, {1}, con {2}
+create {0}, {1}|creare {0}, {1}
+{0} always means {1}|{0} significa sempre {1}
+start {0} at {1}|iniziare {0} da {1}
+{0}() is a function of your own. It needs {1}:|{0}() è una funzione tua. Ha bisogno di {1}:
+{0}() is a function of your own:|{0}() è una funzione tua:
+setup() runs once, when the board gets power:|setup() viene eseguito una volta, quando la scheda riceve corrente:
+loop() then runs again and again:|loop() poi si ripete di continuo:
+a whole number|un numero intero
+a large whole number|un numero intero grande
+a large positive number|un numero positivo grande
+a decimal number|un numero con la virgola
+a yes or no value|un valore sì o no
+a number from 0 to 255|un numero da 0 a 255
+one letter|una lettera
+Summary|Riassunto
+This project uses the {0} board. Number of parts: {1}.|Questo progetto usa la scheda {0}. Numero di pezzi: {1}.
+It reads: {0}.|Legge: {0}.
+It controls: {0}.|Controlla: {0}.
+It also uses: {0}.|Usa anche: {0}.
+Components|Componenti
+Part|Pezzo
+Amount|Quantità
+What it is for|A cosa serve
+The board. It runs the program.|La scheda. Esegue il programma.
+Jumper wires|Cavetti di collegamento
+They join the parts to the board.|Uniscono i pezzi alla scheda.
+USB cable|Cavo USB
+It brings the program and the power from the computer.|Porta il programma e la corrente dal computer.
+How it is connected|Come è collegato
+Pin of the part|Pin del pezzo
+Goes to|Va a
+no free pin|nessun pin libero
+How it works|Come funziona
+Reads|Legge
+Decides|Decide
+Controls|Controlla
+These are the steps of the program, in order. A step that belongs to the one above it is moved in.|Questi sono i passi del programma, in ordine. Un passo che appartiene a quello sopra è spostato in dentro.
+What has been done|Che cosa è stato fatto
+Started on {0}.|Iniziato il {0}.
+Parts connected: {0}. Wires: {1}.|Pezzi collegati: {0}. Cavetti: {1}.
+Lines in the program: {0}.|Righe del programma: {0}.
+The program was checked. Points still open: {0}.|Il programma è stato controllato. Punti ancora aperti: {0}.
+The program was checked. Nothing wrong was found.|Il programma è stato controllato. Non è stato trovato nessun errore.
+Test runs on the virtual board: {0}. The last one lasted {1} seconds.|Prove sulla scheda virtuale: {0}. L'ultima è durata {1} secondi.
+It has not been tried on the virtual board yet.|Non è ancora stato provato sulla scheda virtuale.
+The last run stopped at a mistake in line {0}.|L'ultima prova si è fermata per un errore alla riga {0}.
+Put on a real board on {0}.|Messo su una scheda vera il {0}.
+It has not been put on a real board yet.|Non è ancora stato messo su una scheda vera.
+Last changed on {0}.|Ultima modifica il {0}.
+Results|Risultati
+The parts were set like this during the test:|Durante la prova i pezzi erano regolati così:
+Setting|Regolazione
+Value|Valore
+The last messages from the board:|Gli ultimi messaggi della scheda:
+What comes next|Che cosa viene dopo
+Program|Programma
+Project report|Relazione del progetto
+Made with IoT NEXT|Fatto con IoT NEXT
+High voltage can kill. Only a qualified person may connect it, in a closed box.|L'alta tensione può uccidere. Solo una persona qualificata può collegarla, in una scatola chiusa.
+It can get hot or burn. Do not leave it on without someone near it.|Può scaldarsi o bruciare. Non lasciarlo acceso senza nessuno vicino.
+This is a learning model, not a medical device.|È un modello per imparare, non un dispositivo medico.
+Never point it at eyes, cars or aircraft.|Non puntarlo mai verso occhi, auto o aerei.
+Moving parts can injure. Keep a switch within reach that cuts the power.|Le parti in movimento possono ferire. Tieni a portata di mano un interruttore che toglie la corrente.
+Lets a person give orders.|Permette a una persona di dare ordini.
+Measures temperature, humidity or weather.|Misura la temperatura, l'umidità o il meteo.
+Notices gas, smoke or dust in the air.|Si accorge di gas, fumo o polvere nell'aria.
+Measures light or colour.|Misura la luce o il colore.
+Measures distance or notices movement.|Misura la distanza o si accorge del movimento.
+Measures weight, current or water.|Misura il peso, la corrente o l'acqua.
+Reads signals from the body.|Legge segnali del corpo.
+Shows light, numbers or text.|Mostra luce, numeri o testo.
+Makes or hears sound.|Produce o sente suoni.
+Moves something.|Muove qualcosa.
+Switches or supplies power.|Commuta o fornisce corrente.
+Sends and receives messages.|Invia e riceve messaggi.
+Recognises a tag, a position or a person.|Riconosce un'etichetta, una posizione o una persona.
+Helps the board with memory, time or extra pins.|Aiuta la scheda con memoria, ora o pin in più.
+Class or student number|Classe o numero di matricola
+Department|Dipartimento
+School or university|Scuola o università
+Teacher|Insegnante
+Date|Data
+This board works at 3.3 V. Take 5 V from its USB pin (VIN, VBUS or 5V) and keep 5 V signals away from its inputs.|Questa scheda lavora a 3.3 V. Prendi i 5 V dal suo pin USB (VIN, VBUS o 5V) e tieni i segnali a 5 V lontani dai suoi ingressi.
+Use 3.3 V here. 5 V can damage this part.|Usa 3.3 V qui. I 5 V possono danneggiare questo pezzo.
+May carry 5 V. Use two resistors (1k and 2k) to bring it down to 3.3 V.|Può portare 5 V. Usa due resistenze (1k e 2k) per scendere a 3.3 V.
+not to the board|non alla scheda
+leave open|lasciare libero
+The Word file is saved.|Il file Word è salvato.
+The file could not be saved.|Non è stato possibile salvare il file.
+Back to the project|Torna al progetto
+The facts come from your project. The rest is yours to write. What you leave empty is left out.|I dati vengono dal tuo progetto. Il resto lo scrivi tu. Ciò che lasci vuoto non compare.
+Language of the report|Lingua della relazione
+In your own words|Con parole tue
+About you|Su di te
+Explain the program step by step|Spiega il programma passo per passo
+Add the whole program|Aggiungi il programma intero
+Save as a Word file|Salva come file Word
+Print or save as PDF|Stampa o salva come PDF
+Your name|Il tuo nome
+Why did you make it?|Perché l'hai fatto?
+What did you do, and what happened?|Che cosa hai fatto e che cosa è successo?
+What would you do next?|Che cosa faresti dopo?
+Write a report|Scrivi una relazione
+pin {0}|pin {0}
+Press|Premi
+Switch|Interruttore
+open|aperto
+closed|chiuso
+Hit the lever|Colpisci la leva
+Turn|Gira
+Left and right|Sinistra e destra
+Up and down|Su e giù
+Keys|Tasti
+Touch|Tocca
+Tilt|Inclinazione
+tilted|inclinato
+upright|dritto
+Door|Porta
+Hold a magnet to it|Avvicina una calamita
+Magnet|Calamita
+Temperature|Temperatura
+Humidity|Umidità
+Air pressure|Pressione dell'aria
+Wetness|Bagnato
+UV index|Indice UV
+Smoke|Fumo
+Vapour|Vapore
+Gas|Gas
+Bad air|Aria cattiva
+Show it a flame|Avvicina una fiamma
+Light|Luce
+Red|Rosso
+Green|Verde
+Blue|Blu
+Black line below|Linea nera sotto
+no|no
+yes|sì
+Distance|Distanza
+Walk past|Passa davanti
+Tilt sideways|Inclina di lato
+Tilt forward|Inclina in avanti
+Compass heading|Direzione della bussola
+Knock|Colpo
+Weight|Peso
+Current|Corrente
+Voltage|Tensione
+Battery|Batteria
+Moisture|Umidità del terreno
+Water level|Livello dell'acqua
+Water flow|Flusso d'acqua
+Dissolved salts|Sali disciolti
+Heart rate|Battito cardiaco
+Skin moisture|Umidità della pelle
+Clap|Batti le mani
+Remote|Telecomando
+Card|Tessera
+Finger|Dito
+Input|Ingresso
+Signal on the other side|Segnale dall'altro lato
+Emergency stop|Arresto di emergenza
+ready|pronto
+pressed|premuto
+Bend|Piega
+Laser beam|Raggio laser
+cut|interrotto
+arrives|arriva
+Object|Oggetto
+Thermostat|Termostato
+cool|fresco
+hot|caldo
+Wind|Vento
+Direction|Direzione
+Rain|Pioggia
+Methane|Metano
+Bottled gas|Gas in bombola
+Hydrogen|Idrogeno
+Ozone|Ozono
+Hydrogen sulfide|Idrogeno solforato
+Ammonia|Ammoniaca
+Solvent|Solvente
+Vapours|Vapori
+Air, 1 is best|Aria, 1 è la migliore
+Dust|Polvere
+Black line in the middle|Linea nera al centro
+Put your hand in front|Metti la mano davanti
+Put something in front|Metti qualcosa davanti
+Bring metal close|Avvicina del metallo
+Bring something close|Avvicina qualcosa
+Walk through|Attraversa
+Speed|Velocità
+Room|Stanza
+empty|vuota
+somebody|qualcuno
+Pressure|Pressione
+Difference|Differenza
+Water|Acqua
+below|sotto
+reached|raggiunto
+Water behind the wall|Acqua dietro il muro
+Floor|Pavimento
+dry|asciutto
+wet|bagnato
+Clear water|Acqua limpida
+Conductivity|Conducibilità
+Oxygen|Ossigeno
+Redox|Redox
+Tighten the muscle|Contrai il muscolo
+Skin|Pelle
+Real speed|Velocità reale
+Input 0|Ingresso 0
+low|basso
+Charger|Caricatore
+unplugged|staccato
+plugged in|collegato
+Signal|Segnale
+Higher voltage|Tensione più alta
+Font|Carattere
+This font belongs to your device. A device without it shows the closest one it has.|Questo carattere è del tuo dispositivo. Dove manca, compare quello più simile.
+`;export{e as default};
