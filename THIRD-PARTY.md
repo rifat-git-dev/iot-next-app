@@ -1,8 +1,8 @@
 # Parts made by others
 
-IoT NEXT contains the open-source packages below. Each one keeps its own licence.
+IoT NEXT IDE contains the open-source packages below. Each one keeps its own licence.
 
-arduino-cli, the board packages and the Arduino libraries are not part of IoT NEXT. They are downloaded from their official sources when you ask for them, and have their own licences.
+arduino-cli, the board packages and the Arduino libraries are not part of IoT NEXT IDE. They are downloaded from their official sources when you ask for them, and have their own licences.
 
 | Package | Licence |
 |---|---|
@@ -77,6 +77,7 @@ arduino-cli, the board packages and the Arduino libraries are not part of IoT NE
 | tslib 1.14.1 | 0BSD |
 | tslib 2.9.1 | 0BSD |
 | tsyringe 4.10.0 | MIT |
+| usb-serial-for-android 3.12.0 (Android app only) | MIT |
 | w3c-keyname 2.2.8 | MIT |
 
 ## @capacitor/android 8.7.2, @capacitor/core 8.7.2, @capacitor/ios 8.7.2
@@ -1791,6 +1792,33 @@ MIT License
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE
+```
+
+## usb-serial-for-android 3.12.0 (Android app only)
+
+```text
+MIT License
+
+Copyright (c) 2011-2013 Google Inc.
+Copyright (c) 2013 Mike Wakerly
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ## w3c-keyname 2.2.8

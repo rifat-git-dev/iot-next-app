@@ -1,26 +1,30 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="IoT NEXT: say what it should do, watch it work on a 3D board, then send it to a real one" width="100%">
+<img src="docs/banner.png" alt="IoT NEXT IDE: say what it should do, watch it work on a 3D board, then send it to a real one" width="100%">
 
 <br><br>
 
-<h1>IoT NEXT</h1>
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="docs/name-dark.svg"><img src="docs/name-light.svg" alt="IoT NEXT IDE" width="460"></picture></h1>
+
+<b>English</b> &nbsp;•&nbsp; <a href="docs/lang/README.bn.md">বাংলা</a> &nbsp;•&nbsp; <a href="docs/lang/README.hi.md">हिन्दी</a> &nbsp;•&nbsp; <a href="docs/lang/README.ur.md">اردو</a> &nbsp;•&nbsp; <a href="docs/lang/README.ar.md">العربية</a> &nbsp;•&nbsp; <a href="docs/lang/README.es.md">Español</a> &nbsp;•&nbsp; <a href="docs/lang/README.fr.md">Français</a> &nbsp;•&nbsp; <a href="docs/lang/README.it.md">Italiano</a> &nbsp;•&nbsp; <a href="docs/lang/README.zh.md">中文</a> &nbsp;•&nbsp; <a href="docs/lang/README.ja.md">日本語</a> &nbsp;•&nbsp; <a href="docs/lang/README.ko.md">한국어</a> &nbsp;•&nbsp; <a href="docs/lang/README.ru.md">Русский</a> &nbsp;•&nbsp; <a href="docs/lang/README.fil.md">Filipino</a> &nbsp;•&nbsp; <a href="docs/lang/README.th.md">ไทย</a> &nbsp;•&nbsp; <a href="docs/lang/README.la.md">Latina</a>
+
+<br>
 
 <b>Build electronics from one sentence, even if you have never touched a board.</b><br>
 It picks the parts, draws the wires, writes the program and runs it on a 3D board. No internet needed.
 
 <br>
 
-<img alt="Version 0.1.0" src="https://img.shields.io/badge/Version-0.1.0-00A85A?style=for-the-badge">
+<img alt="Version 0.2.0" src="https://img.shields.io/badge/Version-0.2.0-00A85A?style=for-the-badge">
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-0B3B27?style=for-the-badge">
 <img alt="No account" src="https://img.shields.io/badge/Account-not%20needed-D21F2F?style=for-the-badge">
 <img alt="Price: free" src="https://img.shields.io/badge/Price-free-F5B81C?style=for-the-badge">
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-windows-setup.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20128%20MB)-0078D4?style=for-the-badge"></a>
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-linux-x86_64.AppImage"><img alt="Download for Linux" height="42" src="https://img.shields.io/badge/Download-Linux%20(AppImage%2C%20134%20MB)-0B3B27?style=for-the-badge"></a>
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-android.apk"><img alt="Download for Android" height="42" src="https://img.shields.io/badge/Download-Android%20(APK%2C%2011%20MB)-3DDC84?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-windows-setup.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20128%20MB)-0078D4?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-linux-x86_64.AppImage"><img alt="Download for Linux" height="42" src="https://img.shields.io/badge/Download-Linux%20(AppImage%2C%20134%20MB)-0B3B27?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-android.apk"><img alt="Download for Android" height="42" src="https://img.shields.io/badge/Download-Android%20(APK%2C%2011%20MB)-3DDC84?style=for-the-badge"></a>
 <a href="https://rifat-git-dev.github.io/iot-next-app/"><img alt="Open the web app" height="42" src="https://img.shields.io/badge/Open-iPhone%2C%20iPad%20and%20web%20app-D21F2F?style=for-the-badge"></a>
 
 <br><br>
@@ -47,7 +51,7 @@ It picks the parts, draws the wires, writes the program and runs it on a 3D boar
 
 A student has a good idea: a car that avoids walls, a lamp that knows when it is dark, an alarm for gas in the kitchen. Then the trouble starts. Which parts? Which pin? Why does the computer not see the board? Most tools expect you to know the answers already.
 
-**IoT NEXT starts from the idea.** You say what should happen and see it working on the screen within seconds. When you own the parts, it guides you through the cable, the driver and the upload, and tells you clearly when the board is connected.
+**IoT NEXT IDE starts from the idea.** You say what should happen and see it working on the screen within seconds. When you own the parts, it guides you through the cable, the driver and the upload, and tells you clearly when the board is connected.
 
 ---
 
@@ -59,6 +63,7 @@ A student has a good idea: a car that avoids walls, a lamp that knows when it is
 |---|---|
 | **Say it, get it** | One sentence becomes parts, wiring, code and a running board. The helper lives on your device |
 | **3D bench** | Turn the board, follow each wire, press the buttons, warm up the sensor. Signals travel along the wires while the program runs |
+| **Breadboard** | Switch from simple wires to a breadboard and build the project hole by hole. It adds the resistors with their colour rings, and shows only the step you are on |
 | **Five ways to write** | C, C++, Python, JavaScript or blocks. Python, JavaScript and blocks are turned into C++ for the real board |
 | **Coding on a phone** | Change a program by tapping steps and picking values. The keyboard is a choice, not a must |
 | **Old and new hardware** | From the ATmega8 to the ESP32-P4 and Pico 2. A built-in guide says which chips need another tool |
@@ -76,7 +81,9 @@ A student has a good idea: a car that avoids walls, a lamp that knows when it is
 
 | Feature | What you get |
 |---|---|
-| **Control panel** | Switches, sliders, meters and a robot joystick, on the screen, over a cable or over WiFi |
+| **Control panel** | Switches, sliders, meters and a robot joystick, on the screen, by cable, by WiFi or by Bluetooth |
+| **Control from a phone** | An Android phone with an OTG adapter puts the ready-made control program on an Uno, Nano or Mega by itself. An ESP32 speaks Bluetooth on its own, other boards through an HC-05 or HM-10 module |
+| **Control from an iPhone** | A WiFi board brings its own page with your controls. Open its address in Safari and type the key |
 | **Control anything** | A fan, a TV, a pump, or a machine nobody has papers for: relay, infrared, radio and serial, step by step |
 | **Camera** | Notices movement, a colour, a QR code, darkness or a flicker, and can switch something. Pictures stay on the device |
 | **Alerts and care** | Warnings for gas, heat, smoke or an open door, signs of a worn-out sensor, and a maintenance list |
@@ -87,7 +94,7 @@ A student has a good idea: a car that avoids walls, a lamp that knows when it is
 | Feature | What you get |
 |---|---|
 | **Vault** | AES-256 locks your projects. Without the password nobody can open them |
-| **Protected WiFi link** | Three stages between the app and your board: fresh keys, encryption, signed and numbered messages |
+| **Protected link** | Three stages between the app and your WiFi or ESP32 board: fresh keys, encryption, signed and numbered messages. Small boards with a Bluetooth module get signed and numbered orders |
 | **Private by design** | No account, no tracking, no ads. Nothing leaves your device on its own |
 
 ---
@@ -102,7 +109,7 @@ flowchart LR
     D --> E["▶️ Runs on the screen"]
     E -->|works| F["🔌 Real board by USB"]
     E -->|not yet| D
-    F --> G["🕹️ Control panel<br>by cable or WiFi"]
+    F --> G["🕹️ Control panel<br>by cable, WiFi or Bluetooth"]
 ```
 
 ---
@@ -116,6 +123,22 @@ flowchart LR
 | <img src="docs/img/blocks.png" alt="Blocks editor" width="100%"> | <img src="docs/img/parts.png" alt="Parts with 3D pictures" width="100%"> |
 | **Operate what you built** | **Design a drone show** |
 | <img src="docs/img/operate.png" alt="Control panel with switches and meters" width="100%"> | <img src="docs/img/drones.png" alt="A heart made of 200 drones" width="100%"> |
+
+### New in 0.2.0
+
+<div align="center">
+
+<img src="docs/img/breadboard.png" alt="Building a project step by step on a breadboard" width="100%">
+
+**Build it for real, one step at a time.** The green holes show where the part goes
+
+<br>
+
+<img src="docs/img/phone-control.png" alt="A phone controls a board by cable, Bluetooth and WiFi" width="100%">
+
+**A phone is enough.** By cable, by Bluetooth or by WiFi, with a warning when somebody sends a false order
+
+</div>
 
 ### More features
 
@@ -131,7 +154,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="docs/devices.png" alt="IoT NEXT on a computer, a tablet and a phone" width="100%">
+<img src="docs/devices.png" alt="IoT NEXT IDE on a computer, a tablet and a phone" width="100%">
 
 Windows, Linux, Android, and a web app for iPhone and iPad
 
@@ -160,11 +183,11 @@ No parts, no cable and no account needed.
 
 | For | File | Size | How |
 |---|---|--:|---|
-| Windows, installer | [**IoT-NEXT-0.1.0-windows-setup.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-windows-setup.exe) | 128&nbsp;MB | Start the file. Windows 10 or 11, 64 bit |
-| Windows, without installing | [**IoT-NEXT-0.1.0-windows-portable.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-windows-portable.exe) | 117&nbsp;MB | Runs from any folder or a USB stick |
-| Linux, any | [**IoT-NEXT-0.1.0-linux-x86_64.AppImage**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-linux-x86_64.AppImage) | 134&nbsp;MB | Allow it to run, then open it |
-| Linux, Debian and Ubuntu | [**IoT-NEXT-0.1.0-linux-amd64.deb**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-linux-amd64.deb) | 108&nbsp;MB | Open it with the package installer |
-| Android | [**IoT-NEXT-0.1.0-android.apk**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.1.0/IoT-NEXT-0.1.0-android.apk) | 11&nbsp;MB | Allow the installation from your browser when Android asks |
+| Windows, installer | [**IoT-NEXT-IDE-0.2.0-windows-setup.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-windows-setup.exe) | 128&nbsp;MB | Start the file. Windows 10 or 11, 64 bit |
+| Windows, without installing | [**IoT-NEXT-IDE-0.2.0-windows-portable.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-windows-portable.exe) | 117&nbsp;MB | Runs from any folder or a USB stick |
+| Linux, any | [**IoT-NEXT-IDE-0.2.0-linux-x86_64.AppImage**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-linux-x86_64.AppImage) | 134&nbsp;MB | Allow it to run, then open it |
+| Linux, Debian and Ubuntu | [**IoT-NEXT-IDE-0.2.0-linux-amd64.deb**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-linux-amd64.deb) | 108&nbsp;MB | Open it with the package installer |
+| Android | [**IoT-NEXT-IDE-0.2.0-android.apk**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.2.0/IoT-NEXT-IDE-0.2.0-android.apk) | 11&nbsp;MB | Allow the installation from your browser when Android asks |
 
 Windows may say that it does not know the publisher, because the app has no paid certificate yet. Download it only from this page and compare its fingerprint below. If the fingerprint matches, choose **More info** and **Run anyway**.
 
@@ -172,11 +195,11 @@ Windows may say that it does not know the publisher, because the app has no paid
 <summary><b>Fingerprints (SHA-256)</b></summary>
 
 ```
-a21bc012ffcded1967286bf44ac34aeb72c660935cf48c774b9d6fbe1e9eac70  IoT-NEXT-0.1.0-windows-setup.exe
-038f2ace20f0e538d08b2a47bdcf727e6ee098c7e9b991f5d8919ab6170f9e90  IoT-NEXT-0.1.0-windows-portable.exe
-a89da2e53388a0a19cbe49b848674bc111d1f17c93575e3562711746d4d628b1  IoT-NEXT-0.1.0-linux-x86_64.AppImage
-5a4ffb8c6fc089931abd2a99a40822e3847bfce3009b9609e55555be30b35e19  IoT-NEXT-0.1.0-linux-amd64.deb
-1b337a06b5bbad4025777ccfea8e657e644e76e32b667d138174c9b370ffb65e  IoT-NEXT-0.1.0-android.apk
+dce8c8997556941315d72ae6845d657c9ea0a5ca11cad1701ca91b2a42260170  IoT-NEXT-IDE-0.2.0-windows-setup.exe
+e6c9066af95ed4bfd319e48dde3fe3cbf4654b85a3cec9d8884c1a3fe3ecc572  IoT-NEXT-IDE-0.2.0-windows-portable.exe
+11780d9e04352837c1a46c5c2eb9a7ecc871dec74754503a5abb3e000229cf03  IoT-NEXT-IDE-0.2.0-linux-x86_64.AppImage
+2fd0ca7c5fbd0780457aacadc8c6f1ffc4ae418de10d90c6015dbe62501c1d1f  IoT-NEXT-IDE-0.2.0-linux-amd64.deb
+13c911c59c8c31c072df2ac67431f0b9c9ecb6d3d413cafcca908deeaa0b723e  IoT-NEXT-IDE-0.2.0-android.apk
 ```
 
 On Windows: `Get-FileHash file.exe`. On Linux: `sha256sum file`.
@@ -185,9 +208,19 @@ On Windows: `Get-FileHash file.exe`. On Linux: `sha256sum file`.
 
 **iPhone and iPad:** open the [web app](https://rifat-git-dev.github.io/iot-next-app/) in Safari, tap Share, then **Add to Home Screen**. It works offline after the first visit. The same link works in every new browser.
 
-**Uploads to a real board** need the Windows or Linux app. Phones and tablets use your computer for that. There is no Mac version yet.
+**Uploads to a real board** need the Windows or Linux app. From an Android phone you can load the ready-made control program on an Uno, Nano or Mega by cable; for your own programs the phone uses your computer. There is no Mac version yet.
 
-**From a phone to a board:** open **Settings** in the desktop app, switch on **Use it from my phone**, open the address it shows on the phone and type the six digits. The phone talks to your computer over the home WiFi, encrypted.
+### Control a board from a phone
+
+| Your board | Android app | iPhone, iPad and other phones |
+|---|---|---|
+| **Uno, Nano, Pro Mini, Mega** | By cable with an OTG adapter, or by Bluetooth with an HC-05 or HM-10 module. The app puts the control program on the board | Not directly |
+| **ESP32 with Bluetooth** | By Bluetooth or WiFi, after a computer has put the panel on it once | In the browser, on the page of the board |
+| **Other ESP32, ESP8266** | By WiFi, or by Bluetooth with a module, after a computer has put the panel on it once | In the browser, on the page of the board |
+
+Open **Operate**, choose **By cable**, **By WiFi** or **By Bluetooth**, and the app says what to do next.
+
+**Your own program from a phone:** open **Settings** in the desktop app, switch on **Use it from my phone**, open the address it shows on the phone and type the six digits. The phone talks to your computer over the home WiFi, encrypted.
 
 ---
 
@@ -197,12 +230,13 @@ These numbers come from automatic tests of this version.
 
 | Checked | Result |
 |---|---|
-| **Programs for real boards** | 1,510 of 1,510 compiled with the original compilers, for 18 boards from the Uno to the ESP32-P4 and Pico 2 |
-| **Core, helper and languages** | 1,099 of 1,099 checks passed |
+| **Programs for real boards** | 1,543 of 1,543 compiled with the original compilers, for 24 boards from the Uno to the ESP32-P4 and Pico 2. The 40 new or changed ones were compiled for this version, the others are the same as in 0.1.0 |
+| **Core, helper and languages** | 1,185 of 1,185 checks passed |
 | **Attacks on the app, the vault, the bridge and the board link** | 39 of 39 checks passed |
 | **Every screen in Chrome** | 17 of 17 steps on a computer, 3 of 3 on a phone |
 | **Every screen in the engine of Safari** | iPhone and iPad sizes, upright and sideways, all passed |
-| **Packed apps** | Windows: 9 of 9 checks. Linux: starts on Ubuntu 24.04. Android 15 emulator: built a project and saved a report |
+| **Packed apps** | Windows: 9 of 9 checks, and it compiled an ESP32 program itself. Linux: both files start on Ubuntu 24.04. Android 15 emulator: 21 of 21 checks, projects from 0.1.0 are still there after the update |
+| **Phone control** | 7 of 7 steps by cable, Bluetooth and WiFi against a simulated board that runs the real boot programs. The page of the board passed in Chrome and in the engine of Safari |
 | **Offline** | Reloaded without a network and kept working. No request left the computer during the tests |
 
 ---
@@ -213,9 +247,10 @@ These numbers come from automatic tests of this version.
 |---|---|
 | **Vault** | Your password becomes a key through 600,000 rounds of PBKDF2, and AES-256-GCM locks each project |
 | **Link to your board** | Fresh keys at each start, encrypted orders and readings, and a signature with a number that only rises. A copied order is worth nothing, and you get a warning when somebody tries |
+| **Small boards** | Every order carries a signature (HalfSipHash) and a number. Copied, changed or invented orders are refused, and you see a warning |
 | **Lost connection** | Motors stop within a second and the board looks for the network again. You can give it a second network |
 | **Home bridge** | TLS, a six-digit code, a lock after five wrong tries, and no access from other websites |
-| **Drones** | A Tello comes without a password. IoT NEXT can give it one, and warns when its answers do not fit |
+| **Drones** | A Tello comes without a password. IoT NEXT IDE can give it one, and warns when its answers do not fit |
 
 No program can promise that it can never be hacked. If you find a weakness, please write to [msrifat1@gmail.com](mailto:msrifat1@gmail.com) before you publish it.
 
@@ -225,7 +260,10 @@ No program can promise that it can never be hacked. If you find a weakness, plea
 
 - **Not tried on real hardware yet.** The programs were translated by the real compilers and ran on the virtual board, but no board, camera, Tello or Crazyflie was connected during the tests.
 - **Phones and tablets:** Android ran on an emulator, iPhone and iPad in the engine of Safari. No real phone or tablet was used. The Mac version has not been built.
-- **Phones cannot upload over USB.** The phone uses your computer for that.
+- **A phone cannot translate your own program.** By cable it loads the ready-made control program, with up to 12 controls and 4 servos. For everything else it uses your computer. Phone control ran on a simulated board with the real boot programs of Uno, Nano and Mega; no real cable, adapter or Bluetooth module was tried.
+- **Small boards with a Bluetooth module** check a signature on every order, but have no room for encryption. Someone nearby could read the sensor values.
+- **The page of a WiFi board** reaches the phone without encryption. Orders and readings are protected, but use the page only in a WiFi you trust.
+- **Breadboard:** parts such as motors, displays and modules stay beside it and get wires. Compare the names printed on your part, because makers use different pin orders
 - **Very special parts**, such as scanning lasers, 60 GHz radar, Dynamixel servos or FOC motor control, need one more library. FPGAs, PIC, 8051 and Linux boards such as the Raspberry Pi 5 need their own tools. The app says so.
 - **Translations** still need a check by native readers. Missions, part names and descriptions and the helper are in English, and so are the sentences you type.
 - **Danger sensors are for learning.** They do not replace a certified smoke or gas alarm.
@@ -237,11 +275,11 @@ No program can promise that it can never be hacked. If you find a weakness, plea
 
 <table><tr>
 <td width="150"><img src="docs/maker.jpg" alt="Md Shahriar Rifat" width="130"></td>
-<td><h3>Md Shahriar Rifat</h3>Designer and developer of IoT NEXT<br>Department of CSE, Bangladesh University<br><br><a href="https://github.com/rifat-git-dev"><img alt="GitHub: rifat-git-dev" src="https://img.shields.io/badge/GitHub-rifat--git--dev-181717?logo=github&logoColor=white"></a> <a href="mailto:msrifat1@gmail.com"><img alt="Email: msrifat1@gmail.com" src="https://img.shields.io/badge/Email-msrifat1%40gmail.com-D21F2F?logo=gmail&logoColor=white"></a><br><br>msrifat1@gmail.com</td>
+<td><h3>Md Shahriar Rifat</h3>Designer and developer of IoT NEXT IDE<br>Department of CSE, Bangladesh University<br><br><a href="https://github.com/rifat-git-dev"><img alt="GitHub: rifat-git-dev" src="https://img.shields.io/badge/GitHub-rifat--git--dev-181717?logo=github&logoColor=white"></a> <a href="mailto:msrifat1@gmail.com"><img alt="Email: msrifat1@gmail.com" src="https://img.shields.io/badge/Email-msrifat1%40gmail.com-D21F2F?logo=gmail&logoColor=white"></a><br><br>msrifat1@gmail.com</td>
 </tr></table>
 
 ## Licence
 
-© 2026 Md Shahriar Rifat. **All rights reserved.** You may use the released apps free of charge. The source code is not public. You may not copy, change, publish or sell the app or its design without written permission. What you build with IoT NEXT belongs to you. The full text is in [LICENSE](LICENSE), and the open-source parts inside are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
+© 2026 Md Shahriar Rifat. **All rights reserved.** You may use the released apps free of charge. The source code is not public. You may not copy, change, publish or sell the app or its design without written permission. What you build with IoT NEXT IDE belongs to you. The full text is in [LICENSE](LICENSE), and the open-source parts inside are listed in [THIRD-PARTY.md](THIRD-PARTY.md).
 
-IoT NEXT is an independent project and is not affiliated with Arduino. Product names belong to their owners.
+IoT NEXT IDE is an independent project and is not affiliated with Arduino. Product names belong to their owners.
