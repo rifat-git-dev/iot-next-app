@@ -66,11 +66,8 @@ What should it do?|何をさせますか？
 Turn on a lamp when it gets dark|暗くなったらランプをつける
 Make it|作る
 I have never done this|初めてです
-Ten small steps, nothing to buy.|10 の小さなステップ。買うものはありません。
 I can write code|コードが書けます
-C, C++, Python, JavaScript or blocks.|C、C++、Python、JavaScript、またはブロック。
 I want to control a device|機器を操作したい
-A fan, a TV, a pump, a machine nobody knows.|扇風機、テレビ、ポンプ、正体不明の機械。
 Guidebook|ガイドブック
 Missions|ミッション
 Student projects|学生プロジェクト
@@ -112,7 +109,6 @@ I do not know|わかりません
 Panel|パネル
 Camera|カメラ
 Alerts and care|警報と手入れ
-Virtual board|仮想ボード
 By cable|ケーブルで
 By WiFi|WiFi で
 Connected|接続済み
@@ -163,7 +159,6 @@ Read its messages|メッセージを読む
 Save as an Arduino project|Arduino プロジェクトとして保存
 Sky show|空のショー
 Fly one|1 機を飛ばす
-Real drone|本物のドローン
 Take off|離陸
 Land|着陸
 Play|再生
@@ -188,8 +183,6 @@ Use it from my phone|スマホから使う
 Made by|作者
 No account, no tracking, no ads.|アカウントなし、追跡なし、広告なし。
 Press Run first.|先に「実行」を押してください。
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|文を 1 つ書いてください。IoT NEXT IDE が部品を選び、配線を描き、コードを書いて、横のボードで動かします。ネットも部品もいりません。
-It is running. Touch the parts, or look inside.|動いています。部品に触るか、中を見てみましょう。
 Ready to run.|実行できます。
 Look inside|中を見る
 Assistant|アシスタント
@@ -223,7 +216,6 @@ Press Start first.|先に「スタート」を押してください。
 No board is connected.|ボードが接続されていません。
 This board has no WiFi|このボードには WiFi がありません
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|この画面の停止は補助であり、安全装置ではありません。人を傷つけるおそれのあるものには、電源を切る本物の非常停止スイッチが必要です。
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|警告はアプリが開いている間だけ届きます。認証された煙やガスの警報器の代わりにはなりません。
 Make a driver|ドライバーを作る
 Show the program|プログラムを見る
 This project is locked|このプロジェクトはロックされています
@@ -273,9 +265,6 @@ Switching power|電源の切り替え
 Radio and network|無線とネットワーク
 Tags, position and people|カード・位置・人
 Memory, clocks and helper chips|メモリ・時計・補助チップ
-Works on the virtual board|仮想ボードで動きます
-Its pins show on the virtual board|仮想ボードではピンだけ見えます
-Needs the real part|本物の部品が必要です
 This part does not work directly with the|この部品を直接使えないボード：
 Your board|あなたのボード
 My control panel|自分の操作パネル
@@ -771,4 +760,44 @@ Use the changed panel|変更したパネルを使う
 It is on it already, connect|もう入っています、接続する
 Choose working pins for me|使えるピンを選んでもらう
 hold|押し続ける
+Practice|練習
+Real|本物
+Practice or real|練習か本物か
+Only on the screen|画面の中だけ
+Real parts will move|本物の部品が動きます
+The picture only shows the wires|絵は配線だけを示します
+Make it real|本物にする
+Try it on the screen first. Then make it real.|まず画面で試して、それから本物にしよう。
+Explain|説明
+Running|動作中
+Join the wires like in the picture|絵のとおりに配線する
+This needs a computer.|これにはパソコンが必要です。
+only its pins|ピンだけ
+It is running. Touch the parts.|動いています。部品にさわってみよう。
+One download, about 22 MB.|ダウンロードは一度だけ、約 22 MB。
+This does not replace a certified smoke or gas alarm.|認証された煙やガスの警報器の代わりにはなりません。
+Nothing has happened.|何も起きていません。
+Flight plan|飛行プラン
+Fly it|飛ばす
+Add an order|命令を追加
+Start over|最初から
+Hold still|その場で止まる
+Fly a real Tello|本物の Tello を飛ばす
+Find my drone|ドローンを探す
+Your drone|あなたのドローン
+Camera on|カメラをつける
+Camera off|カメラを消す
+Come back here.|ここに戻ってください。
+Time|時間
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|ウェブページからはドローンに届きません。デスクトップアプリかホームブリッジで開いてください。
+Design the show|ショーを作る
+Draw your own|自分で描く
+Order|命令
+First, the board tools|まずボード用ツール
+No idea what the device is?|何の機器かわからない？
+Start a new one|新しく始める
+On this device|この端末の中
+Switch the drone on and wait until its light blinks yellow.|ドローンの電源を入れ、ライトが黄色く点滅するまで待ちます。
+Join its WiFi on this computer. The name starts with TELLO.|このパソコンをドローンの WiFi につなぎます。名前は TELLO で始まります。
+Connection|接続
 `;export{e as default};

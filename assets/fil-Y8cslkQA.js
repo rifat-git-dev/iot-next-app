@@ -66,11 +66,8 @@ What should it do?|Ano ang dapat nitong gawin?
 Turn on a lamp when it gets dark|Buksan ang ilaw kapag madilim
 Make it|Gawin
 I have never done this|Hindi ko pa ito nagawa
-Ten small steps, nothing to buy.|Sampung maliliit na hakbang, walang bibilhin.
 I can write code|Marunong akong mag-code
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript o mga bloke.
 I want to control a device|Gusto kong kontrolin ang isang gamit
-A fan, a TV, a pump, a machine nobody knows.|Bentilador, TV, bomba, o makinang hindi kilala.
 Guidebook|Aklat ng gabay
 Missions|Mga misyon
 Student projects|Mga proyekto ng estudyante
@@ -112,7 +109,6 @@ I do not know|Hindi ko alam
 Panel|Panel
 Camera|Kamera
 Alerts and care|Mga babala at alaga
-Virtual board|Virtual na board
 By cable|Sa kable
 By WiFi|Sa WiFi
 Connected|Nakakonekta
@@ -163,7 +159,6 @@ Read its messages|Basahin ang mga mensahe nito
 Save as an Arduino project|I-save bilang proyektong Arduino
 Sky show|Palabas sa langit
 Fly one|Magpalipad ng isa
-Real drone|Totoong drone
 Take off|Lumipad
 Land|Lumapag
 Play|I-play
@@ -188,8 +183,6 @@ Use it from my phone|Gamitin sa telepono ko
 Made by|Gawa ni
 No account, no tracking, no ads.|Walang account, walang pagsubaybay, walang patalastas.
 Press Run first.|Pindutin muna ang Patakbuhin.
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Sumulat ng isang pangungusap. Pipili ang IoT NEXT IDE ng piyesa, iguguhit ang mga kawad, isusulat ang code at patatakbuhin ito sa board sa tabi. Hindi kailangan ng internet o gamit.
-It is running. Touch the parts, or look inside.|Tumatakbo na. Hawakan ang mga piyesa, o tingnan ang loob.
 Ready to run.|Handa nang patakbuhin.
 Look inside|Tingnan ang loob
 Assistant|Katulong
@@ -223,7 +216,6 @@ Press Start first.|Pindutin muna ang Simula.
 No board is connected.|Walang nakakonektang board.
 This board has no WiFi|Walang WiFi ang board na ito
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Tulong lang ang paghinto sa screen na ito, hindi ito kagamitang pangkaligtasan. Ang anumang makakasakit ng tao ay kailangan ng totoong emergency switch na pumuputol ng kuryente.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Dumarating lang ang babala habang bukas ang app. Hindi nito pinapalitan ang sertipikadong alarma sa usok o gas.
 Make a driver|Gumawa ng driver
 Show the program|Ipakita ang programa
 This project is locked|Naka-lock ang proyektong ito
@@ -273,9 +265,6 @@ Switching power|Mga switch ng kuryente
 Radio and network|Radyo at network
 Tags, position and people|Mga card, lokasyon at tao
 Memory, clocks and helper chips|Memorya, orasan at katulong na chip
-Works on the virtual board|Gumagana sa virtual na board
-Its pins show on the virtual board|Mga pin lang ang makikita sa virtual na board
-Needs the real part|Kailangan ang totoong piyesa
 This part does not work directly with the|Hindi direktang gumagana ang piyesang ito sa
 Your board|Ang board mo
 My control panel|Ang control panel ko
@@ -771,4 +760,44 @@ Use the changed panel|Gamitin ang binagong panel
 It is on it already, connect|Nandoon na ito, kumonekta
 Choose working pins for me|Pumili ng gumaganang pin para sa akin
 hold|pindutin nang matagal
+Practice|Pagsasanay
+Real|Totoo
+Practice or real|Pagsasanay o totoo
+Only on the screen|Sa screen lang
+Real parts will move|Gagalaw ang totoong piyesa
+The picture only shows the wires|Mga kable lang ang ipinapakita ng larawan
+Make it real|Gawing totoo
+Try it on the screen first. Then make it real.|Subukan muna sa screen. Saka gawing totoo.
+Explain|Ipaliwanag
+Running|Tumatakbo
+Join the wires like in the picture|Ikabit ang mga kable gaya ng nasa larawan
+This needs a computer.|Kailangan nito ng computer.
+only its pins|mga pin lang nito
+It is running. Touch the parts.|Tumatakbo na. Hawakan ang mga piyesa.
+One download, about 22 MB.|Isang download, mga 22 MB.
+This does not replace a certified smoke or gas alarm.|Hindi nito mapapalitan ang sertipikadong alarma sa usok o gas.
+Nothing has happened.|Walang nangyari.
+Flight plan|Plano ng lipad
+Fly it|Paliparin
+Add an order|Magdagdag ng utos
+Start over|Magsimula muli
+Hold still|Huwag gumalaw
+Fly a real Tello|Magpalipad ng totoong Tello
+Find my drone|Hanapin ang drone ko
+Your drone|Ang drone mo
+Camera on|Buksan ang kamera
+Camera off|Isara ang kamera
+Come back here.|Bumalik dito.
+Time|Oras
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|Hindi maabot ng web page ang drone. Buksan ito sa desktop app o sa home bridge.
+Design the show|Idisenyo ang palabas
+Draw your own|Gumuhit ng sarili mo
+Order|Utos
+First, the board tools|Una, ang mga tool ng board
+No idea what the device is?|Hindi alam kung anong aparato ito?
+Start a new one|Magsimula ng bago
+On this device|Sa device na ito
+Switch the drone on and wait until its light blinks yellow.|Buksan ang drone at hintaying kumurap nang dilaw ang ilaw nito.
+Join its WiFi on this computer. The name starts with TELLO.|Ikonekta ang computer na ito sa WiFi nito. Nagsisimula sa TELLO ang pangalan.
+Connection|Koneksiyon
 `;export{e as default};

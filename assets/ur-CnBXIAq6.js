@@ -66,11 +66,8 @@ What should it do?|اسے کیا کرنا چاہیے؟
 Turn on a lamp when it gets dark|اندھیرا ہونے پر لیمپ جلاؤ
 Make it|بناؤ
 I have never done this|میں نے یہ کبھی نہیں کیا
-Ten small steps, nothing to buy.|دس چھوٹے قدم، کچھ خریدنا نہیں۔
 I can write code|میں کوڈ لکھ سکتا ہوں
-C, C++, Python, JavaScript or blocks.|C، C++، Python، JavaScript یا بلاکس۔
 I want to control a device|میں کوئی آلہ کنٹرول کرنا چاہتا ہوں
-A fan, a TV, a pump, a machine nobody knows.|پنکھا، ٹی وی، پمپ، یا انجان مشین۔
 Guidebook|رہنما کتاب
 Missions|مشن
 Student projects|طلبہ کے منصوبے
@@ -112,7 +109,6 @@ I do not know|مجھے نہیں معلوم
 Panel|پینل
 Camera|کیمرہ
 Alerts and care|انتباہ اور دیکھ بھال
-Virtual board|مجازی بورڈ
 By cable|کیبل سے
 By WiFi|وائی فائی سے
 Connected|جڑا ہوا
@@ -163,7 +159,6 @@ Read its messages|اس کے پیغامات پڑھیں
 Save as an Arduino project|Arduino منصوبے کے طور پر محفوظ کریں
 Sky show|آسمانی شو
 Fly one|ایک اڑائیں
-Real drone|اصلی ڈرون
 Take off|اڑان بھریں
 Land|اتاریں
 Play|چلائیں
@@ -188,8 +183,6 @@ Use it from my phone|اسے میرے فون سے چلائیں
 Made by|بنانے والے
 No account, no tracking, no ads.|نہ اکاؤنٹ، نہ نگرانی، نہ اشتہار۔
 Press Run first.|پہلے چلاؤ دبائیں۔
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|ایک جملہ لکھیں۔ IoT NEXT IDE پرزے چنتا ہے، تاریں جوڑتا ہے، کوڈ لکھتا ہے اور ساتھ والے بورڈ پر چلاتا ہے۔ نہ انٹرنیٹ چاہیے نہ سامان۔
-It is running. Touch the parts, or look inside.|یہ چل رہا ہے۔ پرزوں کو چھوئیں یا اندر دیکھیں۔
 Ready to run.|چلنے کے لیے تیار۔
 Look inside|اندر دیکھیں
 Assistant|مددگار
@@ -223,7 +216,6 @@ Press Start first.|پہلے آغاز دبائیں۔
 No board is connected.|کوئی بورڈ جڑا نہیں ہے۔
 This board has no WiFi|اس بورڈ میں وائی فائی نہیں ہے
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|اس اسکرین کا اسٹاپ صرف مدد ہے، حفاظتی آلہ نہیں۔ جو چیز کسی کو زخمی کر سکتی ہے اسے بجلی کاٹنے والا اصلی ہنگامی سوئچ چاہیے۔
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|انتباہ صرف تب آتے ہیں جب ایپ کھلی ہو۔ یہ تصدیق شدہ دھوئیں یا گیس کے الارم کی جگہ نہیں لیتے۔
 Make a driver|ڈرائیور بنائیں
 Show the program|پروگرام دکھائیں
 This project is locked|یہ منصوبہ مقفل ہے
@@ -273,9 +265,6 @@ Switching power|بجلی کے سوئچ
 Radio and network|ریڈیو اور نیٹ ورک
 Tags, position and people|کارڈ، مقام اور لوگ
 Memory, clocks and helper chips|میموری، گھڑیاں اور مددگار چپس
-Works on the virtual board|مجازی بورڈ پر چلتا ہے
-Its pins show on the virtual board|مجازی بورڈ پر صرف پنیں دکھتی ہیں
-Needs the real part|اصلی پرزہ چاہیے
 This part does not work directly with the|یہ پرزہ اس بورڈ کے ساتھ براہ راست نہیں چلتا:
 Your board|آپ کا بورڈ
 My control panel|میرا کنٹرول پینل
@@ -771,4 +760,44 @@ Use the changed panel|بدلا ہوا پینل استعمال کریں
 It is on it already, connect|بورڈ پر پہلے سے ہے، جوڑیں
 Choose working pins for me|میرے لیے درست پنیں چنیں
 hold|دبائے رکھیں
+Practice|مشق
+Real|اصلی
+Practice or real|مشق یا اصلی
+Only on the screen|صرف سکرین پر
+Real parts will move|اصلی پرزے حرکت کریں گے
+The picture only shows the wires|تصویر صرف تاریں دکھاتی ہے
+Make it real|اصلی بنائیں
+Try it on the screen first. Then make it real.|پہلے سکرین پر آزمائیں۔ پھر اصلی بنائیں۔
+Explain|وضاحت
+Running|چل رہا ہے
+Join the wires like in the picture|تاریں تصویر کی طرح جوڑیں
+This needs a computer.|اس کے لیے کمپیوٹر چاہیے۔
+only its pins|صرف پنیں
+It is running. Touch the parts.|یہ چل رہا ہے۔ پرزوں کو چھوئیں۔
+One download, about 22 MB.|ایک ڈاؤن لوڈ، تقریباً 22 MB۔
+This does not replace a certified smoke or gas alarm.|یہ دھوئیں یا گیس کے منظور شدہ الارم کا متبادل نہیں۔
+Nothing has happened.|کچھ نہیں ہوا۔
+Flight plan|اڑان کا منصوبہ
+Fly it|اڑائیں
+Add an order|حکم شامل کریں
+Start over|دوبارہ شروع کریں
+Hold still|وہیں رکیں
+Fly a real Tello|اصلی Tello اڑائیں
+Find my drone|میرا ڈرون ڈھونڈیں
+Your drone|آپ کا ڈرون
+Camera on|کیمرا آن
+Camera off|کیمرا بند
+Come back here.|یہاں واپس آئیں۔
+Time|وقت
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|ویب صفحہ ڈرون تک نہیں پہنچ سکتا۔ اسے ڈیسک ٹاپ ایپ یا ہوم برج سے کھولیں۔
+Design the show|شو بنائیں
+Draw your own|خود بنائیں
+Order|حکم
+First, the board tools|پہلے بورڈ کے اوزار
+No idea what the device is?|معلوم نہیں یہ کون سا آلہ ہے؟
+Start a new one|نیا شروع کریں
+On this device|اس آلے پر
+Switch the drone on and wait until its light blinks yellow.|ڈرون آن کریں اور پیلی بتی جھپکنے تک انتظار کریں۔
+Join its WiFi on this computer. The name starts with TELLO.|اس کمپیوٹر پر ڈرون کے WiFi سے جڑیں۔ نام TELLO سے شروع ہوتا ہے۔
+Connection|رابطہ
 `;export{e as default};

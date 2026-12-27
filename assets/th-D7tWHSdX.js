@@ -66,11 +66,8 @@ What should it do?|ให้ทำอะไรดี?
 Turn on a lamp when it gets dark|เปิดไฟเมื่อมืด
 Make it|สร้างเลย
 I have never done this|ฉันไม่เคยทำมาก่อน
-Ten small steps, nothing to buy.|สิบขั้นเล็ก ๆ ไม่ต้องซื้ออะไร
 I can write code|ฉันเขียนโค้ดได้
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript หรือบล็อก
 I want to control a device|ฉันอยากควบคุมอุปกรณ์
-A fan, a TV, a pump, a machine nobody knows.|พัดลม ทีวี ปั๊มน้ำ หรือเครื่องที่ไม่มีใครรู้จัก
 Guidebook|หนังสือคู่มือ
 Missions|ภารกิจ
 Student projects|โครงงานนักเรียน
@@ -112,7 +109,6 @@ I do not know|ฉันไม่รู้
 Panel|แผงควบคุม
 Camera|กล้อง
 Alerts and care|แจ้งเตือนและดูแล
-Virtual board|บอร์ดเสมือน
 By cable|ผ่านสาย
 By WiFi|ผ่าน WiFi
 Connected|เชื่อมต่อแล้ว
@@ -163,7 +159,6 @@ Read its messages|อ่านข้อความจากบอร์ด
 Save as an Arduino project|บันทึกเป็นโครงงาน Arduino
 Sky show|โชว์บนฟ้า
 Fly one|บินหนึ่งลำ
-Real drone|โดรนจริง
 Take off|บินขึ้น
 Land|ลงจอด
 Play|เล่น
@@ -188,8 +183,6 @@ Use it from my phone|ใช้จากโทรศัพท์ของฉั�
 Made by|ผู้สร้าง
 No account, no tracking, no ads.|ไม่ต้องมีบัญชี ไม่ติดตาม ไม่มีโฆษณา
 Press Run first.|กดรันก่อน
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|เขียนหนึ่งประโยค IoT NEXT IDE จะเลือกชิ้นส่วน วาดสายไฟ เขียนโค้ด และรันบนบอร์ดข้าง ๆ ไม่ต้องใช้เน็ตหรืออุปกรณ์จริง
-It is running. Touch the parts, or look inside.|กำลังทำงาน ลองแตะชิ้นส่วนหรือดูข้างใน
 Ready to run.|พร้อมรัน
 Look inside|ดูข้างใน
 Assistant|ผู้ช่วย
@@ -223,7 +216,6 @@ Press Start first.|กดเริ่มก่อน
 No board is connected.|ไม่มีบอร์ดเชื่อมต่ออยู่
 This board has no WiFi|บอร์ดนี้ไม่มี WiFi
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|ปุ่มหยุดบนหน้าจอนี้เป็นเพียงตัวช่วย ไม่ใช่อุปกรณ์ความปลอดภัย สิ่งที่ทำให้คนบาดเจ็บได้ต้องมีสวิตช์ฉุกเฉินจริงที่ตัดไฟ
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|คำเตือนมาเฉพาะตอนที่แอปเปิดอยู่ และใช้แทนเครื่องเตือนควันหรือแก๊สที่ได้รับรองไม่ได้
 Make a driver|สร้างไดรเวอร์
 Show the program|แสดงโปรแกรม
 This project is locked|โครงงานนี้ถูกล็อก
@@ -273,9 +265,6 @@ Switching power|สวิตช์ไฟฟ้า
 Radio and network|วิทยุและเครือข่าย
 Tags, position and people|บัตร ตำแหน่ง และคน
 Memory, clocks and helper chips|หน่วยความจำ นาฬิกา และชิปช่วยงาน
-Works on the virtual board|ใช้ได้บนบอร์ดเสมือน
-Its pins show on the virtual board|เห็นเฉพาะขาบนบอร์ดเสมือน
-Needs the real part|ต้องใช้ชิ้นส่วนจริง
 This part does not work directly with the|ชิ้นส่วนนี้ใช้โดยตรงไม่ได้กับ
 Your board|บอร์ดของคุณ
 My control panel|แผงควบคุมของฉัน
@@ -771,4 +760,44 @@ Use the changed panel|ใช้แผงที่เปลี่ยนแล้�
 It is on it already, connect|อยู่บนบอร์ดแล้ว เชื่อมต่อเลย
 Choose working pins for me|เลือกขาที่ใช้ได้ให้ฉัน
 hold|กดค้าง
+Practice|ฝึก
+Real|ของจริง
+Practice or real|ฝึกหรือของจริง
+Only on the screen|อยู่บนจอเท่านั้น
+Real parts will move|ชิ้นส่วนจริงจะขยับ
+The picture only shows the wires|ภาพแสดงแค่สายไฟ
+Make it real|ทำให้เป็นจริง
+Try it on the screen first. Then make it real.|ลองบนจอก่อน แล้วค่อยทำให้เป็นจริง
+Explain|คำอธิบาย
+Running|กำลังทำงาน
+Join the wires like in the picture|ต่อสายตามภาพ
+This needs a computer.|ต้องใช้คอมพิวเตอร์
+only its pins|แค่ขาของมัน
+It is running. Touch the parts.|กำลังทำงาน ลองแตะชิ้นส่วนดู
+One download, about 22 MB.|ดาวน์โหลดครั้งเดียว ประมาณ 22 MB
+This does not replace a certified smoke or gas alarm.|ใช้แทนเครื่องเตือนควันหรือแก๊สที่ผ่านการรับรองไม่ได้
+Nothing has happened.|ยังไม่มีอะไรเกิดขึ้น
+Flight plan|แผนการบิน
+Fly it|บินเลย
+Add an order|เพิ่มคำสั่ง
+Start over|เริ่มใหม่
+Hold still|หยุดนิ่ง
+Fly a real Tello|บิน Tello ของจริง
+Find my drone|หาโดรนของฉัน
+Your drone|โดรนของคุณ
+Camera on|เปิดกล้อง
+Camera off|ปิดกล้อง
+Come back here.|กลับมาที่นี่
+Time|เวลา
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|หน้าเว็บติดต่อโดรนไม่ได้ ให้เปิดในแอปบนคอมพิวเตอร์หรือผ่านโฮมบริดจ์
+Design the show|ออกแบบการแสดง
+Draw your own|วาดเอง
+Order|คำสั่ง
+First, the board tools|เริ่มจากเครื่องมือของบอร์ด
+No idea what the device is?|ไม่รู้ว่าเป็นอุปกรณ์อะไรใช่ไหม
+Start a new one|เริ่มงานใหม่
+On this device|ในเครื่องนี้
+Switch the drone on and wait until its light blinks yellow.|เปิดโดรนแล้วรอจนไฟกะพริบสีเหลือง
+Join its WiFi on this computer. The name starts with TELLO.|ต่อคอมพิวเตอร์นี้กับ WiFi ของโดรน ชื่อขึ้นต้นด้วย TELLO
+Connection|การเชื่อมต่อ
 `;export{e as default};

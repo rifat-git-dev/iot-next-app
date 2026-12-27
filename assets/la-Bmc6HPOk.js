@@ -66,11 +66,8 @@ What should it do?|Quid facere debet?
 Turn on a lamp when it gets dark|Accende lucernam cum tenebrae sunt
 Make it|Fac
 I have never done this|Numquam hoc feci
-Ten small steps, nothing to buy.|Decem gradus parvi, nihil emendum.
 I can write code|Codicem scribere possum
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript vel cubi.
 I want to control a device|Machinam regere volo
-A fan, a TV, a pump, a machine nobody knows.|Flabellum, televisorium, antlia, machina ignota.
 Guidebook|Liber dux
 Missions|Munera
 Student projects|Opera discipulorum
@@ -112,7 +109,6 @@ I do not know|Nescio
 Panel|Tabella
 Camera|Camera
 Alerts and care|Monita et cura
-Virtual board|Tabula ficta
 By cable|Per funem
 By WiFi|Per WiFi
 Connected|Conexum
@@ -163,7 +159,6 @@ Read its messages|Lege nuntios eius
 Save as an Arduino project|Serva ut opus Arduino
 Sky show|Spectaculum caeli
 Fly one|Unum volare fac
-Real drone|Dronus verus
 Take off|Evola
 Land|Descende
 Play|Lude
@@ -188,8 +183,6 @@ Use it from my phone|Utere e telephono meo
 Made by|Fecit
 No account, no tracking, no ads.|Sine ratione, sine vestigatione, sine praeconio.
 Press Run first.|Primum preme Age.
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Scribe unam sententiam. IoT NEXT IDE partes eligit, fila ducit, codicem scribit et in tabula iuxta posita agit. Nec interrete nec instrumentis opus est.
-It is running. Touch the parts, or look inside.|Operatur. Tange partes, aut intus specta.
 Ready to run.|Paratum est.
 Look inside|Specta intus
 Assistant|Adiutor
@@ -223,7 +216,6 @@ Press Start first.|Primum preme Initium.
 No board is connected.|Nulla tabula conexa est.
 This board has no WiFi|Haec tabula WiFi non habet
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Haec clavis sistendi adiuvat, sed non est instrumentum salutis. Quidquid hominem laedere potest, vera clavi eget quae vim electricam abscindit.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Monita tantum veniunt dum programma apertum est. Pro indice fumi vel gasi probato non valent.
 Make a driver|Fac moderatorem
 Show the program|Monstra programma
 This project is locked|Hoc opus obseratum est
@@ -273,9 +265,6 @@ Switching power|Claves vis electricae
 Radio and network|Radiophonia et rete
 Tags, position and people|Tesserae, locus et homines
 Memory, clocks and helper chips|Memoria, horologia et lamellae adiutrices
-Works on the virtual board|In tabula ficta operatur
-Its pins show on the virtual board|Clavi tantum in tabula ficta apparent
-Needs the real part|Vera parte opus est
 This part does not work directly with the|Haec pars non recta operatur cum
 Your board|Tabula tua
 My control panel|Tabella mea
@@ -771,4 +760,44 @@ Use the changed panel|Utere tabella mutata
 It is on it already, connect|Iam in ea est, coniunge
 Choose working pins for me|Elige mihi aciculas aptas
 hold|tene pressum
+Practice|Exercitatio
+Real|Verum
+Practice or real|Exercitatio an verum
+Only on the screen|Tantum in quadro
+Real parts will move|Verae partes movebuntur
+The picture only shows the wires|Pictura fila tantum monstrat
+Make it real|Fac verum
+Try it on the screen first. Then make it real.|Primum in quadro tempta. Deinde fac verum.
+Explain|Explica
+Running|Currit
+Join the wires like in the picture|Iunge fila sicut in pictura
+This needs a computer.|Ad hoc computatro opus est.
+only its pins|clavi eius tantum
+It is running. Touch the parts.|Currit. Tange partes.
+One download, about 22 MB.|Semel deponendum, circa 22 MB.
+This does not replace a certified smoke or gas alarm.|Hoc probatum fumi aut gasi indicem non supplet.
+Nothing has happened.|Nihil accidit.
+Flight plan|Consilium volandi
+Fly it|Vola
+Add an order|Adde iussum
+Start over|Incipe denuo
+Hold still|Sta immotus
+Fly a real Tello|Rege verum Tello
+Find my drone|Quaere dronum meum
+Your drone|Dronus tuus
+Camera on|Cameram accende
+Camera off|Cameram exstingue
+Come back here.|Huc redi.
+Time|Tempus
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|Pagina interretialis dronum attingere non potest. Aperi hoc in programmate computatri aut per pontem domesticum.
+Design the show|Finge spectaculum
+Draw your own|Ipse pinge
+Order|Iussum
+First, the board tools|Primum instrumenta tabulae
+No idea what the device is?|Nescis quid sit haec machina?
+Start a new one|Novum incipe
+On this device|In hoc instrumento
+Switch the drone on and wait until its light blinks yellow.|Accende dronum et exspecta donec lumen flavum micet.
+Join its WiFi on this computer. The name starts with TELLO.|Coniunge hoc computatrum cum WiFi eius. Nomen a TELLO incipit.
+Connection|Conexio
 `;export{e as default};

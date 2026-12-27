@@ -66,11 +66,8 @@ What should it do?|এটি কী করবে?
 Turn on a lamp when it gets dark|অন্ধকার হলে বাতি জ্বালাও
 Make it|বানাও
 I have never done this|আমি আগে কখনো করিনি
-Ten small steps, nothing to buy.|দশটি ছোট ধাপ, কিছু কিনতে হবে না।
 I can write code|আমি কোড লিখতে পারি
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript বা ব্লক।
 I want to control a device|আমি একটি যন্ত্র নিয়ন্ত্রণ করতে চাই
-A fan, a TV, a pump, a machine nobody knows.|ফ্যান, টিভি, পাম্প, এমনকি অচেনা যন্ত্র।
 Guidebook|গাইডবই
 Missions|মিশন
 Student projects|ছাত্রদের প্রকল্প
@@ -112,7 +109,6 @@ I do not know|আমি জানি না
 Panel|প্যানেল
 Camera|ক্যামেরা
 Alerts and care|সতর্কতা ও যত্ন
-Virtual board|ভার্চুয়াল বোর্ড
 By cable|তারে
 By WiFi|WiFi দিয়ে
 Connected|সংযুক্ত
@@ -163,7 +159,6 @@ Read its messages|এর বার্তা পড়ুন
 Save as an Arduino project|Arduino প্রকল্প হিসেবে রাখুন
 Sky show|আকাশের প্রদর্শনী
 Fly one|একটি ওড়ান
-Real drone|আসল ড্রোন
 Take off|উড়ুন
 Land|নামুন
 Play|চালান
@@ -188,8 +183,6 @@ Use it from my phone|আমার ফোন থেকে চালান
 Made by|তৈরি করেছেন
 No account, no tracking, no ads.|অ্যাকাউন্ট নেই, নজরদারি নেই, বিজ্ঞাপন নেই।
 Press Run first.|আগে চালাও চাপুন।
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|একটি বাক্য লিখুন। IoT NEXT IDE যন্ত্রাংশ বাছে, তার আঁকে, কোড লেখে আর পাশের বোর্ডে চালায়। ইন্টারনেট বা যন্ত্রপাতি লাগে না।
-It is running. Touch the parts, or look inside.|এটি চলছে। যন্ত্রাংশ ছুঁয়ে দেখুন, অথবা ভেতরে দেখুন।
 Ready to run.|চালানোর জন্য তৈরি।
 Look inside|ভেতরে দেখুন
 Assistant|সহকারী
@@ -223,7 +216,6 @@ Press Start first.|আগে শুরু চাপুন।
 No board is connected.|কোনো বোর্ড যুক্ত নেই।
 This board has no WiFi|এই বোর্ডে ওয়াইফাই নেই
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|এই পর্দার স্টপ শুধু সাহায্য, নিরাপত্তা যন্ত্র নয়। যা কাউকে আঘাত করতে পারে তার জন্য বিদ্যুৎ কেটে দেয় এমন আসল জরুরি সুইচ দরকার।
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|অ্যাপ খোলা থাকলেই সতর্কবার্তা আসে। এটি অনুমোদিত ধোঁয়া বা গ্যাস অ্যালার্মের বিকল্প নয়।
 Make a driver|ড্রাইভার তৈরি করুন
 Show the program|প্রোগ্রাম দেখান
 This project is locked|এই প্রকল্পে তালা দেওয়া
@@ -273,9 +265,6 @@ Switching power|বিদ্যুৎ সুইচ
 Radio and network|রেডিও ও নেটওয়ার্ক
 Tags, position and people|কার্ড, অবস্থান ও মানুষ
 Memory, clocks and helper chips|মেমরি, ঘড়ি ও সহায়ক চিপ
-Works on the virtual board|ভার্চুয়াল বোর্ডে কাজ করে
-Its pins show on the virtual board|ভার্চুয়াল বোর্ডে শুধু পিন দেখা যায়
-Needs the real part|আসল যন্ত্রাংশ লাগবে
 This part does not work directly with the|এই যন্ত্রাংশ সরাসরি চলে না:
 Your board|আপনার বোর্ড
 My control panel|আমার নিয়ন্ত্রণ প্যানেল
@@ -771,4 +760,44 @@ Use the changed panel|বদলানো প্যানেল ব্যবহ�
 It is on it already, connect|বোর্ডে আগেই আছে, যুক্ত করুন
 Choose working pins for me|আমার জন্য ঠিক পিন বেছে দিন
 hold|ধরে রাখুন
+Practice|অনুশীলন
+Real|আসল
+Practice or real|অনুশীলন না আসল
+Only on the screen|শুধু পর্দায়
+Real parts will move|আসল যন্ত্র নড়বে
+The picture only shows the wires|ছবিতে শুধু তারের সংযোগ দেখা যায়
+Make it real|আসলে বানাও
+Try it on the screen first. Then make it real.|আগে পর্দায় চালিয়ে দেখো। তারপর আসলে বানাও।
+Explain|বুঝিয়ে বলো
+Running|চলছে
+Join the wires like in the picture|ছবির মতো করে তার জোড়ো
+This needs a computer.|এর জন্য কম্পিউটার লাগবে।
+only its pins|শুধু পিন
+It is running. Touch the parts.|চলছে। যন্ত্রাংশ ছুঁয়ে দেখো।
+One download, about 22 MB.|একবার ডাউনলোড, প্রায় 22 MB।
+This does not replace a certified smoke or gas alarm.|এটি অনুমোদিত ধোঁয়া বা গ্যাস অ্যালার্মের বিকল্প নয়।
+Nothing has happened.|কিছু ঘটেনি।
+Flight plan|ওড়ার পরিকল্পনা
+Fly it|ওড়াও
+Add an order|নির্দেশ যোগ করো
+Start over|আবার শুরু
+Hold still|স্থির থাকো
+Fly a real Tello|আসল Tello ওড়াও
+Find my drone|আমার ড্রোন খোঁজো
+Your drone|তোমার ড্রোন
+Camera on|ক্যামেরা চালু
+Camera off|ক্যামেরা বন্ধ
+Come back here.|এখানে ফিরে এসো।
+Time|সময়
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|ওয়েব পাতা থেকে ড্রোনে পৌঁছানো যায় না। ডেস্কটপ অ্যাপে বা হোম ব্রিজ দিয়ে খোলো।
+Design the show|শো সাজাও
+Draw your own|নিজে আঁকো
+Order|নির্দেশ
+First, the board tools|আগে বোর্ডের টুল
+No idea what the device is?|যন্ত্রটি কী, জানো না?
+Start a new one|নতুন শুরু করো
+On this device|এই ডিভাইসে
+Switch the drone on and wait until its light blinks yellow.|ড্রোন চালু করে হলুদ আলো জ্বলা-নেভা পর্যন্ত অপেক্ষা করো।
+Join its WiFi on this computer. The name starts with TELLO.|এই কম্পিউটারে ড্রোনের WiFi-এ যুক্ত হও। নাম TELLO দিয়ে শুরু।
+Connection|সংযোগ
 `;export{e as default};

@@ -66,11 +66,8 @@ What should it do?|Что она должна делать?
 Turn on a lamp when it gets dark|Включи лампу, когда темно
 Make it|Создать
 I have never done this|Я никогда этого не делал
-Ten small steps, nothing to buy.|Десять маленьких шагов, покупать ничего не нужно.
 I can write code|Я умею писать код
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript или блоки.
 I want to control a device|Хочу управлять прибором
-A fan, a TV, a pump, a machine nobody knows.|Вентилятор, телевизор, насос, неизвестная машина.
 Guidebook|Учебник
 Missions|Задания
 Student projects|Проекты для учёбы
@@ -112,7 +109,6 @@ I do not know|Не знаю
 Panel|Панель
 Camera|Камера
 Alerts and care|Тревоги и уход
-Virtual board|Виртуальная плата
 By cable|По кабелю
 By WiFi|По WiFi
 Connected|Подключено
@@ -163,7 +159,6 @@ Read its messages|Читать её сообщения
 Save as an Arduino project|Сохранить как проект Arduino
 Sky show|Небесное шоу
 Fly one|Полетать одним
-Real drone|Настоящий дрон
 Take off|Взлёт
 Land|Посадка
 Play|Пуск
@@ -188,8 +183,6 @@ Use it from my phone|Открыть с телефона
 Made by|Автор
 No account, no tracking, no ads.|Без аккаунта, без слежки, без рекламы.
 Press Run first.|Сначала нажми «Запуск».
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Напиши одно предложение. IoT NEXT IDE подберёт детали, нарисует провода, напишет код и запустит его на плате рядом. Интернет и детали не нужны.
-It is running. Touch the parts, or look inside.|Работает. Потрогай детали или загляни внутрь.
 Ready to run.|Готово к запуску.
 Look inside|Заглянуть внутрь
 Assistant|Помощник
@@ -223,7 +216,6 @@ Press Start first.|Сначала нажми «Начало».
 No board is connected.|Плата не подключена.
 This board has no WiFi|У этой платы нет WiFi
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Стоп на этом экране — помощь, а не защитное устройство. Всему, что может ранить человека, нужен настоящий аварийный выключатель, отключающий питание.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Предупреждения приходят, только пока приложение открыто. Они не заменяют сертифицированный датчик дыма или газа.
 Make a driver|Создать драйвер
 Show the program|Показать программу
 This project is locked|Этот проект заперт
@@ -273,9 +265,6 @@ Switching power|Силовые ключи
 Radio and network|Радио и сеть
 Tags, position and people|Карты, место и люди
 Memory, clocks and helper chips|Память, часы и вспомогательные чипы
-Works on the virtual board|Работает на виртуальной плате
-Its pins show on the virtual board|На виртуальной плате видны только контакты
-Needs the real part|Нужна настоящая деталь
 This part does not work directly with the|Эта деталь не работает напрямую с платой
 Your board|Твоя плата
 My control panel|Мой пульт
@@ -771,4 +760,44 @@ Use the changed panel|Использовать изменённый пульт
 It is on it already, connect|Он уже на плате, подключить
 Choose working pins for me|Подбери мне подходящие контакты
 hold|держать
+Practice|Тренировка
+Real|По-настоящему
+Practice or real|Тренировка или по-настоящему
+Only on the screen|Только на экране
+Real parts will move|Будут двигаться настоящие детали
+The picture only shows the wires|Картинка показывает только провода
+Make it real|Сделать по-настоящему
+Try it on the screen first. Then make it real.|Сначала попробуй на экране. Потом сделай по-настоящему.
+Explain|Объяснить
+Running|Работает
+Join the wires like in the picture|Соедини провода как на картинке
+This needs a computer.|Для этого нужен компьютер.
+only its pins|только контакты
+It is running. Touch the parts.|Работает. Потрогай детали.
+One download, about 22 MB.|Одна загрузка, около 22 MB.
+This does not replace a certified smoke or gas alarm.|Это не заменяет сертифицированный датчик дыма или газа.
+Nothing has happened.|Ничего не случилось.
+Flight plan|План полёта
+Fly it|Лететь
+Add an order|Добавить команду
+Start over|Начать сначала
+Hold still|Замри
+Fly a real Tello|Управляй настоящим Tello
+Find my drone|Найти мой дрон
+Your drone|Твой дрон
+Camera on|Включить камеру
+Camera off|Выключить камеру
+Come back here.|Вернись сюда.
+Time|Время
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|Веб-страница не может связаться с дроном. Открой это в приложении для компьютера или через домашний мост.
+Design the show|Придумай шоу
+Draw your own|Нарисуй сам
+Order|Команда
+First, the board tools|Сначала инструменты платы
+No idea what the device is?|Не знаешь, что это за прибор?
+Start a new one|Начать новый
+On this device|На этом устройстве
+Switch the drone on and wait until its light blinks yellow.|Включи дрон и подожди, пока огонёк замигает жёлтым.
+Join its WiFi on this computer. The name starts with TELLO.|Подключи этот компьютер к его WiFi. Имя начинается с TELLO.
+Connection|Связь
 `;export{e as default};

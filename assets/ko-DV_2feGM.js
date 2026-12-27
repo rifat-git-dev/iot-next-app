@@ -66,11 +66,8 @@ What should it do?|무엇을 해야 하나요?
 Turn on a lamp when it gets dark|어두워지면 램프 켜기
 Make it|만들기
 I have never done this|처음 해 봅니다
-Ten small steps, nothing to buy.|작은 열 단계, 살 것은 없습니다.
 I can write code|코드를 쓸 줄 압니다
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript 또는 블록.
 I want to control a device|기기를 제어하고 싶습니다
-A fan, a TV, a pump, a machine nobody knows.|선풍기, TV, 펌프, 아무도 모르는 기계.
 Guidebook|가이드북
 Missions|미션
 Student projects|학생 프로젝트
@@ -112,7 +109,6 @@ I do not know|모르겠습니다
 Panel|패널
 Camera|카메라
 Alerts and care|경보와 관리
-Virtual board|가상 보드
 By cable|케이블로
 By WiFi|WiFi로
 Connected|연결됨
@@ -163,7 +159,6 @@ Read its messages|메시지 읽기
 Save as an Arduino project|Arduino 프로젝트로 저장
 Sky show|하늘 쇼
 Fly one|한 대 날리기
-Real drone|실제 드론
 Take off|이륙
 Land|착륙
 Play|재생
@@ -188,8 +183,6 @@ Use it from my phone|휴대폰에서 쓰기
 Made by|만든 사람
 No account, no tracking, no ads.|계정 없음, 추적 없음, 광고 없음.
 Press Run first.|먼저 실행을 누르세요.
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|한 문장을 쓰세요. IoT NEXT IDE가 부품을 고르고, 전선을 그리고, 코드를 써서 옆의 보드에서 실행합니다. 인터넷도 부품도 필요 없습니다.
-It is running. Touch the parts, or look inside.|실행 중입니다. 부품을 만지거나 안을 보세요.
 Ready to run.|실행할 준비가 됐습니다.
 Look inside|안을 보기
 Assistant|도우미
@@ -223,7 +216,6 @@ Press Start first.|먼저 시작을 누르세요.
 No board is connected.|연결된 보드가 없습니다.
 This board has no WiFi|이 보드에는 WiFi가 없습니다
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|이 화면의 정지는 도움일 뿐 안전장치가 아닙니다. 사람을 다치게 할 수 있는 것에는 전원을 끊는 진짜 비상 스위치가 필요합니다.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|경고는 앱이 열려 있을 때만 옵니다. 인증된 연기나 가스 경보기를 대신하지 않습니다.
 Make a driver|드라이버 만들기
 Show the program|프로그램 보기
 This project is locked|이 프로젝트는 잠겨 있습니다
@@ -273,9 +265,6 @@ Switching power|전원 스위치
 Radio and network|무선과 네트워크
 Tags, position and people|카드, 위치, 사람
 Memory, clocks and helper chips|메모리, 시계, 보조 칩
-Works on the virtual board|가상 보드에서 됩니다
-Its pins show on the virtual board|가상 보드에는 핀만 보입니다
-Needs the real part|실제 부품이 필요합니다
 This part does not work directly with the|이 부품을 바로 쓸 수 없는 보드:
 Your board|내 보드
 My control panel|내 제어판
@@ -771,4 +760,44 @@ Use the changed panel|바뀐 제어판 쓰기
 It is on it already, connect|이미 들어 있어요, 연결
 Choose working pins for me|맞는 핀을 골라 주세요
 hold|누르고 있기
+Practice|연습
+Real|실제
+Practice or real|연습 또는 실제
+Only on the screen|화면에서만
+Real parts will move|실제 부품이 움직입니다
+The picture only shows the wires|그림은 배선만 보여 줍니다
+Make it real|실제로 만들기
+Try it on the screen first. Then make it real.|먼저 화면에서 해 보고, 그다음 실제로 만드세요.
+Explain|설명
+Running|실행 중
+Join the wires like in the picture|그림처럼 선을 연결하세요
+This needs a computer.|컴퓨터가 필요합니다.
+only its pins|핀만 표시
+It is running. Touch the parts.|실행 중입니다. 부품을 만져 보세요.
+One download, about 22 MB.|한 번만 내려받습니다. 약 22 MB.
+This does not replace a certified smoke or gas alarm.|인증된 연기 또는 가스 경보기를 대신하지 않습니다.
+Nothing has happened.|아무 일도 없었습니다.
+Flight plan|비행 계획
+Fly it|날리기
+Add an order|명령 추가
+Start over|처음부터
+Hold still|제자리에 멈춤
+Fly a real Tello|실제 Tello 날리기
+Find my drone|내 드론 찾기
+Your drone|내 드론
+Camera on|카메라 켜기
+Camera off|카메라 끄기
+Come back here.|여기로 돌아오세요.
+Time|시간
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|웹 페이지는 드론에 연결할 수 없습니다. 데스크톱 앱이나 홈 브리지로 여세요.
+Design the show|공연 만들기
+Draw your own|직접 그리기
+Order|명령
+First, the board tools|먼저 보드 도구
+No idea what the device is?|어떤 기기인지 모르나요?
+Start a new one|새로 시작하기
+On this device|이 기기에 있는 것
+Switch the drone on and wait until its light blinks yellow.|드론을 켜고 불빛이 노란색으로 깜빡일 때까지 기다리세요.
+Join its WiFi on this computer. The name starts with TELLO.|이 컴퓨터를 드론의 WiFi에 연결하세요. 이름은 TELLO로 시작합니다.
+Connection|연결
 `;export{e as default};

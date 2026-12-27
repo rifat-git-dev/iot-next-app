@@ -66,11 +66,8 @@ What should it do?|ماذا يجب أن يفعل؟
 Turn on a lamp when it gets dark|أشعل مصباحًا عندما يحل الظلام
 Make it|اصنعه
 I have never done this|لم أفعل هذا من قبل
-Ten small steps, nothing to buy.|عشر خطوات صغيرة، دون شراء أي شيء.
 I can write code|أستطيع كتابة الكود
-C, C++, Python, JavaScript or blocks.|C أو C++ أو Python أو JavaScript أو الكتل.
 I want to control a device|أريد التحكم في جهاز
-A fan, a TV, a pump, a machine nobody knows.|مروحة أو تلفاز أو مضخة أو آلة لا يعرفها أحد.
 Guidebook|كتاب الإرشاد
 Missions|المهام
 Student projects|مشاريع الطلاب
@@ -112,7 +109,6 @@ I do not know|لا أعرف
 Panel|اللوحة
 Camera|الكاميرا
 Alerts and care|التنبيهات والعناية
-Virtual board|لوحة افتراضية
 By cable|بالكابل
 By WiFi|عبر WiFi
 Connected|متصل
@@ -163,7 +159,6 @@ Read its messages|اقرأ رسائلها
 Save as an Arduino project|احفظ كمشروع Arduino
 Sky show|عرض السماء
 Fly one|طيّر واحدة
-Real drone|طائرة حقيقية
 Take off|إقلاع
 Land|هبوط
 Play|تشغيل
@@ -188,8 +183,6 @@ Use it from my phone|استخدمه من هاتفي
 Made by|صنعه
 No account, no tracking, no ads.|بلا حساب ولا تتبع ولا إعلانات.
 Press Run first.|اضغط تشغيل أولًا.
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|اكتب جملة واحدة. يختار IoT NEXT IDE القطع ويرسم الأسلاك ويكتب الكود ويشغّله على اللوحة المجاورة. لا حاجة إلى إنترنت ولا إلى أجهزة.
-It is running. Touch the parts, or look inside.|إنه يعمل. المس القطع أو انظر إلى الداخل.
 Ready to run.|جاهز للتشغيل.
 Look inside|انظر إلى الداخل
 Assistant|المساعد
@@ -223,7 +216,6 @@ Press Start first.|اضغط البداية أولًا.
 No board is connected.|لا توجد لوحة متصلة.
 This board has no WiFi|هذه اللوحة بلا WiFi
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|زر الإيقاف في هذه الشاشة مساعدة وليس جهاز أمان. كل ما قد يؤذي أحدًا يحتاج إلى مفتاح طوارئ حقيقي يقطع الكهرباء.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|تصل التحذيرات فقط عندما يكون التطبيق مفتوحًا، ولا تغني عن جهاز إنذار معتمد للدخان أو الغاز.
 Make a driver|أنشئ برنامج تشغيل
 Show the program|اعرض البرنامج
 This project is locked|هذا المشروع مقفل
@@ -273,9 +265,6 @@ Switching power|مفاتيح الكهرباء
 Radio and network|الراديو والشبكة
 Tags, position and people|البطاقات والموقع والأشخاص
 Memory, clocks and helper chips|الذاكرة والساعات والشرائح المساعدة
-Works on the virtual board|يعمل على اللوحة الافتراضية
-Its pins show on the virtual board|تظهر أطرافه فقط على اللوحة الافتراضية
-Needs the real part|يحتاج إلى القطعة الحقيقية
 This part does not work directly with the|هذه القطعة لا تعمل مباشرة مع
 Your board|لوحتك
 My control panel|لوحة التحكم الخاصة بي
@@ -771,4 +760,44 @@ Use the changed panel|استخدم اللوحة المعدّلة
 It is on it already, connect|هي عليها بالفعل، اتصل
 Choose working pins for me|اختر لي دبابيس مناسبة
 hold|اضغط باستمرار
+Practice|تدريب
+Real|حقيقي
+Practice or real|تدريب أم حقيقي
+Only on the screen|على الشاشة فقط
+Real parts will move|ستتحرك قطع حقيقية
+The picture only shows the wires|الصورة تعرض الأسلاك فقط
+Make it real|اجعله حقيقيًا
+Try it on the screen first. Then make it real.|جرّبه على الشاشة أولًا، ثم اجعله حقيقيًا.
+Explain|شرح
+Running|يعمل الآن
+Join the wires like in the picture|صِل الأسلاك كما في الصورة
+This needs a computer.|هذا يحتاج إلى حاسوب.
+only its pins|أطرافه فقط
+It is running. Touch the parts.|إنه يعمل. المس القطع.
+One download, about 22 MB.|تنزيل واحد، نحو 22 MB.
+This does not replace a certified smoke or gas alarm.|لا يغني هذا عن إنذار دخان أو غاز معتمد.
+Nothing has happened.|لم يحدث شيء.
+Flight plan|خطة الطيران
+Fly it|طِر بها
+Add an order|أضف أمرًا
+Start over|من البداية
+Hold still|اثبت في مكانك
+Fly a real Tello|قُد Tello حقيقية
+Find my drone|ابحث عن طائرتي
+Your drone|طائرتك
+Camera on|تشغيل الكاميرا
+Camera off|إيقاف الكاميرا
+Come back here.|عد إلى هنا.
+Time|الوقت
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|لا تستطيع صفحة الويب الوصول إلى طائرة. افتح هذا في تطبيق الحاسوب أو عبر الجسر المنزلي.
+Design the show|صمّم العرض
+Draw your own|ارسم بنفسك
+Order|أمر
+First, the board tools|أولًا أدوات اللوحة
+No idea what the device is?|لا تعرف ما هذا الجهاز؟
+Start a new one|ابدأ مشروعًا جديدًا
+On this device|على هذا الجهاز
+Switch the drone on and wait until its light blinks yellow.|شغّل الطائرة وانتظر حتى يومض ضوؤها بالأصفر.
+Join its WiFi on this computer. The name starts with TELLO.|اتصل بشبكة WiFi الخاصة بها من هذا الحاسوب. يبدأ الاسم بـ TELLO.
+Connection|الاتصال
 `;export{e as default};

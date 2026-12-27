@@ -66,11 +66,8 @@ What should it do?|Che cosa deve fare?
 Turn on a lamp when it gets dark|Accendi una lampada quando fa buio
 Make it|Crealo
 I have never done this|Non l'ho mai fatto
-Ten small steps, nothing to buy.|Dieci piccoli passi, niente da comprare.
 I can write code|So scrivere codice
-C, C++, Python, JavaScript or blocks.|C, C++, Python, JavaScript o blocchi.
 I want to control a device|Voglio controllare un apparecchio
-A fan, a TV, a pump, a machine nobody knows.|Un ventilatore, una TV, una pompa, una macchina sconosciuta.
 Guidebook|Manuale
 Missions|Missioni
 Student projects|Progetti per studenti
@@ -112,7 +109,6 @@ I do not know|Non lo so
 Panel|Pannello
 Camera|Videocamera
 Alerts and care|Avvisi e cura
-Virtual board|Scheda virtuale
 By cable|Via cavo
 By WiFi|Via WiFi
 Connected|Collegato
@@ -163,7 +159,6 @@ Read its messages|Leggi i suoi messaggi
 Save as an Arduino project|Salva come progetto Arduino
 Sky show|Spettacolo in cielo
 Fly one|Pilotane uno
-Real drone|Drone vero
 Take off|Decolla
 Land|Atterra
 Play|Riproduci
@@ -188,8 +183,6 @@ Use it from my phone|Usalo dal mio telefono
 Made by|Creato da
 No account, no tracking, no ads.|Nessun account, nessun tracciamento, nessuna pubblicità.
 Press Run first.|Prima premi Avvia.
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Scrivi una frase. IoT NEXT IDE sceglie i pezzi, disegna i fili, scrive il codice e lo avvia sulla scheda qui accanto. Senza internet e senza componenti.
-It is running. Touch the parts, or look inside.|È in funzione. Tocca i pezzi o guarda dentro.
 Ready to run.|Pronto per partire.
 Look inside|Guarda dentro
 Assistant|Assistente
@@ -223,7 +216,6 @@ Press Start first.|Prima premi Inizio.
 No board is connected.|Nessuna scheda collegata.
 This board has no WiFi|Questa scheda non ha il WiFi
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|Lo stop su questo schermo è un aiuto, non un dispositivo di sicurezza. Tutto ciò che può ferire ha bisogno di un vero interruttore di emergenza che toglie la corrente.
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|Gli avvisi arrivano solo mentre l'app è aperta. Non sostituiscono un rilevatore di fumo o gas certificato.
 Make a driver|Crea un driver
 Show the program|Mostra il programma
 This project is locked|Questo progetto è bloccato
@@ -273,9 +265,6 @@ Switching power|Interruttori di potenza
 Radio and network|Radio e rete
 Tags, position and people|Tessere, posizione e persone
 Memory, clocks and helper chips|Memorie, orologi e chip di aiuto
-Works on the virtual board|Funziona sulla scheda virtuale
-Its pins show on the virtual board|I suoi pin si vedono sulla scheda virtuale
-Needs the real part|Serve il pezzo vero
 This part does not work directly with the|Questo pezzo non funziona direttamente con
 Your board|La tua scheda
 My control panel|Il mio pannello
@@ -771,4 +760,44 @@ Use the changed panel|Usa il pannello modificato
 It is on it already, connect|È già sulla scheda, collega
 Choose working pins for me|Scegli tu dei pin adatti
 hold|tieni premuto
+Practice|Prova
+Real|Vero
+Practice or real|Prova o vero
+Only on the screen|Solo sullo schermo
+Real parts will move|Si muoveranno pezzi veri
+The picture only shows the wires|L'immagine mostra solo i fili
+Make it real|Fallo davvero
+Try it on the screen first. Then make it real.|Provalo prima sullo schermo. Poi fallo davvero.
+Explain|Spiega
+Running|In funzione
+Join the wires like in the picture|Collega i fili come nell'immagine
+This needs a computer.|Per questo serve un computer.
+only its pins|solo i suoi pin
+It is running. Touch the parts.|È in funzione. Tocca i pezzi.
+One download, about 22 MB.|Un solo download, circa 22 MB.
+This does not replace a certified smoke or gas alarm.|Non sostituisce un allarme certificato per fumo o gas.
+Nothing has happened.|Non è successo niente.
+Flight plan|Piano di volo
+Fly it|Fallo volare
+Add an order|Aggiungi un ordine
+Start over|Ricomincia
+Hold still|Stai fermo
+Fly a real Tello|Guida un vero Tello
+Find my drone|Trova il mio drone
+Your drone|Il tuo drone
+Camera on|Accendi fotocamera
+Camera off|Spegni fotocamera
+Come back here.|Torna qui.
+Time|Tempo
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|Una pagina web non può raggiungere un drone. Aprila nell'app per computer o con il ponte di casa.
+Design the show|Crea lo spettacolo
+Draw your own|Disegna il tuo
+Order|Ordine
+First, the board tools|Prima, gli strumenti della scheda
+No idea what the device is?|Non sai che dispositivo è?
+Start a new one|Iniziane uno nuovo
+On this device|Su questo dispositivo
+Switch the drone on and wait until its light blinks yellow.|Accendi il drone e aspetta che la luce lampeggi in giallo.
+Join its WiFi on this computer. The name starts with TELLO.|Collega questo computer al suo WiFi. Il nome inizia con TELLO.
+Connection|Collegamento
 `;export{e as default};

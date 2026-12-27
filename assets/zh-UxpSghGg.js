@@ -66,11 +66,8 @@ What should it do?|它应该做什么？
 Turn on a lamp when it gets dark|天黑时打开灯
 Make it|制作
 I have never done this|我从来没做过
-Ten small steps, nothing to buy.|十个小步骤，不用买东西。
 I can write code|我会写代码
-C, C++, Python, JavaScript or blocks.|C、C++、Python、JavaScript 或积木。
 I want to control a device|我想控制一个设备
-A fan, a TV, a pump, a machine nobody knows.|风扇、电视、水泵，或者没人认识的机器。
 Guidebook|指南书
 Missions|任务
 Student projects|学生项目
@@ -112,7 +109,6 @@ I do not know|我不知道
 Panel|面板
 Camera|摄像头
 Alerts and care|警报与保养
-Virtual board|虚拟开发板
 By cable|用数据线
 By WiFi|用 WiFi
 Connected|已连接
@@ -163,7 +159,6 @@ Read its messages|读取它的消息
 Save as an Arduino project|保存为 Arduino 项目
 Sky show|空中表演
 Fly one|飞一架
-Real drone|真实无人机
 Take off|起飞
 Land|降落
 Play|播放
@@ -188,8 +183,6 @@ Use it from my phone|用手机使用
 Made by|作者
 No account, no tracking, no ads.|没有账号，没有跟踪，没有广告。
 Press Run first.|请先点运行。
-Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|写一句话。IoT NEXT IDE 会挑选零件、画好接线、写出代码，并在旁边的开发板上运行。不需要网络，也不需要硬件。
-It is running. Touch the parts, or look inside.|正在运行。摸一摸零件，或者看看里面。
 Ready to run.|可以运行了。
 Look inside|看看里面
 Assistant|助手
@@ -223,7 +216,6 @@ Press Start first.|请先点开始。
 No board is connected.|没有连接开发板。
 This board has no WiFi|这块开发板没有 WiFi
 The stop on this screen is a help, not a safety device. Anything that can hurt someone needs a real emergency switch that cuts the power.|屏幕上的停止键只是帮助，不是安全装置。任何可能伤人的东西都需要一个能切断电源的真正急停开关。
-Warnings arrive only while this app is open. They do not replace a certified smoke or gas alarm.|只有应用打开时才会发出警告。它不能代替经过认证的烟雾或燃气报警器。
 Make a driver|制作驱动
 Show the program|显示程序
 This project is locked|这个项目已锁定
@@ -273,9 +265,6 @@ Switching power|电源开关
 Radio and network|无线和网络
 Tags, position and people|卡片、位置和人
 Memory, clocks and helper chips|存储、时钟和辅助芯片
-Works on the virtual board|可在虚拟开发板上运行
-Its pins show on the virtual board|虚拟开发板上只显示引脚
-Needs the real part|需要真实零件
 This part does not work directly with the|这个零件不能直接用于
 Your board|你的开发板
 My control panel|我的控制面板
@@ -771,4 +760,44 @@ Use the changed panel|使用改过的面板
 It is on it already, connect|已在开发板上，直接连接
 Choose working pins for me|帮我选可用的引脚
 hold|按住
+Practice|练习
+Real|真实
+Practice or real|练习还是真实
+Only on the screen|只在屏幕上
+Real parts will move|真实零件会动
+The picture only shows the wires|图片只显示接线
+Make it real|变成真的
+Try it on the screen first. Then make it real.|先在屏幕上试，再变成真的。
+Explain|说明
+Running|运行中
+Join the wires like in the picture|照图片接好线
+This needs a computer.|这需要一台电脑。
+only its pins|只显示引脚
+It is running. Touch the parts.|正在运行。碰碰零件吧。
+One download, about 22 MB.|只需下载一次，约 22 MB。
+This does not replace a certified smoke or gas alarm.|它不能代替经过认证的烟雾或燃气报警器。
+Nothing has happened.|什么都没发生。
+Flight plan|飞行计划
+Fly it|开始飞
+Add an order|添加指令
+Start over|重新开始
+Hold still|停住
+Fly a real Tello|驾驶真的 Tello
+Find my drone|寻找我的无人机
+Your drone|你的无人机
+Camera on|打开摄像头
+Camera off|关闭摄像头
+Come back here.|再回到这里。
+Time|时间
+A web page cannot reach a drone. Open this in the desktop app or through the home bridge.|网页无法连接无人机。请在桌面应用中或通过家庭网桥打开。
+Design the show|设计表演
+Draw your own|自己画
+Order|指令
+First, the board tools|先准备开发板工具
+No idea what the device is?|不知道这是什么设备？
+Start a new one|新建一个
+On this device|在这台设备上
+Switch the drone on and wait until its light blinks yellow.|打开无人机，等指示灯闪黄光。
+Join its WiFi on this computer. The name starts with TELLO.|让这台电脑连接它的 WiFi。名称以 TELLO 开头。
+Connection|连接
 `;export{e as default};
