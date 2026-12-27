@@ -188,7 +188,7 @@ Use it from my phone|استخدمه من هاتفي
 Made by|صنعه
 No account, no tracking, no ads.|بلا حساب ولا تتبع ولا إعلانات.
 Press Run first.|اضغط تشغيل أولًا.
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|اكتب جملة واحدة. يختار IoT NEXT القطع ويرسم الأسلاك ويكتب الكود ويشغّله على اللوحة المجاورة. لا حاجة إلى إنترنت ولا إلى أجهزة.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|اكتب جملة واحدة. يختار IoT NEXT IDE القطع ويرسم الأسلاك ويكتب الكود ويشغّله على اللوحة المجاورة. لا حاجة إلى إنترنت ولا إلى أجهزة.
 It is running. Touch the parts, or look inside.|إنه يعمل. المس القطع أو انظر إلى الداخل.
 Ready to run.|جاهز للتشغيل.
 Look inside|انظر إلى الداخل
@@ -467,7 +467,7 @@ The last messages from the board:|آخر رسائل اللوحة:
 What comes next|ما الخطوة التالية
 Program|البرنامج
 Project report|تقرير المشروع
-Made with IoT NEXT|صُنع باستخدام IoT NEXT
+Made with IoT NEXT IDE|صُنع باستخدام IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|الجهد العالي قد يقتل. لا يوصله إلا شخص مؤهل وداخل علبة مغلقة.
 It can get hot or burn. Do not leave it on without someone near it.|قد يسخن أو يحترق. لا تتركه يعمل دون أحد بقربه.
 This is a learning model, not a medical device.|هذا نموذج للتعلم وليس جهازاً طبياً.
@@ -628,4 +628,146 @@ Signal|إشارة
 Higher voltage|جهد أعلى
 Font|الخط
 This font belongs to your device. A device without it shows the closest one it has.|هذا الخط من جهازك. الجهاز الذي لا يحتويه يعرض أقرب خط لديه.
+Put it here|ضعه هنا
+The green holes in one row are joined inside, like one wire. Faint parts come later.|الثقوب الخضراء في الصف الواحد متصلة من الداخل كأنها سلك واحد. القطع الباهتة تأتي لاحقًا.
+How the wires are shown|كيف تظهر الأسلاك
+Simple wires|أسلاك بسيطة
+Breadboard|لوحة التجارب
+All checked|تم فحص الكل
+It is in, next|أدخلته، التالي
+Build it for real|ابنِه حقيقةً
+Everything is in its place.|كل شيء في مكانه.
+The USB cable stays out until the end.|يبقى كابل USB مفصولًا حتى النهاية.
+The pins of this board stick out. Take wires with a socket on one end.|دبابيس هذه اللوحة بارزة. خذ أسلاكًا لها مقبس في أحد الطرفين.
+These parts did not fit on one breadboard:|هذه القطع لم تتسع لها لوحة تجارب واحدة:
+Control a board from here|تحكّم في لوحة من هنا
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|يمكن للوحة Uno أو Nano أو Mega أن تأخذ برنامج التحكم مباشرة من هذا الجهاز عبر كابل USB. يحتاج الهاتف إلى محوّل OTG. بعد ذلك تشغّل وتدير وتقرأ كل شيء من لوحة التحكم.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|اللوحة التي فيها WiFi لها صفحتها الخاصة وفيها أزرارك. يستطيع أي هاتف على شبكة WiFi نفسها فتحها.
+Open the control panel|افتح لوحة التحكم
+Your own program on a real board|برنامجك الخاص على لوحة حقيقية
+No board was found nearby.|لم يُعثر على لوحة قريبة.
+Another program is on this board. The controls work only when it is the panel program.|على هذه اللوحة برنامج آخر. لا تعمل الأزرار إلا مع برنامج لوحة التحكم.
+Put the control program on my board|ضع برنامج التحكم على لوحتي
+This board needs its panel once from a computer. After that the phone can control it.|تحتاج هذه اللوحة إلى أخذ برنامجها مرة واحدة من حاسوب. بعد ذلك يستطيع الهاتف التحكم فيها.
+By Bluetooth|عبر البلوتوث
+The Bluetooth module needs two pins.|تحتاج وحدة البلوتوث إلى دبوسين.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|لا يستطيع هذا المتصفح استخدام كابل. يستطيع ذلك Chrome أو Edge على حاسوب وتطبيق Android.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|ضع لوحة التحكم هذه على اللوحة مرة واحدة من حاسوب. بعد ذلك يتحدث الهاتف معها مباشرة.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|اللوحة التي عليها هذا البرنامج لها صفحتها الخاصة. يستطيع أي هاتف أو جهاز لوحي على شبكة WiFi نفسها فتحها، حتى iPhone.
+Open the page of the board|افتح صفحة اللوحة
+Bluetooth module HC-05 or HM-10|وحدة بلوتوث HC-05 أو HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|لا يوجد بلوتوث في هذا المتصفح. استخدم تطبيق Android أو تطبيق سطح المكتب أو Chrome أو Edge.
+Looking for boards near you…|جارٍ البحث عن لوحات قريبة منك…
+Look for my board|ابحث عن لوحتي
+Paired with this phone|مقترن بهذا الهاتف
+Speaks the language of the panel|يفهم لغة لوحة التحكم
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|كل أمر موقّع ومرقّم، فلا يستطيع أحد اختلاقه أو تكراره. لا تتسع هذه اللوحة الصغيرة للتشفير: قد يقرأ شخص قريب منك قيم الحساسات.
+Use it from an iPhone or any other phone|استخدمها من iPhone أو أي هاتف آخر
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|افتح عنوان اللوحة في متصفح ذلك الهاتف واكتب هذا المفتاح مرة واحدة. افعل ذلك فقط على شبكة WiFi تثق بها، لأن الصفحة نفسها تصل إلى الهاتف دون تشفير.
+Opening the cable|جارٍ فتح الكابل
+Asking the board who it is|جارٍ سؤال اللوحة عن نوعها
+Reading it back to be sure|جارٍ قراءته مرة أخرى للتأكد
+Telling it your controls|جارٍ إرسال أزرارك إليها
+It holds the parts without soldering.|تثبّت القطع دون لحام.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|لا يستطيع هذا الهاتف تغذية أجهزة USB وقراءتها. استخدم WiFi أو البلوتوث.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|لم يُعثر على لوحة على الكابل. يجب أن يكون المحوّل من نوع OTG وأن ينقل الكابل البيانات.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|البرنامج على اللوحة لكنها لا تجيب. اضغط زر إعادة الضبط مرة واحدة ثم اتصل من جديد.
+This board has an older panel on it. Put the panel on it again, by cable.|على هذه اللوحة لوحة تحكم قديمة. ضعها من جديد بالكابل.
+This device does not speak the language of the panel.|هذا الجهاز لا يفهم لغة لوحة التحكم.
+This board cannot be used with Bluetooth here.|لا يمكن استخدام هذه اللوحة بالبلوتوث هنا.
+The board does not answer. Is the panel program on it?|اللوحة لا تجيب. هل عليها برنامج لوحة التحكم؟
+The board stopped answering. Check the cable and try again.|توقفت اللوحة عن الإجابة. افحص الكابل وحاول مرة أخرى.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|هذه الشريحة ليست ATmega328P ولا ATmega2560. ضع لوحة التحكم على هذه اللوحة مرة واحدة من حاسوب.
+The program is too large for this board.|البرنامج أكبر من أن تتسع له هذه اللوحة.
+The board did not keep the program as it was sent. Try another cable, then load it again.|لم تحفظ اللوحة البرنامج كما أُرسل. جرّب كابلًا آخر ثم حمّله من جديد.
+The board does not answer. Press its reset button once and try again, or try another cable.|اللوحة لا تجيب. اضغط زر إعادة الضبط مرة واحدة وحاول من جديد، أو جرّب كابلًا آخر.
+The board does not accept this panel. Choose other pins.|لا تقبل اللوحة لوحة التحكم هذه. اختر دبابيس أخرى.
+This is not a valid key.|هذا المفتاح غير صالح.
+This is not a valid command.|هذا الأمر غير صالح.
+The board refused the key, or it is not your board.|رفضت اللوحة المفتاح، أو أنها ليست لوحتك.
+The board refused the key.|رفضت اللوحة المفتاح.
+The answer was not signed by your board. Someone may be pretending to be it.|الإجابة ليست موقّعة من لوحتك. ربما ينتحل أحدهم هويتها.
+The board does not answer. Is it switched on and near you?|اللوحة لا تجيب. هل هي مشغّلة وقريبة منك؟
+The ready-made program can hold 12 controls.|يتسع البرنامج الجاهز لعدد 12 من عناصر التحكم.
+The ready-made program can hold 4 servos.|يتسع البرنامج الجاهز لعدد 4 من محركات السيرفو.
+The phone was not allowed to use the cable.|لم يُسمح للهاتف باستخدام الكابل.
+No board was found on the cable.|لم يُعثر على لوحة على الكابل.
+Another question is still open.|ما زال هناك سؤال آخر مفتوح.
+The cable could not be opened.|تعذّر فتح الكابل.
+The cable does not answer.|الكابل لا يجيب.
+Only devices in your own home network can be used.|يمكن استخدام أجهزة شبكتك المنزلية فقط.
+The phone was not allowed to use Bluetooth.|لم يُسمح للهاتف باستخدام البلوتوث.
+This phone has no Bluetooth.|لا يوجد بلوتوث في هذا الهاتف.
+Bluetooth is switched off.|البلوتوث مغلق.
+Look for the board first.|ابحث عن اللوحة أولًا.
+The board does not keep up.|اللوحة لا تلحق بالأوامر.
+There is nothing to send.|لا يوجد شيء لإرساله.
+Yellow wire|سلك أصفر
+Blue wire|سلك أزرق
+Orange wire|سلك برتقالي
+White wire|سلك أبيض
+Purple wire|سلك بنفسجي
+Turquoise wire|سلك فيروزي
+Pink wire|سلك وردي
+Light green wire|سلك أخضر فاتح
+{p} to the row marked +.|{p} إلى الصف المعلّم بعلامة +.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|لا يوجد دبوس {p} في هذه اللوحة. خذه من مصدر منفصل وصِل أرضيه بالخط الأزرق.
+Power to the red rail|التغذية إلى الخط الأحمر
+{p} to the red rail on the right|{p} إلى الخط الأحمر الأيمن
+Ground to the blue rail|الأرضي إلى الخط الأزرق
+A red wire from the red rail on the left to the red rail on the right.|سلك أحمر من الخط الأحمر الأيسر إلى الخط الأحمر الأيمن.
+A black wire from the blue rail on the left to the blue rail on the right.|سلك أسود من الخط الأزرق الأيسر إلى الخط الأزرق الأيمن.
+Never join the two red rails. The left one has {a}, the right one {b}.|لا تصل الخطين الأحمرين أبدًا. الأيسر عليه {a} والأيمن عليه {b}.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|في بعض لوحات التجارب الطويلة تنقطع الخطوط في الوسط. صِلها بأسلاك قصيرة.
+Join both sides|صِل الجانبين
+Check, then plug in|افحص ثم وصّل
+Compare every wire once more. Then plug in the USB cable.|قارن كل سلك مرة أخرى. ثم وصّل كابل USB.
+Black wire from its {n} to the blue rail.|سلك أسود من طرفه {n} إلى الخط الأزرق.
+Black wire from {a} to the blue rail.|سلك أسود من {a} إلى الخط الأزرق.
+Red wire from its {n} to the red rail on the right.|سلك أحمر من طرفه {n} إلى الخط الأحمر الأيمن.
+Red wire from {a} to the red rail on the right.|سلك أحمر من {a} إلى الخط الأحمر الأيمن.
+Red wire from its {n} to the red rail.|سلك أحمر من طرفه {n} إلى الخط الأحمر.
+Red wire from {a} to the red rail.|سلك أحمر من {a} إلى الخط الأحمر.
+{w} from {a} to pin {p}.|{w} من {a} إلى الدبوس {p}.
+Legs in {a} and {b}, either way round.|الأرجل في {a} و {b}، بأي اتجاه.
+{r} resistor|مقاومة {r}
+The long leg in {a}, the short leg in {b}.|الرجل الطويلة في {a} والقصيرة في {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|أطول رجل في {b}، والبقية في {a} و {c} و {d}.
+One over the gap, from {a} to {b}.|واحدة فوق الفراغ الأوسط، من {a} إلى {b}.
+Three {r} resistors|ثلاث مقاومات {r}
+Three wires to the board|ثلاثة أسلاك إلى اللوحة
+The leg marked + (or the red one) in {a}, the other in {b}.|الرجل المعلّمة + (أو الحمراء) في {a} والأخرى في {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|أدخله فوق الفراغ الأوسط، وأرجله في {a} و {b} و {c} و {d}.
+Legs in {a}, {b} and {c}.|الأرجل في {a} و {b} و {c}.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|الجانب المسطح نحو الحرف {e}. {x} في {a}، {y} في {b}، {z} في {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|الواجهة نحو الحرف {e}. {x} في {a}، {y} في {b}، {z} في {c}.
+{n} is for what you want to switch or measure, not for the board.|{n} لما تريد تشغيله أو قياسه، وليس للوحة.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|أدخله فوق الفراغ الأوسط. الثلمة نحو الصف 1، والرجل 1 في {a}.
+Power for the chip|تغذية الشريحة
+Wires to the board|الأسلاك إلى اللوحة
+Leave it beside the breadboard and join it with wires.|اتركه بجانب لوحة التجارب وصِله بالأسلاك.
+{w} from its {n} to pin {p}.|{w} من طرفه {n} إلى الدبوس {p}.
+{w} from its {n} to {a}.|{w} من طرفه {n} إلى {a}.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|مقاومتان تخفضان إشارة 5 V إلى 3.3 V آمنة.
+Step|خطوة
+On the breadboard|على لوحة التجارب
+black|أسود
+brown|بني
+red|أحمر
+orange|برتقالي
+yellow|أصفر
+green|أخضر
+blue|أزرق
+violet|بنفسجي
+grey|رمادي
+white|أبيض
+gold|ذهبي
+This board cannot be used with Bluetooth here|لا يمكن استخدام هذه اللوحة بالبلوتوث هنا
+Step {a} of {b}.|الخطوة {a} من {b}.
+Back|رجوع
+Every control has new pins.|لكل عنصر تحكم دبابيس جديدة.
+Use the changed panel|استخدم اللوحة المعدّلة
+It is on it already, connect|هي عليها بالفعل، اتصل
+Choose working pins for me|اختر لي دبابيس مناسبة
+hold|اضغط باستمرار
 `;export{e as default};

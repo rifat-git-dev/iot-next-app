@@ -188,7 +188,7 @@ Use it from my phone|আমার ফোন থেকে চালান
 Made by|তৈরি করেছেন
 No account, no tracking, no ads.|অ্যাকাউন্ট নেই, নজরদারি নেই, বিজ্ঞাপন নেই।
 Press Run first.|আগে চালাও চাপুন।
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|একটি বাক্য লিখুন। IoT NEXT যন্ত্রাংশ বাছে, তার আঁকে, কোড লেখে আর পাশের বোর্ডে চালায়। ইন্টারনেট বা যন্ত্রপাতি লাগে না।
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|একটি বাক্য লিখুন। IoT NEXT IDE যন্ত্রাংশ বাছে, তার আঁকে, কোড লেখে আর পাশের বোর্ডে চালায়। ইন্টারনেট বা যন্ত্রপাতি লাগে না।
 It is running. Touch the parts, or look inside.|এটি চলছে। যন্ত্রাংশ ছুঁয়ে দেখুন, অথবা ভেতরে দেখুন।
 Ready to run.|চালানোর জন্য তৈরি।
 Look inside|ভেতরে দেখুন
@@ -467,7 +467,7 @@ The last messages from the board:|বোর্ডের শেষ বার্�
 What comes next|এরপর কী
 Program|প্রোগ্রাম
 Project report|প্রকল্প প্রতিবেদন
-Made with IoT NEXT|IoT NEXT দিয়ে তৈরি
+Made with IoT NEXT IDE|IoT NEXT IDE দিয়ে তৈরি
 High voltage can kill. Only a qualified person may connect it, in a closed box.|উচ্চ ভোল্টেজে মৃত্যু হতে পারে। শুধু দক্ষ কেউ বন্ধ বাক্সের ভেতরে এর সংযোগ দিতে পারেন।
 It can get hot or burn. Do not leave it on without someone near it.|এটি গরম হতে বা পুড়তে পারে। কাছে কেউ না থাকলে চালু রাখবেন না।
 This is a learning model, not a medical device.|এটি শেখার মডেল, চিকিৎসার যন্ত্র নয়।
@@ -628,4 +628,146 @@ Signal|সংকেত
 Higher voltage|বেশি ভোল্টেজ
 Font|ফন্ট
 This font belongs to your device. A device without it shows the closest one it has.|এই ফন্টটি আপনার ডিভাইসের। যে ডিভাইসে এটি নেই, সেখানে সবচেয়ে কাছাকাছি ফন্ট দেখাবে।
+Put it here|এখানে বসান
+The green holes in one row are joined inside, like one wire. Faint parts come later.|এক সারির সবুজ ছিদ্রগুলো ভেতরে জোড়া, যেন একটাই তার। ঝাপসা যন্ত্রাংশ পরে আসবে।
+How the wires are shown|তার কীভাবে দেখানো হবে
+Simple wires|সাধারণ তার
+Breadboard|ব্রেডবোর্ড
+All checked|সব দেখা হয়েছে
+It is in, next|বসানো হয়েছে, পরেরটা
+Build it for real|সত্যি সত্যি বানান
+Everything is in its place.|সবকিছু ঠিক জায়গায় আছে।
+The USB cable stays out until the end.|শেষ না হওয়া পর্যন্ত USB কেবল লাগাবেন না।
+The pins of this board stick out. Take wires with a socket on one end.|এই বোর্ডের পিনগুলো বেরিয়ে থাকে। এক মাথায় সকেট আছে এমন তার নিন।
+These parts did not fit on one breadboard:|এই যন্ত্রাংশগুলো একটি ব্রেডবোর্ডে ধরেনি:
+Control a board from here|এখান থেকে বোর্ড নিয়ন্ত্রণ করুন
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno, Nano বা Mega এই ডিভাইস থেকেই USB কেবল দিয়ে নিয়ন্ত্রণ প্রোগ্রাম নিতে পারে। ফোনের জন্য একটি OTG অ্যাডাপ্টার লাগে। এরপর নিয়ন্ত্রণ প্যানেল থেকেই সব চালু করা, ঘোরানো আর পড়া যায়।
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|WiFi আছে এমন বোর্ডের নিজের পাতা থাকে, সেখানে আপনার বোতামগুলো থাকে। একই WiFi-এর যেকোনো ফোন সেটি খুলতে পারে।
+Open the control panel|নিয়ন্ত্রণ প্যানেল খুলুন
+Your own program on a real board|আসল বোর্ডে আপনার নিজের প্রোগ্রাম
+No board was found nearby.|কাছাকাছি কোনো বোর্ড পাওয়া যায়নি।
+Another program is on this board. The controls work only when it is the panel program.|এই বোর্ডে অন্য প্রোগ্রাম আছে। প্যানেলের প্রোগ্রাম থাকলেই কেবল বোতামগুলো কাজ করে।
+Put the control program on my board|নিয়ন্ত্রণ প্রোগ্রাম আমার বোর্ডে দিন
+This board needs its panel once from a computer. After that the phone can control it.|এই বোর্ডে একবার কম্পিউটার থেকে প্যানেল দিতে হবে। এরপর ফোন দিয়ে নিয়ন্ত্রণ করা যাবে।
+By Bluetooth|ব্লুটুথে
+The Bluetooth module needs two pins.|ব্লুটুথ মডিউলের দুটি পিন লাগে।
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|এই ব্রাউজার কেবল ব্যবহার করতে পারে না। কম্পিউটারের Chrome বা Edge আর Android অ্যাপ পারে।
+Put this panel on the board once from a computer. After that the phone talks to it directly.|একবার কম্পিউটার থেকে এই প্যানেল বোর্ডে দিন। এরপর ফোন সরাসরি বোর্ডের সাথে কথা বলবে।
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|এই প্যানেল দেওয়া বোর্ডের নিজের পাতা থাকে। একই WiFi-এর যেকোনো ফোন বা ট্যাবলেট সেটি খুলতে পারে, iPhone-ও।
+Open the page of the board|বোর্ডের পাতা খুলুন
+Bluetooth module HC-05 or HM-10|ব্লুটুথ মডিউল HC-05 বা HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|এই ব্রাউজারে ব্লুটুথ নেই। Android অ্যাপ, ডেস্কটপ অ্যাপ, অথবা Chrome বা Edge ব্যবহার করুন।
+Looking for boards near you…|আপনার কাছের বোর্ড খোঁজা হচ্ছে…
+Look for my board|আমার বোর্ড খুঁজুন
+Paired with this phone|এই ফোনের সাথে জোড়া আছে
+Speaks the language of the panel|প্যানেলের ভাষা বোঝে
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|প্রতিটি নির্দেশে স্বাক্ষর ও নম্বর থাকে, তাই কেউ নকল বা পুনরাবৃত্তি করতে পারে না। এই ছোট বোর্ডে এনক্রিপশনের জায়গা নেই: কাছের কেউ সেন্সরের মান পড়তে পারে।
+Use it from an iPhone or any other phone|iPhone বা অন্য যেকোনো ফোন থেকে চালান
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|ওই ফোনের ব্রাউজারে বোর্ডের ঠিকানা খুলে এই চাবি একবার লিখুন। শুধু বিশ্বস্ত WiFi-তে এটি করুন, কারণ পাতাটি এনক্রিপশন ছাড়াই ফোনে আসে।
+Opening the cable|কেবল খোলা হচ্ছে
+Asking the board who it is|বোর্ডকে তার পরিচয় জিজ্ঞাসা করা হচ্ছে
+Reading it back to be sure|নিশ্চিত হতে আবার পড়ে দেখা হচ্ছে
+Telling it your controls|আপনার বোতামগুলো জানানো হচ্ছে
+It holds the parts without soldering.|ঝালাই ছাড়াই যন্ত্রাংশ ধরে রাখে।
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|এই ফোন USB ডিভাইসে বিদ্যুৎ দিতে ও পড়তে পারে না। WiFi বা ব্লুটুথ ব্যবহার করুন।
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|কেবলে কোনো বোর্ড পাওয়া যায়নি। অ্যাডাপ্টারটি OTG হতে হবে, আর কেবলটি ডেটা বহন করতে হবে।
+The program is on the board, but it does not answer. Press its reset button once and connect again.|প্রোগ্রাম বোর্ডে আছে, কিন্তু সাড়া নেই। রিসেট বোতাম একবার চেপে আবার যুক্ত করুন।
+This board has an older panel on it. Put the panel on it again, by cable.|এই বোর্ডে পুরোনো প্যানেল আছে। কেবল দিয়ে আবার প্যানেল দিন।
+This device does not speak the language of the panel.|এই ডিভাইস প্যানেলের ভাষা বোঝে না।
+This board cannot be used with Bluetooth here.|এই বোর্ড এখানে ব্লুটুথে ব্যবহার করা যায় না।
+The board does not answer. Is the panel program on it?|বোর্ড সাড়া দিচ্ছে না। এতে কি প্যানেলের প্রোগ্রাম আছে?
+The board stopped answering. Check the cable and try again.|বোর্ড সাড়া দেওয়া বন্ধ করেছে। কেবল দেখে আবার চেষ্টা করুন।
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|এই চিপ ATmega328P বা ATmega2560 নয়। একবার কম্পিউটার থেকে এই বোর্ডে প্যানেল দিন।
+The program is too large for this board.|প্রোগ্রামটি এই বোর্ডের জন্য বেশি বড়।
+The board did not keep the program as it was sent. Try another cable, then load it again.|প্রোগ্রাম যেভাবে পাঠানো হয়েছে, বোর্ড সেভাবে রাখেনি। অন্য কেবল নিয়ে আবার দিন।
+The board does not answer. Press its reset button once and try again, or try another cable.|বোর্ড সাড়া দিচ্ছে না। রিসেট বোতাম একবার চেপে আবার চেষ্টা করুন, অথবা অন্য কেবল নিন।
+The board does not accept this panel. Choose other pins.|বোর্ড এই প্যানেল নিচ্ছে না। অন্য পিন বেছে নিন।
+This is not a valid key.|এই চাবি ঠিক নয়।
+This is not a valid command.|এই নির্দেশ ঠিক নয়।
+The board refused the key, or it is not your board.|বোর্ড চাবি মানেনি, অথবা এটি আপনার বোর্ড নয়।
+The board refused the key.|বোর্ড চাবি মানেনি।
+The answer was not signed by your board. Someone may be pretending to be it.|উত্তরে আপনার বোর্ডের স্বাক্ষর ছিল না। কেউ হয়তো বোর্ড সেজে আছে।
+The board does not answer. Is it switched on and near you?|বোর্ড সাড়া দিচ্ছে না। এটি কি চালু এবং আপনার কাছে আছে?
+The ready-made program can hold 12 controls.|তৈরি প্রোগ্রামে ১২টি নিয়ন্ত্রণ ধরে।
+The ready-made program can hold 4 servos.|তৈরি প্রোগ্রামে ৪টি সার্ভো ধরে।
+The phone was not allowed to use the cable.|ফোনকে কেবল ব্যবহারের অনুমতি দেওয়া হয়নি।
+No board was found on the cable.|কেবলে কোনো বোর্ড পাওয়া যায়নি।
+Another question is still open.|আরেকটি প্রশ্ন এখনও খোলা আছে।
+The cable could not be opened.|কেবলটি খোলা যায়নি।
+The cable does not answer.|কেবল সাড়া দিচ্ছে না।
+Only devices in your own home network can be used.|শুধু আপনার নিজের বাড়ির নেটওয়ার্কের ডিভাইস ব্যবহার করা যায়।
+The phone was not allowed to use Bluetooth.|ফোনকে ব্লুটুথ ব্যবহারের অনুমতি দেওয়া হয়নি।
+This phone has no Bluetooth.|এই ফোনে ব্লুটুথ নেই।
+Bluetooth is switched off.|ব্লুটুথ বন্ধ আছে।
+Look for the board first.|আগে বোর্ড খুঁজুন।
+The board does not keep up.|বোর্ড তাল মেলাতে পারছে না।
+There is nothing to send.|পাঠানোর কিছু নেই।
+Yellow wire|হলুদ তার
+Blue wire|নীল তার
+Orange wire|কমলা তার
+White wire|সাদা তার
+Purple wire|বেগুনি তার
+Turquoise wire|ফিরোজা তার
+Pink wire|গোলাপি তার
+Light green wire|হালকা সবুজ তার
+{p} to the row marked +.|{p} যাবে + চিহ্ন দেওয়া সারিতে।
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|এই বোর্ডে {p} পিন নেই। আলাদা উৎস থেকে নিন এবং তার গ্রাউন্ড নীল লাইনে জুড়ুন।
+Power to the red rail|লাল লাইনে বিদ্যুৎ
+{p} to the red rail on the right|{p} যাবে ডান দিকের লাল লাইনে
+Ground to the blue rail|নীল লাইনে গ্রাউন্ড
+A red wire from the red rail on the left to the red rail on the right.|বাঁ দিকের লাল লাইন থেকে ডান দিকের লাল লাইনে একটি লাল তার।
+A black wire from the blue rail on the left to the blue rail on the right.|বাঁ দিকের নীল লাইন থেকে ডান দিকের নীল লাইনে একটি কালো তার।
+Never join the two red rails. The left one has {a}, the right one {b}.|দুটি লাল লাইন কখনো জুড়বেন না। বাঁ দিকে {a}, ডান দিকে {b}।
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|কিছু লম্বা ব্রেডবোর্ডে লাইনগুলো মাঝখানে কাটা থাকে। ছোট তার দিয়ে জুড়ে দিন।
+Join both sides|দুই পাশ জুড়ুন
+Check, then plug in|দেখে নিন, তারপর লাগান
+Compare every wire once more. Then plug in the USB cable.|প্রতিটি তার আরেকবার মিলিয়ে দেখুন। তারপর USB কেবল লাগান।
+Black wire from its {n} to the blue rail.|এর {n} থেকে নীল লাইনে কালো তার।
+Black wire from {a} to the blue rail.|{a} থেকে নীল লাইনে কালো তার।
+Red wire from its {n} to the red rail on the right.|এর {n} থেকে ডান দিকের লাল লাইনে লাল তার।
+Red wire from {a} to the red rail on the right.|{a} থেকে ডান দিকের লাল লাইনে লাল তার।
+Red wire from its {n} to the red rail.|এর {n} থেকে লাল লাইনে লাল তার।
+Red wire from {a} to the red rail.|{a} থেকে লাল লাইনে লাল তার।
+{w} from {a} to pin {p}.|{a} থেকে পিন {p}-এ {w}।
+Legs in {a} and {b}, either way round.|পা দুটি {a} ও {b}-তে, যেকোনো দিকে।
+{r} resistor|{r} রেজিস্টর
+The long leg in {a}, the short leg in {b}.|লম্বা পা {a}-তে, ছোট পা {b}-তে।
+The longest leg in {b}, the others in {a}, {c} and {d}.|সবচেয়ে লম্বা পা {b}-তে, বাকিগুলো {a}, {c} ও {d}-তে।
+One over the gap, from {a} to {b}.|একটি মাঝের ফাঁকের ওপর দিয়ে, {a} থেকে {b}।
+Three {r} resistors|তিনটি {r} রেজিস্টর
+Three wires to the board|বোর্ডে তিনটি তার
+The leg marked + (or the red one) in {a}, the other in {b}.|+ চিহ্ন দেওয়া পা (বা লালটি) {a}-তে, অন্যটি {b}-তে।
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|মাঝের ফাঁকের ওপর চেপে বসান, পাগুলো {a}, {b}, {c} ও {d}-তে।
+Legs in {a}, {b} and {c}.|পাগুলো {a}, {b} ও {c}-তে।
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|চ্যাপ্টা দিক {e} অক্ষরের দিকে থাকবে। {x} যাবে {a}-তে, {y} যাবে {b}-তে, {z} যাবে {c}-তে।
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|সামনের দিক {e} অক্ষরের দিকে থাকবে। {x} যাবে {a}-তে, {y} যাবে {b}-তে, {z} যাবে {c}-তে।
+{n} is for what you want to switch or measure, not for the board.|{n} সেই জিনিসের জন্য যা চালু বা মাপতে চান, বোর্ডের জন্য নয়।
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|মাঝের ফাঁকের ওপর চেপে বসান। খাঁজটি ১ নম্বর সারির দিকে থাকবে, আর ১ নম্বর পা যাবে {a}-তে।
+Power for the chip|চিপের বিদ্যুৎ
+Wires to the board|বোর্ডের তার
+Leave it beside the breadboard and join it with wires.|এটি ব্রেডবোর্ডের পাশে রেখে তার দিয়ে জুড়ুন।
+{w} from its {n} to pin {p}.|এর {n} থেকে পিন {p}-এ {w}।
+{w} from its {n} to {a}.|এর {n} থেকে {a}-তে {w}।
+Two resistors bring the 5 V signal down to a safe 3.3 V.|দুটি রেজিস্টর 5 V সংকেতকে নিরাপদ 3.3 V-তে নামায়।
+Step|ধাপ
+On the breadboard|ব্রেডবোর্ডে
+black|কালো
+brown|বাদামি
+red|লাল
+orange|কমলা
+yellow|হলুদ
+green|সবুজ
+blue|নীল
+violet|বেগুনি
+grey|ধূসর
+white|সাদা
+gold|সোনালি
+This board cannot be used with Bluetooth here|এই বোর্ড এখানে ব্লুটুথে ব্যবহার করা যায় না
+Step {a} of {b}.|ধাপ {a}, মোট {b}।
+Back|পেছনে
+Every control has new pins.|সব নিয়ন্ত্রণের পিন নতুন হয়েছে।
+Use the changed panel|বদলানো প্যানেল ব্যবহার করুন
+It is on it already, connect|বোর্ডে আগেই আছে, যুক্ত করুন
+Choose working pins for me|আমার জন্য ঠিক পিন বেছে দিন
+hold|ধরে রাখুন
 `;export{e as default};

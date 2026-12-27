@@ -1,5 +1,5 @@
 {
-  "name": "IoT NEXT", "short_name": "IoT NEXT", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "name": "IoT NEXT IDE", "short_name": "IoT NEXT IDE", "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
   "description": "Build things with Arduino, ESP32 and friends, with an assistant that works offline.",
   "background_color": "#0b3b27", "theme_color": "#0b3b27", "categories": ["education", "developer"],
   "icons": [

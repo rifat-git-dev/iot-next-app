@@ -188,7 +188,7 @@ Use it from my phone|Utere e telephono meo
 Made by|Fecit
 No account, no tracking, no ads.|Sine ratione, sine vestigatione, sine praeconio.
 Press Run first.|Primum preme Age.
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Scribe unam sententiam. IoT NEXT partes eligit, fila ducit, codicem scribit et in tabula iuxta posita agit. Nec interrete nec instrumentis opus est.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Scribe unam sententiam. IoT NEXT IDE partes eligit, fila ducit, codicem scribit et in tabula iuxta posita agit. Nec interrete nec instrumentis opus est.
 It is running. Touch the parts, or look inside.|Operatur. Tange partes, aut intus specta.
 Ready to run.|Paratum est.
 Look inside|Specta intus
@@ -467,7 +467,7 @@ The last messages from the board:|Ultimi nuntii tabulae:
 What comes next|Quid sequatur
 Program|Programma
 Project report|Relatio operis
-Made with IoT NEXT|Factum cum IoT NEXT
+Made with IoT NEXT IDE|Factum cum IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|Alta tensio necare potest. Solus peritus eam iungat, in arca clausa.
 It can get hot or burn. Do not leave it on without someone near it.|Calescere aut ardere potest. Noli accensum relinquere sine custode.
 This is a learning model, not a medical device.|Exemplar est ad discendum, non instrumentum medicum.
@@ -628,4 +628,146 @@ Signal|Signum
 Higher voltage|Maior tensio
 Font|Typi litterarum
 This font belongs to your device. A device without it shows the closest one it has.|Hi typi ad machinam tuam pertinent. Ubi desunt, simillimi ostenduntur.
+Put it here|Hic pone
+The green holes in one row are joined inside, like one wire. Faint parts come later.|Foramina viridia unius ordinis intus iuncta sunt, velut unum filum. Partes pallidae postea veniunt.
+How the wires are shown|Quomodo fila monstrentur
+Simple wires|Fila simplicia
+Breadboard|Tabula foraminum
+All checked|Omnia inspecta
+It is in, next|Inest, perge
+Build it for real|Vere aedifica
+Everything is in its place.|Omnia suo loco sunt.
+The USB cable stays out until the end.|Funis USB usque ad finem extra manet.
+The pins of this board stick out. Take wires with a socket on one end.|Aciculae huius tabulae eminent. Sume fila quae in altero fine receptaculum habent.
+These parts did not fit on one breadboard:|Hae partes in una tabula foraminum locum non habuerunt:
+Control a board from here|Rege tabulam hinc
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno, Nano vel Mega programma regendi recta ab hoc instrumento per funem USB accipere potest. Telephono ad hoc adaptatorium OTG opus est. Postea omnia e tabella regendi accendis, vertis, legis.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|Tabula cum WiFi suam paginam cum tuis clavis habet. Quodvis telephonum in eodem WiFi eam aperire potest.
+Open the control panel|Aperi tabellam regendi
+Your own program on a real board|Tuum programma in tabula vera
+No board was found nearby.|Nulla tabula prope inventa est.
+Another program is on this board. The controls work only when it is the panel program.|Aliud programma in hac tabula est. Clavi tantum cum programmate tabellae operantur.
+Put the control program on my board|Pone programma regendi in tabula mea
+This board needs its panel once from a computer. After that the phone can control it.|Haec tabula tabellam suam semel a computatro accipere debet. Postea telephonum eam regere potest.
+By Bluetooth|Per Bluetooth
+The Bluetooth module needs two pins.|Modulus Bluetooth duabus aciculis eget.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|Hoc navigatrum fune uti non potest. Chrome vel Edge in computatro et applicatio Android possunt.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|Pone hanc tabellam semel in tabula a computatro. Postea telephonum recta cum ea loquitur.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|Tabula cum hac tabella suam paginam habet. Quodvis telephonum in eodem WiFi eam aperire potest, etiam iPhone.
+Open the page of the board|Aperi paginam tabulae
+Bluetooth module HC-05 or HM-10|Modulus Bluetooth HC-05 vel HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|Hoc navigatrum Bluetooth non habet. Utere applicatione Android, applicatione computatri, vel Chrome vel Edge.
+Looking for boards near you…|Tabulae prope te quaeruntur…
+Look for my board|Quaere tabulam meam
+Paired with this phone|Cum hoc telephono coniunctum
+Speaks the language of the panel|Lingua tabellae loquitur
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|Omne iussum signatum et numeratum est, itaque nemo fingere aut iterare potest. Haec parva tabula spatium cryptographiae non habet: aliquis prope te numeros sensorum legere possit.
+Use it from an iPhone or any other phone|Utere ab iPhone vel alio telephono
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|Aperi inscriptionem tabulae in navigatro illius telephoni et hanc clavem semel scribe. Fac hoc tantum in WiFi cui confidis, quia ipsa pagina sine cryptographia ad telephonum venit.
+Opening the cable|Funis aperitur
+Asking the board who it is|Tabula rogatur quae sit
+Reading it back to be sure|Iterum legitur ut certum sit
+Telling it your controls|Clavi tui ei narrantur
+It holds the parts without soldering.|Partes sine ferrumine tenet.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|Hoc telephonum instrumenta USB alere et legere non potest. Utere WiFi vel Bluetooth.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|Nulla tabula in fune inventa est. Adaptatorium OTG esse debet, et funis data portare debet.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|Programma in tabula est, sed non respondet. Preme semel clavum restituendi et iterum coniunge.
+This board has an older panel on it. Put the panel on it again, by cable.|Haec tabula tabellam veterem habet. Pone tabellam iterum, per funem.
+This device does not speak the language of the panel.|Hoc instrumentum lingua tabellae non loquitur.
+This board cannot be used with Bluetooth here.|Haec tabula hic cum Bluetooth adhiberi non potest.
+The board does not answer. Is the panel program on it?|Tabula non respondet. Estne programma tabellae in ea?
+The board stopped answering. Check the cable and try again.|Tabula respondere desiit. Inspice funem et iterum tempta.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|Hoc lamellum nec ATmega328P nec ATmega2560 est. Pone tabellam semel in hac tabula a computatro.
+The program is too large for this board.|Programma huic tabulae nimis magnum est.
+The board did not keep the program as it was sent. Try another cable, then load it again.|Tabula programma non ita servavit ut missum est. Tempta alium funem, deinde iterum impone.
+The board does not answer. Press its reset button once and try again, or try another cable.|Tabula non respondet. Preme semel clavum restituendi et iterum tempta, vel alium funem cape.
+The board does not accept this panel. Choose other pins.|Tabula hanc tabellam non accipit. Elige alias aciculas.
+This is not a valid key.|Haec clavis non valet.
+This is not a valid command.|Hoc iussum non valet.
+The board refused the key, or it is not your board.|Tabula clavem recusavit, aut tua tabula non est.
+The board refused the key.|Tabula clavem recusavit.
+The answer was not signed by your board. Someone may be pretending to be it.|Responsum a tua tabula signatum non erat. Fortasse aliquis eam simulat.
+The board does not answer. Is it switched on and near you?|Tabula non respondet. Estne accensa et prope te?
+The ready-made program can hold 12 controls.|Programma paratum 12 clavos capere potest.
+The ready-made program can hold 4 servos.|Programma paratum 4 servos capere potest.
+The phone was not allowed to use the cable.|Telephono fune uti non licuit.
+No board was found on the cable.|Nulla tabula in fune inventa est.
+Another question is still open.|Alia quaestio adhuc aperta est.
+The cable could not be opened.|Funis aperiri non potuit.
+The cable does not answer.|Funis non respondet.
+Only devices in your own home network can be used.|Tantum instrumenta in tuo rete domestico adhiberi possunt.
+The phone was not allowed to use Bluetooth.|Telephono Bluetooth uti non licuit.
+This phone has no Bluetooth.|Hoc telephonum Bluetooth non habet.
+Bluetooth is switched off.|Bluetooth exstinctum est.
+Look for the board first.|Primum tabulam quaere.
+The board does not keep up.|Tabula sequi non potest.
+There is nothing to send.|Nihil mittendum est.
+Yellow wire|Filum flavum
+Blue wire|Filum caeruleum
+Orange wire|Filum aurantium
+White wire|Filum album
+Purple wire|Filum purpureum
+Turquoise wire|Filum turcicum
+Pink wire|Filum roseum
+Light green wire|Filum viride clarum
+{p} to the row marked +.|{p} ad ordinem signo + notatum.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|Haec tabula aciculam {p} non habet. Sume eam a fonte separato et terram eius cum linea caerulea iunge.
+Power to the red rail|Vis ad lineam rubram
+{p} to the red rail on the right|{p} ad lineam rubram dextram
+Ground to the blue rail|Terra ad lineam caeruleam
+A red wire from the red rail on the left to the red rail on the right.|Filum rubrum a linea rubra sinistra ad lineam rubram dextram.
+A black wire from the blue rail on the left to the blue rail on the right.|Filum nigrum a linea caerulea sinistra ad lineam caeruleam dextram.
+Never join the two red rails. The left one has {a}, the right one {b}.|Numquam duas lineas rubras iunge. Sinistra {a} habet, dextra {b}.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|In quibusdam longis tabulis foraminum lineae in medio interruptae sunt. Iunge eas filis brevibus.
+Join both sides|Iunge utrumque latus
+Check, then plug in|Inspice, deinde coniunge
+Compare every wire once more. Then plug in the USB cable.|Compara omnia fila iterum. Deinde funem USB insere.
+Black wire from its {n} to the blue rail.|Filum nigrum ab eius {n} ad lineam caeruleam.
+Black wire from {a} to the blue rail.|Filum nigrum a {a} ad lineam caeruleam.
+Red wire from its {n} to the red rail on the right.|Filum rubrum ab eius {n} ad lineam rubram dextram.
+Red wire from {a} to the red rail on the right.|Filum rubrum a {a} ad lineam rubram dextram.
+Red wire from its {n} to the red rail.|Filum rubrum ab eius {n} ad lineam rubram.
+Red wire from {a} to the red rail.|Filum rubrum a {a} ad lineam rubram.
+{w} from {a} to pin {p}.|{w} a {a} ad aciculam {p}.
+Legs in {a} and {b}, either way round.|Crura in {a} et {b}, utrovis modo.
+{r} resistor|Resistor {r}
+The long leg in {a}, the short leg in {b}.|Crus longum in {a}, breve in {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|Crus longissimum in {b}, cetera in {a}, {c} et {d}.
+One over the gap, from {a} to {b}.|Unus super rimam, a {a} ad {b}.
+Three {r} resistors|Tres resistores {r}
+Three wires to the board|Tria fila ad tabulam
+The leg marked + (or the red one) in {a}, the other in {b}.|Crus signo + notatum (vel rubrum) in {a}, alterum in {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Insere super rimam, cruribus in {a}, {b}, {c} et {d}.
+Legs in {a}, {b} and {c}.|Crura in {a}, {b} et {c}.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Latus planum ad litteram {e} spectat. {x} in {a}, {y} in {b}, {z} in {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Frons ad litteram {e} spectat. {x} in {a}, {y} in {b}, {z} in {c}.
+{n} is for what you want to switch or measure, not for the board.|{n} est ad id quod accendere vel metiri vis, non ad tabulam.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Insere super rimam. Incisura ad ordinem 1 spectat, et crus 1 in {a} it.
+Power for the chip|Vis lamello
+Wires to the board|Fila ad tabulam
+Leave it beside the breadboard and join it with wires.|Relinque iuxta tabulam foraminum et filis coniunge.
+{w} from its {n} to pin {p}.|{w} ab eius {n} ad aciculam {p}.
+{w} from its {n} to {a}.|{w} ab eius {n} ad {a}.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|Duo resistores signum 5 V ad tuta 3.3 V demittunt.
+Step|Gradus
+On the breadboard|In tabula foraminum
+black|niger
+brown|fuscus
+red|ruber
+orange|aurantius
+yellow|flavus
+green|viridis
+blue|caeruleus
+violet|violaceus
+grey|canus
+white|albus
+gold|aureus
+This board cannot be used with Bluetooth here|Haec tabula hic cum Bluetooth adhiberi non potest
+Step {a} of {b}.|Gradus {a} ex {b}.
+Back|Retro
+Every control has new pins.|Omnes clavi novas aciculas habent.
+Use the changed panel|Utere tabella mutata
+It is on it already, connect|Iam in ea est, coniunge
+Choose working pins for me|Elige mihi aciculas aptas
+hold|tene pressum
 `;export{e as default};

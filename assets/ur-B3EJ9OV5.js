@@ -188,7 +188,7 @@ Use it from my phone|اسے میرے فون سے چلائیں
 Made by|بنانے والے
 No account, no tracking, no ads.|نہ اکاؤنٹ، نہ نگرانی، نہ اشتہار۔
 Press Run first.|پہلے چلاؤ دبائیں۔
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|ایک جملہ لکھیں۔ IoT NEXT پرزے چنتا ہے، تاریں جوڑتا ہے، کوڈ لکھتا ہے اور ساتھ والے بورڈ پر چلاتا ہے۔ نہ انٹرنیٹ چاہیے نہ سامان۔
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|ایک جملہ لکھیں۔ IoT NEXT IDE پرزے چنتا ہے، تاریں جوڑتا ہے، کوڈ لکھتا ہے اور ساتھ والے بورڈ پر چلاتا ہے۔ نہ انٹرنیٹ چاہیے نہ سامان۔
 It is running. Touch the parts, or look inside.|یہ چل رہا ہے۔ پرزوں کو چھوئیں یا اندر دیکھیں۔
 Ready to run.|چلنے کے لیے تیار۔
 Look inside|اندر دیکھیں
@@ -467,7 +467,7 @@ The last messages from the board:|بورڈ کے آخری پیغام:
 What comes next|آگے کیا
 Program|پروگرام
 Project report|منصوبے کی رپورٹ
-Made with IoT NEXT|IoT NEXT سے بنایا گیا
+Made with IoT NEXT IDE|IoT NEXT IDE سے بنایا گیا
 High voltage can kill. Only a qualified person may connect it, in a closed box.|زیادہ وولٹیج جان لے سکتا ہے۔ اسے صرف تربیت یافتہ شخص بند ڈبے میں جوڑے۔
 It can get hot or burn. Do not leave it on without someone near it.|یہ گرم ہو سکتا ہے یا جل سکتا ہے۔ پاس کوئی نہ ہو تو اسے چالو نہ چھوڑیں۔
 This is a learning model, not a medical device.|یہ سیکھنے کا نمونہ ہے، طبی آلہ نہیں۔
@@ -628,4 +628,146 @@ Signal|اشارہ
 Higher voltage|زیادہ وولٹیج
 Font|فونٹ
 This font belongs to your device. A device without it shows the closest one it has.|یہ فونٹ آپ کے آلے کا ہے۔ جس آلے میں یہ نہ ہو، وہاں سب سے ملتا جلتا فونٹ دکھے گا۔
+Put it here|یہاں رکھیں
+The green holes in one row are joined inside, like one wire. Faint parts come later.|ایک قطار کے سبز سوراخ اندر سے جڑے ہیں، جیسے ایک ہی تار۔ مدھم پرزے بعد میں آئیں گے۔
+How the wires are shown|تاریں کیسے دکھائی جائیں
+Simple wires|سادہ تاریں
+Breadboard|بریڈ بورڈ
+All checked|سب دیکھ لیا
+It is in, next|لگ گیا، اگلا
+Build it for real|سچ مچ بنائیں
+Everything is in its place.|سب کچھ اپنی جگہ پر ہے۔
+The USB cable stays out until the end.|USB کیبل آخر تک باہر رہے گی۔
+The pins of this board stick out. Take wires with a socket on one end.|اس بورڈ کی پنیں باہر نکلی ہیں۔ ایسی تاریں لیں جن کے ایک سرے پر ساکٹ ہو۔
+These parts did not fit on one breadboard:|یہ پرزے ایک بریڈ بورڈ پر نہیں آئے:
+Control a board from here|یہیں سے بورڈ چلائیں
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno، Nano یا Mega اپنا کنٹرول پروگرام سیدھا اسی ڈیوائس سے USB کیبل کے ذریعے لے سکتا ہے۔ فون کے لیے OTG اڈاپٹر چاہیے۔ اس کے بعد کنٹرول پینل سے سب کچھ چلائیں، گھمائیں اور پڑھیں۔
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|WiFi والے بورڈ کا اپنا صفحہ ہوتا ہے جس پر آپ کے بٹن ہوتے ہیں۔ اسی WiFi کا کوئی بھی فون اسے کھول سکتا ہے۔
+Open the control panel|کنٹرول پینل کھولیں
+Your own program on a real board|اصلی بورڈ پر آپ کا اپنا پروگرام
+No board was found nearby.|آس پاس کوئی بورڈ نہیں ملا۔
+Another program is on this board. The controls work only when it is the panel program.|اس بورڈ پر دوسرا پروگرام ہے۔ بٹن تبھی کام کرتے ہیں جب پینل کا پروگرام ہو۔
+Put the control program on my board|کنٹرول پروگرام میرے بورڈ پر ڈالیں
+This board needs its panel once from a computer. After that the phone can control it.|اس بورڈ پر ایک بار کمپیوٹر سے پینل ڈالنا ہوگا۔ اس کے بعد فون اسے چلا سکتا ہے۔
+By Bluetooth|بلوٹوتھ سے
+The Bluetooth module needs two pins.|بلوٹوتھ ماڈیول کو دو پنیں چاہییں۔
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|یہ براؤزر کیبل استعمال نہیں کر سکتا۔ کمپیوٹر پر Chrome یا Edge اور Android ایپ کر سکتے ہیں۔
+Put this panel on the board once from a computer. After that the phone talks to it directly.|یہ پینل ایک بار کمپیوٹر سے بورڈ پر ڈالیں۔ اس کے بعد فون سیدھا بورڈ سے بات کرتا ہے۔
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|اس پینل والے بورڈ کا اپنا صفحہ ہوتا ہے۔ اسی WiFi کا کوئی بھی فون یا ٹیبلٹ اسے کھول سکتا ہے، iPhone بھی۔
+Open the page of the board|بورڈ کا صفحہ کھولیں
+Bluetooth module HC-05 or HM-10|بلوٹوتھ ماڈیول HC-05 یا HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|اس براؤزر میں بلوٹوتھ نہیں ہے۔ Android ایپ، ڈیسک ٹاپ ایپ، یا Chrome یا Edge استعمال کریں۔
+Looking for boards near you…|آپ کے قریب بورڈ تلاش کیے جا رہے ہیں…
+Look for my board|میرا بورڈ تلاش کریں
+Paired with this phone|اس فون سے جڑا ہوا
+Speaks the language of the panel|پینل کی زبان سمجھتا ہے
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|ہر حکم پر دستخط اور نمبر ہوتا ہے، اس لیے کوئی اسے گھڑ یا دہرا نہیں سکتا۔ اس چھوٹے بورڈ میں خفیہ کاری کی جگہ نہیں: قریب کا کوئی شخص سینسر کی قیمتیں پڑھ سکتا ہے۔
+Use it from an iPhone or any other phone|iPhone یا کسی اور فون سے چلائیں
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|اس فون کے براؤزر میں بورڈ کا پتہ کھولیں اور یہ کلید ایک بار لکھیں۔ یہ صرف بھروسے والے WiFi میں کریں، کیونکہ صفحہ خود بغیر خفیہ کاری کے فون تک آتا ہے۔
+Opening the cable|کیبل کھولی جا رہی ہے
+Asking the board who it is|بورڈ سے اس کی پہچان پوچھی جا رہی ہے
+Reading it back to be sure|یقین کے لیے واپس پڑھا جا رہا ہے
+Telling it your controls|آپ کے بٹن بتائے جا رہے ہیں
+It holds the parts without soldering.|بغیر ٹانکے کے پرزے تھامتا ہے۔
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|یہ فون USB ڈیوائس کو بجلی دے کر پڑھ نہیں سکتا۔ WiFi یا بلوٹوتھ استعمال کریں۔
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|کیبل پر کوئی بورڈ نہیں ملا۔ اڈاپٹر OTG والا ہونا چاہیے اور کیبل ڈیٹا لے جانے والی۔
+The program is on the board, but it does not answer. Press its reset button once and connect again.|پروگرام بورڈ پر ہے، مگر جواب نہیں آ رہا۔ ری سیٹ بٹن ایک بار دبائیں اور دوبارہ جوڑیں۔
+This board has an older panel on it. Put the panel on it again, by cable.|اس بورڈ پر پرانا پینل ہے۔ کیبل سے پینل دوبارہ ڈالیں۔
+This device does not speak the language of the panel.|یہ ڈیوائس پینل کی زبان نہیں سمجھتی۔
+This board cannot be used with Bluetooth here.|یہ بورڈ یہاں بلوٹوتھ سے نہیں چل سکتا۔
+The board does not answer. Is the panel program on it?|بورڈ جواب نہیں دیتا۔ کیا اس پر پینل کا پروگرام ہے؟
+The board stopped answering. Check the cable and try again.|بورڈ نے جواب دینا بند کر دیا۔ کیبل دیکھیں اور دوبارہ کوشش کریں۔
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|یہ چپ ATmega328P یا ATmega2560 نہیں ہے۔ ایک بار کمپیوٹر سے اس بورڈ پر پینل ڈالیں۔
+The program is too large for this board.|پروگرام اس بورڈ کے لیے بہت بڑا ہے۔
+The board did not keep the program as it was sent. Try another cable, then load it again.|بورڈ نے پروگرام ویسا نہیں رکھا جیسا بھیجا گیا تھا۔ دوسری کیبل لیں اور دوبارہ ڈالیں۔
+The board does not answer. Press its reset button once and try again, or try another cable.|بورڈ جواب نہیں دیتا۔ ری سیٹ بٹن ایک بار دبا کر دوبارہ کوشش کریں، یا دوسری کیبل لیں۔
+The board does not accept this panel. Choose other pins.|بورڈ یہ پینل قبول نہیں کرتا۔ دوسری پنیں چنیں۔
+This is not a valid key.|یہ کلید درست نہیں۔
+This is not a valid command.|یہ حکم درست نہیں۔
+The board refused the key, or it is not your board.|بورڈ نے کلید نہیں مانی، یا یہ آپ کا بورڈ نہیں۔
+The board refused the key.|بورڈ نے کلید نہیں مانی۔
+The answer was not signed by your board. Someone may be pretending to be it.|جواب پر آپ کے بورڈ کے دستخط نہیں تھے۔ ہو سکتا ہے کوئی اس کا روپ دھار رہا ہو۔
+The board does not answer. Is it switched on and near you?|بورڈ جواب نہیں دیتا۔ کیا وہ چالو ہے اور آپ کے قریب ہے؟
+The ready-made program can hold 12 controls.|تیار پروگرام میں 12 کنٹرول آ سکتے ہیں۔
+The ready-made program can hold 4 servos.|تیار پروگرام میں 4 سروو آ سکتے ہیں۔
+The phone was not allowed to use the cable.|فون کو کیبل استعمال کرنے کی اجازت نہیں ملی۔
+No board was found on the cable.|کیبل پر کوئی بورڈ نہیں ملا۔
+Another question is still open.|ایک اور سوال ابھی کھلا ہے۔
+The cable could not be opened.|کیبل نہیں کھل سکی۔
+The cable does not answer.|کیبل جواب نہیں دیتی۔
+Only devices in your own home network can be used.|صرف آپ کے اپنے گھر کے نیٹ ورک کی ڈیوائسیں استعمال ہو سکتی ہیں۔
+The phone was not allowed to use Bluetooth.|فون کو بلوٹوتھ استعمال کرنے کی اجازت نہیں ملی۔
+This phone has no Bluetooth.|اس فون میں بلوٹوتھ نہیں ہے۔
+Bluetooth is switched off.|بلوٹوتھ بند ہے۔
+Look for the board first.|پہلے بورڈ تلاش کریں۔
+The board does not keep up.|بورڈ ساتھ نہیں دے پا رہا۔
+There is nothing to send.|بھیجنے کے لیے کچھ نہیں ہے۔
+Yellow wire|پیلی تار
+Blue wire|نیلی تار
+Orange wire|نارنجی تار
+White wire|سفید تار
+Purple wire|جامنی تار
+Turquoise wire|فیروزی تار
+Pink wire|گلابی تار
+Light green wire|ہلکی سبز تار
+{p} to the row marked +.|{p} کو + نشان والی قطار میں۔
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|اس بورڈ پر {p} پن نہیں ہے۔ اسے الگ سپلائی سے لیں اور اس کا گراؤنڈ نیلی پٹی سے جوڑیں۔
+Power to the red rail|سرخ پٹی کو بجلی
+{p} to the red rail on the right|{p} کو دائیں سرخ پٹی میں
+Ground to the blue rail|نیلی پٹی کو گراؤنڈ
+A red wire from the red rail on the left to the red rail on the right.|بائیں سرخ پٹی سے دائیں سرخ پٹی تک ایک سرخ تار۔
+A black wire from the blue rail on the left to the blue rail on the right.|بائیں نیلی پٹی سے دائیں نیلی پٹی تک ایک کالی تار۔
+Never join the two red rails. The left one has {a}, the right one {b}.|دونوں سرخ پٹیوں کو کبھی نہ جوڑیں۔ بائیں پر {a} ہے، دائیں پر {b}۔
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|کچھ لمبے بریڈ بورڈ میں پٹیاں درمیان سے کٹی ہوتی ہیں۔ چھوٹی تاروں سے جوڑ دیں۔
+Join both sides|دونوں طرف جوڑیں
+Check, then plug in|دیکھیں، پھر لگائیں
+Compare every wire once more. Then plug in the USB cable.|ہر تار ایک بار پھر ملائیں۔ پھر USB کیبل لگائیں۔
+Black wire from its {n} to the blue rail.|اس کے {n} سے نیلی پٹی تک کالی تار۔
+Black wire from {a} to the blue rail.|{a} سے نیلی پٹی تک کالی تار۔
+Red wire from its {n} to the red rail on the right.|اس کے {n} سے دائیں سرخ پٹی تک سرخ تار۔
+Red wire from {a} to the red rail on the right.|{a} سے دائیں سرخ پٹی تک سرخ تار۔
+Red wire from its {n} to the red rail.|اس کے {n} سے سرخ پٹی تک سرخ تار۔
+Red wire from {a} to the red rail.|{a} سے سرخ پٹی تک سرخ تار۔
+{w} from {a} to pin {p}.|{a} سے پن {p} تک {w}۔
+Legs in {a} and {b}, either way round.|ٹانگیں {a} اور {b} میں، کسی بھی رخ سے۔
+{r} resistor|{r} ریزسٹر
+The long leg in {a}, the short leg in {b}.|لمبی ٹانگ {a} میں، چھوٹی ٹانگ {b} میں۔
+The longest leg in {b}, the others in {a}, {c} and {d}.|سب سے لمبی ٹانگ {b} میں، باقی {a}، {c} اور {d} میں۔
+One over the gap, from {a} to {b}.|ایک درمیانی خلا کے اوپر، {a} سے {b} تک۔
+Three {r} resistors|تین {r} ریزسٹر
+Three wires to the board|بورڈ تک تین تاریں
+The leg marked + (or the red one) in {a}, the other in {b}.|+ نشان والی ٹانگ (یا سرخ والی) {a} میں، دوسری {b} میں۔
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|درمیانی خلا کے اوپر دبائیں، ٹانگیں {a}، {b}، {c} اور {d} میں۔
+Legs in {a}, {b} and {c}.|ٹانگیں {a}، {b} اور {c} میں۔
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|ہموار رخ حرف {e} کی طرف رہے۔ {x} جائے {a} میں، {y} جائے {b} میں، {z} جائے {c} میں۔
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|سامنے کا رخ حرف {e} کی طرف رہے۔ {x} جائے {a} میں، {y} جائے {b} میں، {z} جائے {c} میں۔
+{n} is for what you want to switch or measure, not for the board.|{n} اس چیز کے لیے ہے جسے آپ چلانا یا ناپنا چاہتے ہیں، بورڈ کے لیے نہیں۔
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|درمیانی خلا کے اوپر دبائیں۔ کٹاؤ قطار 1 کی طرف رہے، اور ٹانگ 1 جائے {a} میں۔
+Power for the chip|چپ کی بجلی
+Wires to the board|بورڈ تک تاریں
+Leave it beside the breadboard and join it with wires.|اسے بریڈ بورڈ کے پاس رکھیں اور تاروں سے جوڑیں۔
+{w} from its {n} to pin {p}.|اس کے {n} سے پن {p} تک {w}۔
+{w} from its {n} to {a}.|اس کے {n} سے {a} تک {w}۔
+Two resistors bring the 5 V signal down to a safe 3.3 V.|دو ریزسٹر 5 V کے سگنل کو محفوظ 3.3 V تک گھٹاتے ہیں۔
+Step|قدم
+On the breadboard|بریڈ بورڈ پر
+black|کالا
+brown|بھورا
+red|سرخ
+orange|نارنجی
+yellow|پیلا
+green|سبز
+blue|نیلا
+violet|جامنی
+grey|سرمئی
+white|سفید
+gold|سنہرا
+This board cannot be used with Bluetooth here|یہ بورڈ یہاں بلوٹوتھ سے نہیں چل سکتا
+Step {a} of {b}.|قدم {a} از {b}۔
+Back|پیچھے
+Every control has new pins.|ہر کنٹرول کی پنیں نئی ہیں۔
+Use the changed panel|بدلا ہوا پینل استعمال کریں
+It is on it already, connect|بورڈ پر پہلے سے ہے، جوڑیں
+Choose working pins for me|میرے لیے درست پنیں چنیں
+hold|دبائے رکھیں
 `;export{e as default};

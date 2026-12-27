@@ -188,7 +188,7 @@ Use it from my phone|Gamitin sa telepono ko
 Made by|Gawa ni
 No account, no tracking, no ads.|Walang account, walang pagsubaybay, walang patalastas.
 Press Run first.|Pindutin muna ang Patakbuhin.
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Sumulat ng isang pangungusap. Pipili ang IoT NEXT ng piyesa, iguguhit ang mga kawad, isusulat ang code at patatakbuhin ito sa board sa tabi. Hindi kailangan ng internet o gamit.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Sumulat ng isang pangungusap. Pipili ang IoT NEXT IDE ng piyesa, iguguhit ang mga kawad, isusulat ang code at patatakbuhin ito sa board sa tabi. Hindi kailangan ng internet o gamit.
 It is running. Touch the parts, or look inside.|Tumatakbo na. Hawakan ang mga piyesa, o tingnan ang loob.
 Ready to run.|Handa nang patakbuhin.
 Look inside|Tingnan ang loob
@@ -467,7 +467,7 @@ The last messages from the board:|Ang mga huling mensahe mula sa board:
 What comes next|Ano ang susunod
 Program|Programa
 Project report|Ulat ng proyekto
-Made with IoT NEXT|Ginawa gamit ang IoT NEXT
+Made with IoT NEXT IDE|Ginawa gamit ang IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|Nakamamatay ang mataas na boltahe. Tanging kuwalipikadong tao ang maaaring magkabit nito, sa loob ng saradong kahon.
 It can get hot or burn. Do not leave it on without someone near it.|Maaari itong uminit o masunog. Huwag iwanang bukas kapag walang malapit na tao.
 This is a learning model, not a medical device.|Modelo ito para sa pag-aaral, hindi kagamitang medikal.
@@ -628,4 +628,146 @@ Signal|Senyas
 Higher voltage|Mas mataas na boltahe
 Font|Font
 This font belongs to your device. A device without it shows the closest one it has.|Galing sa device mo ang font na ito. Kung wala ito sa isang device, lalabas ang pinakamalapit.
+Put it here|Ilagay dito
+The green holes in one row are joined inside, like one wire. Faint parts come later.|Magkakakonekta sa loob ang mga berdeng butas sa isang hanay, parang iisang kawad. Mamaya pa ang mga malabong piyesa.
+How the wires are shown|Paano ipinapakita ang mga kawad
+Simple wires|Simpleng mga kawad
+Breadboard|Breadboard
+All checked|Nasuri na lahat
+It is in, next|Nakalagay na, susunod
+Build it for real|Buuin nang totoo
+Everything is in its place.|Nasa tamang lugar na ang lahat.
+The USB cable stays out until the end.|Huwag isaksak ang kable ng USB hanggang sa dulo.
+The pins of this board stick out. Take wires with a socket on one end.|Nakausli ang mga pin ng board na ito. Gumamit ng kawad na may socket sa isang dulo.
+These parts did not fit on one breadboard:|Hindi nagkasya ang mga piyesang ito sa isang breadboard:
+Control a board from here|Kontrolin ang board mula rito
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Maaaring kumuha ang Uno, Nano o Mega ng control program nito mula mismo sa device na ito, gamit ang kable ng USB. Kailangan ng telepono ng OTG adapter. Pagkatapos, bubuksan, iikutin at babasahin mo na ang lahat mula sa control panel.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|May sariling pahina ang board na may WiFi, kasama ang mga kontrol mo. Mabubuksan ito ng kahit anong telepono sa parehong WiFi.
+Open the control panel|Buksan ang control panel
+Your own program on a real board|Sarili mong programa sa totoong board
+No board was found nearby.|Walang nakitang board sa malapit.
+Another program is on this board. The controls work only when it is the panel program.|Ibang programa ang nasa board na ito. Gumagana lang ang mga kontrol kapag programa ng panel ang nandoon.
+Put the control program on my board|Ilagay ang control program sa board ko
+This board needs its panel once from a computer. After that the phone can control it.|Kailangang malagyan muna ng panel ang board na ito mula sa computer, isang beses. Pagkatapos ay makokontrol na ito ng telepono.
+By Bluetooth|Sa Bluetooth
+The Bluetooth module needs two pins.|Kailangan ng Bluetooth module ng dalawang pin.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|Hindi makagamit ng kable ang browser na ito. Kaya ito ng Chrome o Edge sa computer at ng Android app.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|Ilagay ang panel na ito sa board nang isang beses mula sa computer. Pagkatapos ay direkta nang kakausapin ito ng telepono.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|May sariling pahina ang board na may panel na ito. Mabubuksan ito ng kahit anong telepono o tablet sa parehong WiFi, pati iPhone.
+Open the page of the board|Buksan ang pahina ng board
+Bluetooth module HC-05 or HM-10|Bluetooth module na HC-05 o HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|Walang Bluetooth ang browser na ito. Gamitin ang Android app, ang desktop app, o ang Chrome o Edge.
+Looking for boards near you…|Naghahanap ng mga board na malapit sa iyo…
+Look for my board|Hanapin ang board ko
+Paired with this phone|Nakapares sa teleponong ito
+Speaks the language of the panel|Marunong ng wika ng panel
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|May pirma at numero ang bawat utos, kaya walang makakaimbento o makakaulit nito. Walang lugar para sa encryption ang maliit na board na ito: maaaring mabasa ng taong malapit ang mga halaga ng sensor.
+Use it from an iPhone or any other phone|Gamitin mula sa iPhone o ibang telepono
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|Buksan ang address ng board sa browser ng teleponong iyon at i-type ang susing ito nang isang beses. Gawin lang ito sa WiFi na pinagkakatiwalaan mo, dahil dumarating sa telepono ang pahina nang walang encryption.
+Opening the cable|Binubuksan ang kable
+Asking the board who it is|Tinatanong ang board kung ano ito
+Reading it back to be sure|Binabasa ulit para sigurado
+Telling it your controls|Ipinapadala ang mga kontrol mo
+It holds the parts without soldering.|Hinahawakan nito ang mga piyesa nang walang hinang.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|Hindi kayang magbigay ng kuryente at magbasa ng USB device ang teleponong ito. Gumamit ng WiFi o Bluetooth.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|Walang nakitang board sa kable. Dapat OTG ang adapter, at dapat nagdadala ng data ang kable.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|Nasa board na ang programa, pero hindi ito sumasagot. Pindutin nang isang beses ang reset button at kumonekta ulit.
+This board has an older panel on it. Put the panel on it again, by cable.|Lumang panel ang nasa board na ito. Ilagay ulit ang panel, gamit ang kable.
+This device does not speak the language of the panel.|Hindi marunong ng wika ng panel ang device na ito.
+This board cannot be used with Bluetooth here.|Hindi magagamit dito ang board na ito sa Bluetooth.
+The board does not answer. Is the panel program on it?|Hindi sumasagot ang board. Nandoon ba ang programa ng panel?
+The board stopped answering. Check the cable and try again.|Tumigil sa pagsagot ang board. Tingnan ang kable at subukan ulit.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|Hindi ATmega328P o ATmega2560 ang chip na ito. Ilagay ang panel sa board na ito nang isang beses mula sa computer.
+The program is too large for this board.|Masyadong malaki ang programa para sa board na ito.
+The board did not keep the program as it was sent. Try another cable, then load it again.|Hindi naitago ng board ang programa ayon sa ipinadala. Subukan ang ibang kable, saka ilagay ulit.
+The board does not answer. Press its reset button once and try again, or try another cable.|Hindi sumasagot ang board. Pindutin nang isang beses ang reset button at subukan ulit, o gumamit ng ibang kable.
+The board does not accept this panel. Choose other pins.|Hindi tinatanggap ng board ang panel na ito. Pumili ng ibang pin.
+This is not a valid key.|Hindi tama ang susing ito.
+This is not a valid command.|Hindi tama ang utos na ito.
+The board refused the key, or it is not your board.|Tinanggihan ng board ang susi, o hindi ito ang board mo.
+The board refused the key.|Tinanggihan ng board ang susi.
+The answer was not signed by your board. Someone may be pretending to be it.|Walang pirma ng board mo ang sagot. Baka may nagpapanggap na board mo.
+The board does not answer. Is it switched on and near you?|Hindi sumasagot ang board. Nakabukas ba ito at malapit sa iyo?
+The ready-made program can hold 12 controls.|Hanggang 12 kontrol ang kasya sa nakahandang programa.
+The ready-made program can hold 4 servos.|Hanggang 4 na servo ang kasya sa nakahandang programa.
+The phone was not allowed to use the cable.|Hindi pinayagan ang telepono na gamitin ang kable.
+No board was found on the cable.|Walang nakitang board sa kable.
+Another question is still open.|May isa pang tanong na bukas pa.
+The cable could not be opened.|Hindi mabuksan ang kable.
+The cable does not answer.|Hindi sumasagot ang kable.
+Only devices in your own home network can be used.|Mga device lang sa sarili mong home network ang magagamit.
+The phone was not allowed to use Bluetooth.|Hindi pinayagan ang telepono na gamitin ang Bluetooth.
+This phone has no Bluetooth.|Walang Bluetooth ang teleponong ito.
+Bluetooth is switched off.|Nakapatay ang Bluetooth.
+Look for the board first.|Hanapin muna ang board.
+The board does not keep up.|Hindi makasabay ang board.
+There is nothing to send.|Walang maipapadala.
+Yellow wire|Dilaw na kawad
+Blue wire|Asul na kawad
+Orange wire|Kahel na kawad
+White wire|Puting kawad
+Purple wire|Lilang kawad
+Turquoise wire|Turkesang kawad
+Pink wire|Rosas na kawad
+Light green wire|Mapusyaw na berdeng kawad
+{p} to the row marked +.|{p} sa hanay na may markang +.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|Walang {p} na pin ang board na ito. Kunin ito sa hiwalay na supply at ikabit ang ground nito sa asul na linya.
+Power to the red rail|Kuryente sa pulang linya
+{p} to the red rail on the right|{p} sa pulang linya sa kanan
+Ground to the blue rail|Ground sa asul na linya
+A red wire from the red rail on the left to the red rail on the right.|Pulang kawad mula sa pulang linya sa kaliwa papunta sa pulang linya sa kanan.
+A black wire from the blue rail on the left to the blue rail on the right.|Itim na kawad mula sa asul na linya sa kaliwa papunta sa asul na linya sa kanan.
+Never join the two red rails. The left one has {a}, the right one {b}.|Huwag kailanman pagdugtungin ang dalawang pulang linya. {a} ang nasa kaliwa, {b} ang nasa kanan.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|May mahahabang breadboard na putol ang mga linya sa gitna. Pagdugtungin ng maiikling kawad.
+Join both sides|Pagdugtungin ang dalawang gilid
+Check, then plug in|Suriin, saka isaksak
+Compare every wire once more. Then plug in the USB cable.|Ihambing ulit ang bawat kawad. Saka isaksak ang kable ng USB.
+Black wire from its {n} to the blue rail.|Itim na kawad mula sa {n} nito papunta sa asul na linya.
+Black wire from {a} to the blue rail.|Itim na kawad mula {a} papunta sa asul na linya.
+Red wire from its {n} to the red rail on the right.|Pulang kawad mula sa {n} nito papunta sa pulang linya sa kanan.
+Red wire from {a} to the red rail on the right.|Pulang kawad mula {a} papunta sa pulang linya sa kanan.
+Red wire from its {n} to the red rail.|Pulang kawad mula sa {n} nito papunta sa pulang linya.
+Red wire from {a} to the red rail.|Pulang kawad mula {a} papunta sa pulang linya.
+{w} from {a} to pin {p}.|{w} mula {a} papunta sa pin {p}.
+Legs in {a} and {b}, either way round.|Mga paa sa {a} at {b}, kahit alin ang una.
+{r} resistor|{r} na resistor
+The long leg in {a}, the short leg in {b}.|Ang mahabang paa sa {a}, ang maikli sa {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|Ang pinakamahabang paa sa {b}, ang iba sa {a}, {c} at {d}.
+One over the gap, from {a} to {b}.|Isa sa ibabaw ng uka, mula {a} hanggang {b}.
+Three {r} resistors|Tatlong {r} na resistor
+Three wires to the board|Tatlong kawad papunta sa board
+The leg marked + (or the red one) in {a}, the other in {b}.|Ang paang may markang + (o ang pula) sa {a}, ang isa sa {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Itulak ito sa ibabaw ng uka, na ang mga paa ay nasa {a}, {b}, {c} at {d}.
+Legs in {a}, {b} and {c}.|Mga paa sa {a}, {b} at {c}.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Nakaharap sa letrang {e} ang patag na gilid. {x} sa {a}, {y} sa {b}, {z} sa {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Nakaharap sa letrang {e} ang harapan. {x} sa {a}, {y} sa {b}, {z} sa {c}.
+{n} is for what you want to switch or measure, not for the board.|Ang {n} ay para sa gusto mong buksan o sukatin, hindi para sa board.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Itulak ito sa ibabaw ng uka. Nakaharap sa hanay 1 ang bingaw, at ang paa 1 ay sa {a}.
+Power for the chip|Kuryente para sa chip
+Wires to the board|Mga kawad papunta sa board
+Leave it beside the breadboard and join it with wires.|Iwan ito sa tabi ng breadboard at ikabit gamit ang mga kawad.
+{w} from its {n} to pin {p}.|{w} mula sa {n} nito papunta sa pin {p}.
+{w} from its {n} to {a}.|{w} mula sa {n} nito papunta sa {a}.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|Ibinababa ng dalawang resistor ang 5 V na signal sa ligtas na 3.3 V.
+Step|Hakbang
+On the breadboard|Sa breadboard
+black|itim
+brown|kayumanggi
+red|pula
+orange|kahel
+yellow|dilaw
+green|berde
+blue|asul
+violet|lila
+grey|abo
+white|puti
+gold|ginto
+This board cannot be used with Bluetooth here|Hindi magagamit dito ang board na ito sa Bluetooth
+Step {a} of {b}.|Hakbang {a} ng {b}.
+Back|Bumalik
+Every control has new pins.|May bagong pin ang bawat kontrol.
+Use the changed panel|Gamitin ang binagong panel
+It is on it already, connect|Nandoon na ito, kumonekta
+Choose working pins for me|Pumili ng gumaganang pin para sa akin
+hold|pindutin nang matagal
 `;export{e as default};

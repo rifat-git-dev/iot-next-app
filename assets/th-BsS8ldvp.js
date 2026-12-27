@@ -188,7 +188,7 @@ Use it from my phone|ใช้จากโทรศัพท์ของฉั�
 Made by|ผู้สร้าง
 No account, no tracking, no ads.|ไม่ต้องมีบัญชี ไม่ติดตาม ไม่มีโฆษณา
 Press Run first.|กดรันก่อน
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|เขียนหนึ่งประโยค IoT NEXT จะเลือกชิ้นส่วน วาดสายไฟ เขียนโค้ด และรันบนบอร์ดข้าง ๆ ไม่ต้องใช้เน็ตหรืออุปกรณ์จริง
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|เขียนหนึ่งประโยค IoT NEXT IDE จะเลือกชิ้นส่วน วาดสายไฟ เขียนโค้ด และรันบนบอร์ดข้าง ๆ ไม่ต้องใช้เน็ตหรืออุปกรณ์จริง
 It is running. Touch the parts, or look inside.|กำลังทำงาน ลองแตะชิ้นส่วนหรือดูข้างใน
 Ready to run.|พร้อมรัน
 Look inside|ดูข้างใน
@@ -467,7 +467,7 @@ The last messages from the board:|ข้อความล่าสุดจา�
 What comes next|ขั้นต่อไป
 Program|โปรแกรม
 Project report|รายงานโครงงาน
-Made with IoT NEXT|สร้างด้วย IoT NEXT
+Made with IoT NEXT IDE|สร้างด้วย IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|ไฟแรงสูงอาจทำให้เสียชีวิต ให้ผู้มีความชำนาญเท่านั้นเป็นคนต่อ และต่อในกล่องที่ปิดมิดชิด
 It can get hot or burn. Do not leave it on without someone near it.|อาจร้อนหรือไหม้ได้ อย่าเปิดทิ้งไว้โดยไม่มีคนอยู่ใกล้
 This is a learning model, not a medical device.|นี่คือแบบจำลองเพื่อการเรียนรู้ ไม่ใช่อุปกรณ์การแพทย์
@@ -628,4 +628,146 @@ Signal|สัญญาณ
 Higher voltage|แรงดันที่สูงกว่า
 Font|แบบอักษร
 This font belongs to your device. A device without it shows the closest one it has.|แบบอักษรนี้เป็นของอุปกรณ์คุณ อุปกรณ์ที่ไม่มีจะแสดงแบบที่ใกล้เคียงที่สุด
+Put it here|วางตรงนี้
+The green holes in one row are joined inside, like one wire. Faint parts come later.|รูสีเขียวในแถวเดียวกันต่อถึงกันด้านใน เหมือนสายเส้นเดียว ชิ้นส่วนที่จางจะมาทีหลัง
+How the wires are shown|วิธีแสดงสายไฟ
+Simple wires|สายแบบง่าย
+Breadboard|เบรดบอร์ด
+All checked|ตรวจครบแล้ว
+It is in, next|เสียบแล้ว ถัดไป
+Build it for real|ลงมือต่อจริง
+Everything is in its place.|ทุกอย่างอยู่ถูกที่แล้ว
+The USB cable stays out until the end.|อย่าเสียบสาย USB จนกว่าจะถึงขั้นสุดท้าย
+The pins of this board stick out. Take wires with a socket on one end.|ขาของบอร์ดนี้ยื่นออกมา ใช้สายที่ปลายด้านหนึ่งเป็นตัวเมีย
+These parts did not fit on one breadboard:|ชิ้นส่วนเหล่านี้วางไม่พอบนเบรดบอร์ดแผ่นเดียว:
+Control a board from here|ควบคุมบอร์ดจากที่นี่
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno, Nano หรือ Mega รับโปรแกรมควบคุมจากเครื่องนี้ได้โดยตรงผ่านสาย USB โทรศัพท์ต้องใช้หัวแปลง OTG หลังจากนั้นเปิดปิด ปรับ และอ่านค่าทุกอย่างได้จากแผงควบคุม
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|บอร์ดที่มี WiFi มีหน้าเว็บของตัวเองพร้อมปุ่มของคุณ โทรศัพท์เครื่องไหนก็เปิดได้ถ้าอยู่ใน WiFi เดียวกัน
+Open the control panel|เปิดแผงควบคุม
+Your own program on a real board|โปรแกรมของคุณเองบนบอร์ดจริง
+No board was found nearby.|ไม่พบบอร์ดในบริเวณใกล้เคียง
+Another program is on this board. The controls work only when it is the panel program.|บอร์ดนี้มีโปรแกรมอื่นอยู่ ปุ่มจะทำงานเมื่อเป็นโปรแกรมของแผงเท่านั้น
+Put the control program on my board|ใส่โปรแกรมควบคุมลงบอร์ดของฉัน
+This board needs its panel once from a computer. After that the phone can control it.|บอร์ดนี้ต้องใส่แผงจากคอมพิวเตอร์ก่อนหนึ่งครั้ง หลังจากนั้นโทรศัพท์จะควบคุมได้
+By Bluetooth|ผ่านบลูทูธ
+The Bluetooth module needs two pins.|โมดูลบลูทูธต้องใช้สองขา
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|เบราว์เซอร์นี้ใช้สายไม่ได้ Chrome หรือ Edge บนคอมพิวเตอร์และแอป Android ใช้ได้
+Put this panel on the board once from a computer. After that the phone talks to it directly.|ใส่แผงนี้ลงบอร์ดจากคอมพิวเตอร์หนึ่งครั้ง หลังจากนั้นโทรศัพท์จะคุยกับบอร์ดโดยตรง
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|บอร์ดที่มีแผงนี้มีหน้าเว็บของตัวเอง โทรศัพท์หรือแท็บเล็ตเครื่องไหนก็เปิดได้ถ้าอยู่ใน WiFi เดียวกัน รวมถึง iPhone
+Open the page of the board|เปิดหน้าเว็บของบอร์ด
+Bluetooth module HC-05 or HM-10|โมดูลบลูทูธ HC-05 หรือ HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|เบราว์เซอร์นี้ไม่มีบลูทูธ ใช้แอป Android แอปเดสก์ท็อป หรือ Chrome หรือ Edge
+Looking for boards near you…|กำลังหาบอร์ดใกล้คุณ…
+Look for my board|หาบอร์ดของฉัน
+Paired with this phone|จับคู่กับโทรศัพท์นี้แล้ว
+Speaks the language of the panel|เข้าใจภาษาของแผง
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|ทุกคำสั่งมีลายเซ็นและหมายเลข จึงไม่มีใครปลอมหรือส่งซ้ำได้ บอร์ดเล็กนี้ไม่มีที่พอสำหรับการเข้ารหัส คนที่อยู่ใกล้อาจอ่านค่าเซนเซอร์ได้
+Use it from an iPhone or any other phone|ใช้จาก iPhone หรือโทรศัพท์เครื่องอื่น
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|เปิดที่อยู่ของบอร์ดในเบราว์เซอร์ของโทรศัพท์เครื่องนั้น แล้วพิมพ์รหัสนี้หนึ่งครั้ง ทำเฉพาะใน WiFi ที่ไว้ใจ เพราะตัวหน้าเว็บส่งมาถึงโทรศัพท์โดยไม่เข้ารหัส
+Opening the cable|กำลังเปิดสาย
+Asking the board who it is|กำลังถามบอร์ดว่าเป็นรุ่นอะไร
+Reading it back to be sure|กำลังอ่านกลับเพื่อตรวจสอบ
+Telling it your controls|กำลังส่งปุ่มของคุณ
+It holds the parts without soldering.|ยึดชิ้นส่วนโดยไม่ต้องบัดกรี
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|โทรศัพท์นี้จ่ายไฟและอ่านอุปกรณ์ USB ไม่ได้ ใช้ WiFi หรือบลูทูธแทน
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|ไม่พบบอร์ดที่ปลายสาย หัวแปลงต้องเป็นแบบ OTG และสายต้องส่งข้อมูลได้
+The program is on the board, but it does not answer. Press its reset button once and connect again.|โปรแกรมอยู่บนบอร์ดแล้ว แต่ไม่ตอบ กดปุ่มรีเซ็ตหนึ่งครั้งแล้วเชื่อมต่อใหม่
+This board has an older panel on it. Put the panel on it again, by cable.|บอร์ดนี้มีแผงรุ่นเก่า ใส่แผงอีกครั้งผ่านสาย
+This device does not speak the language of the panel.|อุปกรณ์นี้ไม่เข้าใจภาษาของแผง
+This board cannot be used with Bluetooth here.|บอร์ดนี้ใช้บลูทูธที่นี่ไม่ได้
+The board does not answer. Is the panel program on it?|บอร์ดไม่ตอบ มีโปรแกรมของแผงอยู่หรือไม่
+The board stopped answering. Check the cable and try again.|บอร์ดหยุดตอบ ตรวจสายแล้วลองอีกครั้ง
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|ชิปนี้ไม่ใช่ ATmega328P หรือ ATmega2560 ใส่แผงลงบอร์ดนี้จากคอมพิวเตอร์หนึ่งครั้ง
+The program is too large for this board.|โปรแกรมใหญ่เกินไปสำหรับบอร์ดนี้
+The board did not keep the program as it was sent. Try another cable, then load it again.|บอร์ดเก็บโปรแกรมไม่ตรงกับที่ส่งไป ลองสายอื่นแล้วใส่ใหม่
+The board does not answer. Press its reset button once and try again, or try another cable.|บอร์ดไม่ตอบ กดปุ่มรีเซ็ตหนึ่งครั้งแล้วลองใหม่ หรือใช้สายอื่น
+The board does not accept this panel. Choose other pins.|บอร์ดไม่รับแผงนี้ เลือกขาอื่น
+This is not a valid key.|รหัสนี้ไม่ถูกต้อง
+This is not a valid command.|คำสั่งนี้ไม่ถูกต้อง
+The board refused the key, or it is not your board.|บอร์ดปฏิเสธรหัส หรือไม่ใช่บอร์ดของคุณ
+The board refused the key.|บอร์ดปฏิเสธรหัส
+The answer was not signed by your board. Someone may be pretending to be it.|คำตอบไม่มีลายเซ็นของบอร์ดคุณ อาจมีคนแอบอ้างเป็นบอร์ด
+The board does not answer. Is it switched on and near you?|บอร์ดไม่ตอบ เปิดอยู่และอยู่ใกล้คุณหรือไม่
+The ready-made program can hold 12 controls.|โปรแกรมสำเร็จรูปใส่ปุ่มได้ 12 ตัว
+The ready-made program can hold 4 servos.|โปรแกรมสำเร็จรูปใส่เซอร์โวได้ 4 ตัว
+The phone was not allowed to use the cable.|โทรศัพท์ไม่ได้รับอนุญาตให้ใช้สาย
+No board was found on the cable.|ไม่พบบอร์ดที่ปลายสาย
+Another question is still open.|ยังมีคำถามอื่นเปิดค้างอยู่
+The cable could not be opened.|เปิดสายไม่ได้
+The cable does not answer.|สายไม่ตอบ
+Only devices in your own home network can be used.|ใช้ได้เฉพาะอุปกรณ์ในเครือข่ายบ้านของคุณเอง
+The phone was not allowed to use Bluetooth.|โทรศัพท์ไม่ได้รับอนุญาตให้ใช้บลูทูธ
+This phone has no Bluetooth.|โทรศัพท์นี้ไม่มีบลูทูธ
+Bluetooth is switched off.|บลูทูธปิดอยู่
+Look for the board first.|หาบอร์ดก่อน
+The board does not keep up.|บอร์ดทำงานตามไม่ทัน
+There is nothing to send.|ไม่มีอะไรให้ส่ง
+Yellow wire|สายสีเหลือง
+Blue wire|สายสีน้ำเงิน
+Orange wire|สายสีส้ม
+White wire|สายสีขาว
+Purple wire|สายสีม่วง
+Turquoise wire|สายสีฟ้าคราม
+Pink wire|สายสีชมพู
+Light green wire|สายสีเขียวอ่อน
+{p} to the row marked +.|{p} ไปยังแถวที่มีเครื่องหมาย +
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|บอร์ดนี้ไม่มีขา {p} ใช้แหล่งจ่ายแยก แล้วต่อกราวด์ของมันเข้ากับรางสีน้ำเงิน
+Power to the red rail|จ่ายไฟเข้ารางสีแดง
+{p} to the red rail on the right|{p} ไปยังรางสีแดงด้านขวา
+Ground to the blue rail|กราวด์เข้ารางสีน้ำเงิน
+A red wire from the red rail on the left to the red rail on the right.|สายสีแดงจากรางสีแดงด้านซ้ายไปรางสีแดงด้านขวา
+A black wire from the blue rail on the left to the blue rail on the right.|สายสีดำจากรางสีน้ำเงินด้านซ้ายไปรางสีน้ำเงินด้านขวา
+Never join the two red rails. The left one has {a}, the right one {b}.|ห้ามต่อรางสีแดงสองรางเข้าด้วยกัน ด้านซ้ายคือ {a} ด้านขวาคือ {b}
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|เบรดบอร์ดยาวบางแผ่นมีรางขาดตรงกลาง ใช้สายสั้นต่อให้ถึงกัน
+Join both sides|ต่อสองด้านเข้าด้วยกัน
+Check, then plug in|ตรวจก่อน แล้วค่อยเสียบ
+Compare every wire once more. Then plug in the USB cable.|เทียบสายทุกเส้นอีกครั้ง แล้วเสียบสาย USB
+Black wire from its {n} to the blue rail.|สายสีดำจาก {n} ของมันไปรางสีน้ำเงิน
+Black wire from {a} to the blue rail.|สายสีดำจาก {a} ไปรางสีน้ำเงิน
+Red wire from its {n} to the red rail on the right.|สายสีแดงจาก {n} ของมันไปรางสีแดงด้านขวา
+Red wire from {a} to the red rail on the right.|สายสีแดงจาก {a} ไปรางสีแดงด้านขวา
+Red wire from its {n} to the red rail.|สายสีแดงจาก {n} ของมันไปรางสีแดง
+Red wire from {a} to the red rail.|สายสีแดงจาก {a} ไปรางสีแดง
+{w} from {a} to pin {p}.|{w}จาก {a} ไปขา {p}
+Legs in {a} and {b}, either way round.|ขาอยู่ที่ {a} และ {b} สลับด้านได้
+{r} resistor|ตัวต้านทาน {r}
+The long leg in {a}, the short leg in {b}.|ขายาวที่ {a} ขาสั้นที่ {b}
+The longest leg in {b}, the others in {a}, {c} and {d}.|ขายาวที่สุดที่ {b} ขาอื่นที่ {a}, {c} และ {d}
+One over the gap, from {a} to {b}.|หนึ่งตัวคร่อมร่องกลาง จาก {a} ไป {b}
+Three {r} resistors|ตัวต้านทาน {r} สามตัว
+Three wires to the board|สายสามเส้นไปบอร์ด
+The leg marked + (or the red one) in {a}, the other in {b}.|ขาที่มีเครื่องหมาย + (หรือสีแดง) ที่ {a} อีกขาที่ {b}
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|เสียบคร่อมร่องกลาง ให้ขาอยู่ที่ {a}, {b}, {c} และ {d}
+Legs in {a}, {b} and {c}.|ขาอยู่ที่ {a}, {b} และ {c}
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|ด้านแบนหันไปทางตัวอักษร {e} โดย {x} ที่ {a}, {y} ที่ {b}, {z} ที่ {c}
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|ด้านหน้าหันไปทางตัวอักษร {e} โดย {x} ที่ {a}, {y} ที่ {b}, {z} ที่ {c}
+{n} is for what you want to switch or measure, not for the board.|{n} ใช้กับสิ่งที่คุณอยากเปิดปิดหรือวัด ไม่ใช่สำหรับบอร์ด
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|เสียบคร่อมร่องกลาง ให้รอยบากหันไปทางแถว 1 และขา 1 อยู่ที่ {a}
+Power for the chip|ไฟเลี้ยงชิป
+Wires to the board|สายไปบอร์ด
+Leave it beside the breadboard and join it with wires.|วางไว้ข้างเบรดบอร์ดแล้วต่อด้วยสาย
+{w} from its {n} to pin {p}.|{w}จาก {n} ของมันไปขา {p}
+{w} from its {n} to {a}.|{w}จาก {n} ของมันไป {a}
+Two resistors bring the 5 V signal down to a safe 3.3 V.|ตัวต้านทานสองตัวลดสัญญาณ 5 V ลงเหลือ 3.3 V ที่ปลอดภัย
+Step|ขั้นตอน
+On the breadboard|บนเบรดบอร์ด
+black|ดำ
+brown|น้ำตาล
+red|แดง
+orange|ส้ม
+yellow|เหลือง
+green|เขียว
+blue|น้ำเงิน
+violet|ม่วง
+grey|เทา
+white|ขาว
+gold|ทอง
+This board cannot be used with Bluetooth here|บอร์ดนี้ใช้บลูทูธที่นี่ไม่ได้
+Step {a} of {b}.|ขั้นที่ {a} จาก {b}
+Back|ย้อนกลับ
+Every control has new pins.|ปุ่มทุกตัวได้ขาใหม่แล้ว
+Use the changed panel|ใช้แผงที่เปลี่ยนแล้ว
+It is on it already, connect|อยู่บนบอร์ดแล้ว เชื่อมต่อเลย
+Choose working pins for me|เลือกขาที่ใช้ได้ให้ฉัน
+hold|กดค้าง
 `;export{e as default};

@@ -188,7 +188,7 @@ Use it from my phone|用手机使用
 Made by|作者
 No account, no tracking, no ads.|没有账号，没有跟踪，没有广告。
 Press Run first.|请先点运行。
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|写一句话。IoT NEXT 会挑选零件、画好接线、写出代码，并在旁边的开发板上运行。不需要网络，也不需要硬件。
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|写一句话。IoT NEXT IDE 会挑选零件、画好接线、写出代码，并在旁边的开发板上运行。不需要网络，也不需要硬件。
 It is running. Touch the parts, or look inside.|正在运行。摸一摸零件，或者看看里面。
 Ready to run.|可以运行了。
 Look inside|看看里面
@@ -467,7 +467,7 @@ The last messages from the board:|板子最后发来的消息：
 What comes next|下一步
 Program|程序
 Project report|项目报告
-Made with IoT NEXT|用 IoT NEXT 制作
+Made with IoT NEXT IDE|用 IoT NEXT IDE 制作
 High voltage can kill. Only a qualified person may connect it, in a closed box.|高压会致命。只能由有资质的人在封闭的盒子里接线。
 It can get hot or burn. Do not leave it on without someone near it.|它会发热或起火。身边没有人时不要让它开着。
 This is a learning model, not a medical device.|这是学习用的模型，不是医疗设备。
@@ -628,4 +628,146 @@ Signal|信号
 Higher voltage|较高的电压
 Font|字体
 This font belongs to your device. A device without it shows the closest one it has.|这种字体来自你的设备。没有它的设备会显示最接近的字体。
+Put it here|放在这里
+The green holes in one row are joined inside, like one wire. Faint parts come later.|同一排的绿色孔在内部是连通的，就像一根导线。颜色淡的零件后面再装。
+How the wires are shown|接线的显示方式
+Simple wires|简单接线
+Breadboard|面包板
+All checked|全部检查完毕
+It is in, next|已插好，下一步
+Build it for real|动手搭建
+Everything is in its place.|一切都已就位。
+The USB cable stays out until the end.|最后一步之前不要插 USB 线。
+The pins of this board stick out. Take wires with a socket on one end.|这块开发板的引脚是凸出的。请用一端带插孔的导线。
+These parts did not fit on one breadboard:|这些零件在一块面包板上放不下：
+Control a board from here|从这里控制开发板
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno、Nano 或 Mega 可以通过 USB 线直接从这台设备获得控制程序。手机需要一个 OTG 转接头。之后你就可以在控制面板上开关、调节和读取一切。
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|带 WiFi 的开发板有自己的页面，上面是你的控件。同一 WiFi 中的任何手机都能打开。
+Open the control panel|打开控制面板
+Your own program on a real board|把你自己的程序放到真实开发板上
+No board was found nearby.|附近没有找到开发板。
+Another program is on this board. The controls work only when it is the panel program.|这块开发板上是另一个程序。只有面板程序才能让控件工作。
+Put the control program on my board|把控制程序放到我的开发板
+This board needs its panel once from a computer. After that the phone can control it.|这块开发板需要先用电脑写入一次面板。之后手机就能控制它。
+By Bluetooth|用蓝牙
+The Bluetooth module needs two pins.|蓝牙模块需要两个引脚。
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|这个浏览器不能使用数据线。电脑上的 Chrome 或 Edge 以及安卓应用可以。
+Put this panel on the board once from a computer. After that the phone talks to it directly.|先用电脑把这个面板写入开发板一次。之后手机直接和它通信。
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|带有这个面板的开发板有自己的页面。同一 WiFi 中的任何手机或平板都能打开，iPhone 也可以。
+Open the page of the board|打开开发板的页面
+Bluetooth module HC-05 or HM-10|蓝牙模块 HC-05 或 HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|这个浏览器没有蓝牙功能。请使用安卓应用、桌面应用，或 Chrome、Edge。
+Looking for boards near you…|正在寻找附近的开发板…
+Look for my board|寻找我的开发板
+Paired with this phone|已与这部手机配对
+Speaks the language of the panel|会说面板的语言
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|每条指令都有签名和编号，没有人能伪造或重复。这块小开发板没有加密的空间：你附近的人可能读到传感器的数值。
+Use it from an iPhone or any other phone|用 iPhone 或其他手机控制
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|在那部手机的浏览器中打开开发板的地址，并输入一次这个密钥。只在你信任的 WiFi 中这样做，因为页面本身传到手机时没有加密。
+Opening the cable|正在打开数据线
+Asking the board who it is|正在询问开发板的型号
+Reading it back to be sure|正在读回核对
+Telling it your controls|正在发送你的控件
+It holds the parts without soldering.|不用焊接就能固定零件。
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|这部手机不能给 USB 设备供电和读取。请使用 WiFi 或蓝牙。
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|数据线上没有找到开发板。转接头必须是 OTG 的，数据线必须能传数据。
+The program is on the board, but it does not answer. Press its reset button once and connect again.|程序已在开发板上，但没有回应。请按一次复位按钮，然后重新连接。
+This board has an older panel on it. Put the panel on it again, by cable.|这块开发板上是旧面板。请用数据线重新写入面板。
+This device does not speak the language of the panel.|这台设备不会说面板的语言。
+This board cannot be used with Bluetooth here.|这块开发板在这里不能使用蓝牙。
+The board does not answer. Is the panel program on it?|开发板没有回应。上面有面板程序吗？
+The board stopped answering. Check the cable and try again.|开发板停止回应了。请检查数据线后再试。
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|这个芯片不是 ATmega328P 或 ATmega2560。请先用电脑把面板写入这块开发板一次。
+The program is too large for this board.|程序对这块开发板来说太大了。
+The board did not keep the program as it was sent. Try another cable, then load it again.|开发板保存的程序和发送的不一致。请换一根数据线，然后重新写入。
+The board does not answer. Press its reset button once and try again, or try another cable.|开发板没有回应。请按一次复位按钮再试，或换一根数据线。
+The board does not accept this panel. Choose other pins.|开发板不接受这个面板。请选择其他引脚。
+This is not a valid key.|这个密钥无效。
+This is not a valid command.|这条指令无效。
+The board refused the key, or it is not your board.|开发板拒绝了密钥，或者这不是你的开发板。
+The board refused the key.|开发板拒绝了密钥。
+The answer was not signed by your board. Someone may be pretending to be it.|回答没有你的开发板的签名。可能有人在冒充它。
+The board does not answer. Is it switched on and near you?|开发板没有回应。它开机了吗？离你近吗？
+The ready-made program can hold 12 controls.|现成的程序最多容纳 12 个控件。
+The ready-made program can hold 4 servos.|现成的程序最多容纳 4 个舵机。
+The phone was not allowed to use the cable.|手机没有获准使用数据线。
+No board was found on the cable.|数据线上没有找到开发板。
+Another question is still open.|另一个询问还没有关闭。
+The cable could not be opened.|无法打开数据线。
+The cable does not answer.|数据线没有回应。
+Only devices in your own home network can be used.|只能使用你自己家庭网络中的设备。
+The phone was not allowed to use Bluetooth.|手机没有获准使用蓝牙。
+This phone has no Bluetooth.|这部手机没有蓝牙。
+Bluetooth is switched off.|蓝牙已关闭。
+Look for the board first.|请先寻找开发板。
+The board does not keep up.|开发板跟不上。
+There is nothing to send.|没有可发送的内容。
+Yellow wire|黄色导线
+Blue wire|蓝色导线
+Orange wire|橙色导线
+White wire|白色导线
+Purple wire|紫色导线
+Turquoise wire|青绿色导线
+Pink wire|粉色导线
+Light green wire|浅绿色导线
+{p} to the row marked +.|{p} 接到标有 + 的一排。
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|这块开发板没有 {p} 引脚。请从单独的电源取电，并把它的地线接到蓝色电源条。
+Power to the red rail|电源接到红色电源条
+{p} to the red rail on the right|{p} 接到右侧红色电源条
+Ground to the blue rail|地线接到蓝色电源条
+A red wire from the red rail on the left to the red rail on the right.|用一根红线把左侧红色电源条接到右侧红色电源条。
+A black wire from the blue rail on the left to the blue rail on the right.|用一根黑线把左侧蓝色电源条接到右侧蓝色电源条。
+Never join the two red rails. The left one has {a}, the right one {b}.|绝不要连接两条红色电源条。左侧是 {a}，右侧是 {b}。
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|有些长面包板的电源条在中间断开。请用短导线接通。
+Join both sides|连接两侧
+Check, then plug in|检查后再通电
+Compare every wire once more. Then plug in the USB cable.|再核对一遍每根导线。然后插上 USB 线。
+Black wire from its {n} to the blue rail.|黑线从它的 {n} 接到蓝色电源条。
+Black wire from {a} to the blue rail.|黑线从 {a} 接到蓝色电源条。
+Red wire from its {n} to the red rail on the right.|红线从它的 {n} 接到右侧红色电源条。
+Red wire from {a} to the red rail on the right.|红线从 {a} 接到右侧红色电源条。
+Red wire from its {n} to the red rail.|红线从它的 {n} 接到红色电源条。
+Red wire from {a} to the red rail.|红线从 {a} 接到红色电源条。
+{w} from {a} to pin {p}.|{w}从 {a} 接到引脚 {p}。
+Legs in {a} and {b}, either way round.|两脚插入 {a} 和 {b}，方向随意。
+{r} resistor|{r} 电阻
+The long leg in {a}, the short leg in {b}.|长脚插入 {a}，短脚插入 {b}。
+The longest leg in {b}, the others in {a}, {c} and {d}.|最长的脚插入 {b}，其余插入 {a}、{c} 和 {d}。
+One over the gap, from {a} to {b}.|一个跨过中间的槽，从 {a} 到 {b}。
+Three {r} resistors|三个 {r} 电阻
+Three wires to the board|三根线接到开发板
+The leg marked + (or the red one) in {a}, the other in {b}.|标有 + 的脚（或红色的）插入 {a}，另一脚插入 {b}。
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|跨过中间的槽插入，各脚在 {a}、{b}、{c} 和 {d}。
+Legs in {a}, {b} and {c}.|各脚插入 {a}、{b} 和 {c}。
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|平的一面朝向字母 {e}。{x} 在 {a}，{y} 在 {b}，{z} 在 {c}。
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|正面朝向字母 {e}。{x} 在 {a}，{y} 在 {b}，{z} 在 {c}。
+{n} is for what you want to switch or measure, not for the board.|{n} 用来接你想开关或测量的东西，不接开发板。
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|跨过中间的槽插入。缺口朝向第 1 排，1 号脚插入 {a}。
+Power for the chip|芯片供电
+Wires to the board|接到开发板的导线
+Leave it beside the breadboard and join it with wires.|把它放在面包板旁边，用导线连接。
+{w} from its {n} to pin {p}.|{w}从它的 {n} 接到引脚 {p}。
+{w} from its {n} to {a}.|{w}从它的 {n} 接到 {a}。
+Two resistors bring the 5 V signal down to a safe 3.3 V.|两个电阻把 5 V 信号降到安全的 3.3 V。
+Step|步骤
+On the breadboard|在面包板上
+black|黑
+brown|棕
+red|红
+orange|橙
+yellow|黄
+green|绿
+blue|蓝
+violet|紫
+grey|灰
+white|白
+gold|金
+This board cannot be used with Bluetooth here|这块开发板在这里不能使用蓝牙
+Step {a} of {b}.|第 {a} 步，共 {b} 步。
+Back|返回
+Every control has new pins.|所有控件都换了新引脚。
+Use the changed panel|使用改过的面板
+It is on it already, connect|已在开发板上，直接连接
+Choose working pins for me|帮我选可用的引脚
+hold|按住
 `;export{e as default};

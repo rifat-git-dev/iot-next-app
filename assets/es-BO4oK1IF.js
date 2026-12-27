@@ -188,7 +188,7 @@ Use it from my phone|Usarlo desde mi móvil
 Made by|Hecho por
 No account, no tracking, no ads.|Sin cuenta, sin rastreo, sin anuncios.
 Press Run first.|Pulsa Ejecutar primero.
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Escribe una frase. IoT NEXT elige las piezas, dibuja los cables, escribe el código y lo ejecuta en la placa de al lado. Sin internet y sin componentes.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Escribe una frase. IoT NEXT IDE elige las piezas, dibuja los cables, escribe el código y lo ejecuta en la placa de al lado. Sin internet y sin componentes.
 It is running. Touch the parts, or look inside.|Está funcionando. Toca las piezas o mira por dentro.
 Ready to run.|Listo para ejecutar.
 Look inside|Mirar por dentro
@@ -467,7 +467,7 @@ The last messages from the board:|Los últimos mensajes de la placa:
 What comes next|Qué viene después
 Program|Programa
 Project report|Informe del proyecto
-Made with IoT NEXT|Hecho con IoT NEXT
+Made with IoT NEXT IDE|Hecho con IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|La alta tensión puede matar. Solo una persona cualificada puede conectarla, en una caja cerrada.
 It can get hot or burn. Do not leave it on without someone near it.|Puede calentarse o arder. No lo dejes encendido sin nadie cerca.
 This is a learning model, not a medical device.|Es un modelo para aprender, no un aparato médico.
@@ -628,4 +628,146 @@ Signal|Señal
 Higher voltage|Voltaje más alto
 Font|Tipo de letra
 This font belongs to your device. A device without it shows the closest one it has.|Este tipo de letra es de tu dispositivo. Donde no esté, se verá el más parecido.
+Put it here|Ponlo aquí
+The green holes in one row are joined inside, like one wire. Faint parts come later.|Los agujeros verdes de una fila están unidos por dentro, como un solo cable. Las piezas tenues vienen después.
+How the wires are shown|Cómo se muestran los cables
+Simple wires|Cables simples
+Breadboard|Placa de pruebas
+All checked|Todo revisado
+It is in, next|Ya está, siguiente
+Build it for real|Móntalo de verdad
+Everything is in its place.|Todo está en su sitio.
+The USB cable stays out until the end.|El cable USB queda desconectado hasta el final.
+The pins of this board stick out. Take wires with a socket on one end.|Los pines de esta placa sobresalen. Usa cables con conector hembra en un extremo.
+These parts did not fit on one breadboard:|Estas piezas no cupieron en una placa de pruebas:
+Control a board from here|Controla una placa desde aquí
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Un Uno, Nano o Mega puede recibir su programa de control directamente desde este dispositivo, por el cable USB. Un teléfono necesita para ello un adaptador OTG. Después enciendes, giras y lees todo desde el panel de control.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|Una placa con WiFi tiene su propia página con tus controles. Cualquier teléfono en la misma red WiFi puede abrirla.
+Open the control panel|Abrir el panel de control
+Your own program on a real board|Tu propio programa en una placa real
+No board was found nearby.|No se encontró ninguna placa cerca.
+Another program is on this board. The controls work only when it is the panel program.|Esta placa tiene otro programa. Los controles solo funcionan con el programa del panel.
+Put the control program on my board|Poner el programa de control en mi placa
+This board needs its panel once from a computer. After that the phone can control it.|Esta placa necesita recibir su panel una vez desde un ordenador. Después el teléfono puede controlarla.
+By Bluetooth|Por Bluetooth
+The Bluetooth module needs two pins.|El módulo Bluetooth necesita dos pines.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|Este navegador no puede usar un cable. Chrome o Edge en un ordenador y la aplicación de Android sí pueden.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|Pon este panel en la placa una vez desde un ordenador. Después el teléfono habla con ella directamente.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|Una placa con este panel tiene su propia página. Cualquier teléfono o tableta en la misma red WiFi puede abrirla, también un iPhone.
+Open the page of the board|Abrir la página de la placa
+Bluetooth module HC-05 or HM-10|Módulo Bluetooth HC-05 o HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|Este navegador no tiene Bluetooth. Usa la aplicación de Android, la de escritorio, o Chrome o Edge.
+Looking for boards near you…|Buscando placas cerca de ti…
+Look for my board|Buscar mi placa
+Paired with this phone|Emparejado con este teléfono
+Speaks the language of the panel|Habla el idioma del panel
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|Cada orden va firmada y numerada, así nadie puede inventar ni repetir una. Esta placa pequeña no tiene espacio para el cifrado: alguien cercano podría leer los valores de los sensores.
+Use it from an iPhone or any other phone|Úsalo desde un iPhone o cualquier otro teléfono
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|Abre la dirección de la placa en el navegador de ese teléfono y escribe esta clave una vez. Hazlo solo en una red WiFi de confianza, porque la página misma llega al teléfono sin cifrar.
+Opening the cable|Abriendo el cable
+Asking the board who it is|Preguntando a la placa quién es
+Reading it back to be sure|Leyéndolo de nuevo para estar seguros
+Telling it your controls|Enviándole tus controles
+It holds the parts without soldering.|Sujeta las piezas sin soldar.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|Este teléfono no puede alimentar ni leer dispositivos USB. Usa WiFi o Bluetooth.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|No se encontró ninguna placa en el cable. El adaptador debe ser OTG y el cable debe transmitir datos.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|El programa está en la placa, pero no responde. Pulsa una vez su botón de reinicio y conéctate de nuevo.
+This board has an older panel on it. Put the panel on it again, by cable.|Esta placa tiene un panel anterior. Vuelve a poner el panel, por cable.
+This device does not speak the language of the panel.|Este dispositivo no habla el idioma del panel.
+This board cannot be used with Bluetooth here.|Esta placa no se puede usar aquí con Bluetooth.
+The board does not answer. Is the panel program on it?|La placa no responde. ¿Tiene el programa del panel?
+The board stopped answering. Check the cable and try again.|La placa dejó de responder. Revisa el cable e inténtalo de nuevo.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|Este chip no es un ATmega328P ni un ATmega2560. Pon el panel en esta placa una vez desde un ordenador.
+The program is too large for this board.|El programa es demasiado grande para esta placa.
+The board did not keep the program as it was sent. Try another cable, then load it again.|La placa no guardó el programa tal como se envió. Prueba otro cable y vuelve a cargarlo.
+The board does not answer. Press its reset button once and try again, or try another cable.|La placa no responde. Pulsa una vez su botón de reinicio e inténtalo de nuevo, o prueba otro cable.
+The board does not accept this panel. Choose other pins.|La placa no acepta este panel. Elige otros pines.
+This is not a valid key.|Esta clave no es válida.
+This is not a valid command.|Esta orden no es válida.
+The board refused the key, or it is not your board.|La placa rechazó la clave, o no es tu placa.
+The board refused the key.|La placa rechazó la clave.
+The answer was not signed by your board. Someone may be pretending to be it.|La respuesta no estaba firmada por tu placa. Alguien puede estar haciéndose pasar por ella.
+The board does not answer. Is it switched on and near you?|La placa no responde. ¿Está encendida y cerca de ti?
+The ready-made program can hold 12 controls.|El programa ya preparado admite 12 controles.
+The ready-made program can hold 4 servos.|El programa ya preparado admite 4 servos.
+The phone was not allowed to use the cable.|El teléfono no tuvo permiso para usar el cable.
+No board was found on the cable.|No se encontró ninguna placa en el cable.
+Another question is still open.|Otra pregunta sigue abierta.
+The cable could not be opened.|No se pudo abrir el cable.
+The cable does not answer.|El cable no responde.
+Only devices in your own home network can be used.|Solo se pueden usar dispositivos de tu propia red doméstica.
+The phone was not allowed to use Bluetooth.|El teléfono no tuvo permiso para usar Bluetooth.
+This phone has no Bluetooth.|Este teléfono no tiene Bluetooth.
+Bluetooth is switched off.|El Bluetooth está apagado.
+Look for the board first.|Primero busca la placa.
+The board does not keep up.|La placa no da abasto.
+There is nothing to send.|No hay nada que enviar.
+Yellow wire|Cable amarillo
+Blue wire|Cable azul
+Orange wire|Cable naranja
+White wire|Cable blanco
+Purple wire|Cable morado
+Turquoise wire|Cable turquesa
+Pink wire|Cable rosa
+Light green wire|Cable verde claro
+{p} to the row marked +.|{p} a la fila marcada con +.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|Esta placa no tiene pin {p}. Tómalo de una fuente aparte y une su tierra a la línea azul.
+Power to the red rail|Corriente a la línea roja
+{p} to the red rail on the right|{p} a la línea roja de la derecha
+Ground to the blue rail|Tierra a la línea azul
+A red wire from the red rail on the left to the red rail on the right.|Un cable rojo de la línea roja izquierda a la línea roja derecha.
+A black wire from the blue rail on the left to the blue rail on the right.|Un cable negro de la línea azul izquierda a la línea azul derecha.
+Never join the two red rails. The left one has {a}, the right one {b}.|Nunca unas las dos líneas rojas. La izquierda lleva {a}, la derecha {b}.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|En algunas placas de pruebas largas las líneas están cortadas en el medio. Únelas con cables cortos.
+Join both sides|Unir los dos lados
+Check, then plug in|Revisa y luego conecta
+Compare every wire once more. Then plug in the USB cable.|Compara cada cable una vez más. Luego conecta el cable USB.
+Black wire from its {n} to the blue rail.|Cable negro de su {n} a la línea azul.
+Black wire from {a} to the blue rail.|Cable negro de {a} a la línea azul.
+Red wire from its {n} to the red rail on the right.|Cable rojo de su {n} a la línea roja de la derecha.
+Red wire from {a} to the red rail on the right.|Cable rojo de {a} a la línea roja de la derecha.
+Red wire from its {n} to the red rail.|Cable rojo de su {n} a la línea roja.
+Red wire from {a} to the red rail.|Cable rojo de {a} a la línea roja.
+{w} from {a} to pin {p}.|{w} de {a} al pin {p}.
+Legs in {a} and {b}, either way round.|Patas en {a} y {b}, en cualquier sentido.
+{r} resistor|Resistencia de {r}
+The long leg in {a}, the short leg in {b}.|La pata larga en {a}, la corta en {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|La pata más larga en {b}, las otras en {a}, {c} y {d}.
+One over the gap, from {a} to {b}.|Una sobre la ranura, de {a} a {b}.
+Three {r} resistors|Tres resistencias de {r}
+Three wires to the board|Tres cables a la placa
+The leg marked + (or the red one) in {a}, the other in {b}.|La pata marcada con + (o la roja) en {a}, la otra en {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Insértalo sobre la ranura, con sus patas en {a}, {b}, {c} y {d}.
+Legs in {a}, {b} and {c}.|Patas en {a}, {b} y {c}.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|El lado plano mira hacia la letra {e}. {x} en {a}, {y} en {b}, {z} en {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|El frente mira hacia la letra {e}. {x} en {a}, {y} en {b}, {z} en {c}.
+{n} is for what you want to switch or measure, not for the board.|{n} es para lo que quieres encender o medir, no para la placa.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Insértalo sobre la ranura. La muesca mira hacia la fila 1 y la pata 1 va en {a}.
+Power for the chip|Corriente para el chip
+Wires to the board|Cables a la placa
+Leave it beside the breadboard and join it with wires.|Déjalo junto a la placa de pruebas y conéctalo con cables.
+{w} from its {n} to pin {p}.|{w} de su {n} al pin {p}.
+{w} from its {n} to {a}.|{w} de su {n} a {a}.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|Dos resistencias bajan la señal de 5 V a unos 3.3 V seguros.
+Step|Paso
+On the breadboard|En la placa de pruebas
+black|negro
+brown|marrón
+red|rojo
+orange|naranja
+yellow|amarillo
+green|verde
+blue|azul
+violet|violeta
+grey|gris
+white|blanco
+gold|dorado
+This board cannot be used with Bluetooth here|Esta placa no se puede usar aquí con Bluetooth
+Step {a} of {b}.|Paso {a} de {b}.
+Back|Atrás
+Every control has new pins.|Todos los controles tienen pines nuevos.
+Use the changed panel|Usar el panel cambiado
+It is on it already, connect|Ya está en la placa, conectar
+Choose working pins for me|Elige tú pines que funcionen
+hold|mantener
 `;export{e as default};

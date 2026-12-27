@@ -188,7 +188,7 @@ Use it from my phone|Открыть с телефона
 Made by|Автор
 No account, no tracking, no ads.|Без аккаунта, без слежки, без рекламы.
 Press Run first.|Сначала нажми «Запуск».
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Напиши одно предложение. IoT NEXT подберёт детали, нарисует провода, напишет код и запустит его на плате рядом. Интернет и детали не нужны.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|Напиши одно предложение. IoT NEXT IDE подберёт детали, нарисует провода, напишет код и запустит его на плате рядом. Интернет и детали не нужны.
 It is running. Touch the parts, or look inside.|Работает. Потрогай детали или загляни внутрь.
 Ready to run.|Готово к запуску.
 Look inside|Заглянуть внутрь
@@ -467,7 +467,7 @@ The last messages from the board:|Последние сообщения плат
 What comes next|Что дальше
 Program|Программа
 Project report|Отчёт о проекте
-Made with IoT NEXT|Сделано в IoT NEXT
+Made with IoT NEXT IDE|Сделано в IoT NEXT IDE
 High voltage can kill. Only a qualified person may connect it, in a closed box.|Высокое напряжение может убить. Подключать его может только специалист, в закрытом корпусе.
 It can get hot or burn. Do not leave it on without someone near it.|Может нагреться или загореться. Не оставляй включённым без присмотра.
 This is a learning model, not a medical device.|Это учебная модель, а не медицинский прибор.
@@ -628,4 +628,146 @@ Signal|Сигнал
 Higher voltage|Более высокое напряжение
 Font|Шрифт
 This font belongs to your device. A device without it shows the closest one it has.|Этот шрифт взят с твоего устройства. Где его нет, появится самый похожий.
+Put it here|Ставь сюда
+The green holes in one row are joined inside, like one wire. Faint parts come later.|Зелёные отверстия одного ряда соединены внутри, как один провод. Бледные детали будут позже.
+How the wires are shown|Как показаны провода
+Simple wires|Простые провода
+Breadboard|Макетная плата
+All checked|Всё проверено
+It is in, next|Вставлено, дальше
+Build it for real|Собери по-настоящему
+Everything is in its place.|Всё на своих местах.
+The USB cable stays out until the end.|Кабель USB остаётся отключённым до самого конца.
+The pins of this board stick out. Take wires with a socket on one end.|Контакты этой платы торчат наружу. Возьми провода с гнездом на одном конце.
+These parts did not fit on one breadboard:|Эти детали не поместились на одной макетной плате:
+Control a board from here|Управляй платой отсюда
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno, Nano или Mega может получить программу управления прямо с этого устройства по кабелю USB. Телефону для этого нужен переходник OTG. После этого ты включаешь, крутишь и читаешь всё с пульта управления.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|У платы с WiFi есть своя страница с твоими кнопками. Её может открыть любой телефон в той же сети WiFi.
+Open the control panel|Открыть пульт управления
+Your own program on a real board|Твоя программа на настоящей плате
+No board was found nearby.|Рядом не найдено ни одной платы.
+Another program is on this board. The controls work only when it is the panel program.|На этой плате другая программа. Кнопки работают только с программой пульта.
+Put the control program on my board|Записать программу управления на мою плату
+This board needs its panel once from a computer. After that the phone can control it.|Этой плате нужно один раз получить пульт с компьютера. После этого ею может управлять телефон.
+By Bluetooth|По Bluetooth
+The Bluetooth module needs two pins.|Модулю Bluetooth нужны два контакта.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|Этот браузер не может работать с кабелем. Могут Chrome или Edge на компьютере и приложение для Android.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|Запиши этот пульт на плату один раз с компьютера. После этого телефон говорит с ней напрямую.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|У платы с этим пультом есть своя страница. Её может открыть любой телефон или планшет в той же сети WiFi, и iPhone тоже.
+Open the page of the board|Открыть страницу платы
+Bluetooth module HC-05 or HM-10|Модуль Bluetooth HC-05 или HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|В этом браузере нет Bluetooth. Используй приложение для Android, программу для компьютера, Chrome или Edge.
+Looking for boards near you…|Ищу платы рядом с тобой…
+Look for my board|Найти мою плату
+Paired with this phone|Сопряжено с этим телефоном
+Speaks the language of the panel|Говорит на языке пульта
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|Каждая команда подписана и пронумерована, поэтому никто не может её придумать или повторить. На этой маленькой плате нет места для шифрования: кто-то рядом мог бы прочитать показания датчиков.
+Use it from an iPhone or any other phone|Управлять с iPhone или другого телефона
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|Открой адрес платы в браузере того телефона и введи этот ключ один раз. Делай это только в WiFi, которому доверяешь: сама страница приходит на телефон без шифрования.
+Opening the cable|Открываю кабель
+Asking the board who it is|Спрашиваю плату, кто она
+Reading it back to be sure|Читаю обратно для проверки
+Telling it your controls|Передаю ей твои кнопки
+It holds the parts without soldering.|Держит детали без пайки.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|Этот телефон не может питать и читать устройства USB. Используй WiFi или Bluetooth.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|На кабеле не найдена плата. Нужен переходник OTG и кабель, который передаёт данные.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|Программа на плате, но она не отвечает. Нажми один раз кнопку сброса и подключись снова.
+This board has an older panel on it. Put the panel on it again, by cable.|На этой плате старый пульт. Запиши пульт ещё раз, по кабелю.
+This device does not speak the language of the panel.|Это устройство не говорит на языке пульта.
+This board cannot be used with Bluetooth here.|Эту плату здесь нельзя использовать по Bluetooth.
+The board does not answer. Is the panel program on it?|Плата не отвечает. Записана ли на неё программа пульта?
+The board stopped answering. Check the cable and try again.|Плата перестала отвечать. Проверь кабель и попробуй снова.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|Этот чип не ATmega328P и не ATmega2560. Запиши пульт на эту плату один раз с компьютера.
+The program is too large for this board.|Программа слишком велика для этой платы.
+The board did not keep the program as it was sent. Try another cable, then load it again.|Плата сохранила программу не так, как она была отправлена. Возьми другой кабель и загрузи её снова.
+The board does not answer. Press its reset button once and try again, or try another cable.|Плата не отвечает. Нажми один раз кнопку сброса и попробуй снова или возьми другой кабель.
+The board does not accept this panel. Choose other pins.|Плата не принимает этот пульт. Выбери другие контакты.
+This is not a valid key.|Это неправильный ключ.
+This is not a valid command.|Это неправильная команда.
+The board refused the key, or it is not your board.|Плата отклонила ключ, или это не твоя плата.
+The board refused the key.|Плата отклонила ключ.
+The answer was not signed by your board. Someone may be pretending to be it.|Ответ не подписан твоей платой. Возможно, кто-то выдаёт себя за неё.
+The board does not answer. Is it switched on and near you?|Плата не отвечает. Она включена и рядом с тобой?
+The ready-made program can hold 12 controls.|Готовая программа вмещает 12 элементов управления.
+The ready-made program can hold 4 servos.|Готовая программа вмещает 4 сервопривода.
+The phone was not allowed to use the cable.|Телефону не разрешили использовать кабель.
+No board was found on the cable.|На кабеле не найдена плата.
+Another question is still open.|Другой вопрос ещё открыт.
+The cable could not be opened.|Не удалось открыть кабель.
+The cable does not answer.|Кабель не отвечает.
+Only devices in your own home network can be used.|Можно использовать только устройства в твоей домашней сети.
+The phone was not allowed to use Bluetooth.|Телефону не разрешили использовать Bluetooth.
+This phone has no Bluetooth.|В этом телефоне нет Bluetooth.
+Bluetooth is switched off.|Bluetooth выключен.
+Look for the board first.|Сначала найди плату.
+The board does not keep up.|Плата не успевает.
+There is nothing to send.|Нечего отправлять.
+Yellow wire|Жёлтый провод
+Blue wire|Синий провод
+Orange wire|Оранжевый провод
+White wire|Белый провод
+Purple wire|Фиолетовый провод
+Turquoise wire|Бирюзовый провод
+Pink wire|Розовый провод
+Light green wire|Светло-зелёный провод
+{p} to the row marked +.|{p} к ряду со знаком +.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|На этой плате нет контакта {p}. Возьми его от отдельного источника и соедини его землю с синей шиной.
+Power to the red rail|Питание к красной шине
+{p} to the red rail on the right|{p} к красной шине справа
+Ground to the blue rail|Земля к синей шине
+A red wire from the red rail on the left to the red rail on the right.|Красный провод от левой красной шины к правой красной шине.
+A black wire from the blue rail on the left to the blue rail on the right.|Чёрный провод от левой синей шины к правой синей шине.
+Never join the two red rails. The left one has {a}, the right one {b}.|Никогда не соединяй две красные шины. На левой {a}, на правой {b}.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|На некоторых длинных макетных платах шины разорваны посередине. Соедини их короткими проводами.
+Join both sides|Соединить обе стороны
+Check, then plug in|Проверь, потом подключай
+Compare every wire once more. Then plug in the USB cable.|Сверь каждый провод ещё раз. Потом подключи кабель USB.
+Black wire from its {n} to the blue rail.|Чёрный провод от его {n} к синей шине.
+Black wire from {a} to the blue rail.|Чёрный провод от {a} к синей шине.
+Red wire from its {n} to the red rail on the right.|Красный провод от его {n} к красной шине справа.
+Red wire from {a} to the red rail on the right.|Красный провод от {a} к красной шине справа.
+Red wire from its {n} to the red rail.|Красный провод от его {n} к красной шине.
+Red wire from {a} to the red rail.|Красный провод от {a} к красной шине.
+{w} from {a} to pin {p}.|{w} от {a} к контакту {p}.
+Legs in {a} and {b}, either way round.|Ножки в {a} и {b}, любой стороной.
+{r} resistor|Резистор {r}
+The long leg in {a}, the short leg in {b}.|Длинная ножка в {a}, короткая в {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|Самая длинная ножка в {b}, остальные в {a}, {c} и {d}.
+One over the gap, from {a} to {b}.|Один через канавку, от {a} к {b}.
+Three {r} resistors|Три резистора {r}
+Three wires to the board|Три провода к плате
+The leg marked + (or the red one) in {a}, the other in {b}.|Ножка со знаком + (или красная) в {a}, другая в {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Вставь над канавкой, ножками в {a}, {b}, {c} и {d}.
+Legs in {a}, {b} and {c}.|Ножки в {a}, {b} и {c}.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Плоская сторона смотрит на букву {e}. {x} в {a}, {y} в {b}, {z} в {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Лицевая сторона смотрит на букву {e}. {x} в {a}, {y} в {b}, {z} в {c}.
+{n} is for what you want to switch or measure, not for the board.|{n} нужен для того, что ты хочешь включать или измерять, а не для платы.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Вставь над канавкой. Выемка смотрит на ряд 1, ножка 1 входит в {a}.
+Power for the chip|Питание чипа
+Wires to the board|Провода к плате
+Leave it beside the breadboard and join it with wires.|Оставь рядом с макетной платой и соедини проводами.
+{w} from its {n} to pin {p}.|{w} от его {n} к контакту {p}.
+{w} from its {n} to {a}.|{w} от его {n} к {a}.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|Два резистора понижают сигнал 5 V до безопасных 3.3 V.
+Step|Шаг
+On the breadboard|На макетной плате
+black|чёрный
+brown|коричневый
+red|красный
+orange|оранжевый
+yellow|жёлтый
+green|зелёный
+blue|синий
+violet|фиолетовый
+grey|серый
+white|белый
+gold|золотой
+This board cannot be used with Bluetooth here|Эту плату здесь нельзя использовать по Bluetooth
+Step {a} of {b}.|Шаг {a} из {b}.
+Back|Назад
+Every control has new pins.|У всех кнопок новые контакты.
+Use the changed panel|Использовать изменённый пульт
+It is on it already, connect|Он уже на плате, подключить
+Choose working pins for me|Подбери мне подходящие контакты
+hold|держать
 `;export{e as default};

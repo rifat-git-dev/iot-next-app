@@ -188,7 +188,7 @@ Use it from my phone|スマホから使う
 Made by|作者
 No account, no tracking, no ads.|アカウントなし、追跡なし、広告なし。
 Press Run first.|先に「実行」を押してください。
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|文を 1 つ書いてください。IoT NEXT が部品を選び、配線を描き、コードを書いて、横のボードで動かします。ネットも部品もいりません。
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|文を 1 つ書いてください。IoT NEXT IDE が部品を選び、配線を描き、コードを書いて、横のボードで動かします。ネットも部品もいりません。
 It is running. Touch the parts, or look inside.|動いています。部品に触るか、中を見てみましょう。
 Ready to run.|実行できます。
 Look inside|中を見る
@@ -467,7 +467,7 @@ The last messages from the board:|ボードからの最後のメッセージ：
 What comes next|これから
 Program|プログラム
 Project report|プロジェクト報告書
-Made with IoT NEXT|IoT NEXT で作成
+Made with IoT NEXT IDE|IoT NEXT IDE で作成
 High voltage can kill. Only a qualified person may connect it, in a closed box.|高い電圧は命にかかわります。資格のある人だけが、閉じた箱の中で配線してください。
 It can get hot or burn. Do not leave it on without someone near it.|熱くなったり燃えたりすることがあります。近くに人がいないときはつけたままにしないでください。
 This is a learning model, not a medical device.|これは学習用の模型で、医療機器ではありません。
@@ -628,4 +628,146 @@ Signal|信号
 Higher voltage|高い方の電圧
 Font|フォント
 This font belongs to your device. A device without it shows the closest one it has.|このフォントは端末のものです。ない端末では、いちばん近いフォントで表示されます。
+Put it here|ここに置く
+The green holes in one row are joined inside, like one wire. Faint parts come later.|同じ列の緑の穴は、中で一本の線のようにつながっています。薄い部品はあとで使います。
+How the wires are shown|配線の見せ方
+Simple wires|簡単な配線
+Breadboard|ブレッドボード
+All checked|すべて確認しました
+It is in, next|入れました、次へ
+Build it for real|実際に組み立てる
+Everything is in its place.|すべて正しい場所にあります。
+The USB cable stays out until the end.|USB ケーブルは最後まで挿しません。
+The pins of this board stick out. Take wires with a socket on one end.|このボードはピンが出ています。片側がメスの線を使ってください。
+These parts did not fit on one breadboard:|この部品は 1 枚のブレッドボードに入りませんでした：
+Control a board from here|ここからボードを操作
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno、Nano、Mega は、USB ケーブルでこの端末から直接、操作プログラムを受け取れます。スマホには OTG アダプターが必要です。そのあとは操作パネルから切り替え、調節、読み取りができます。
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|WiFi 付きのボードは、あなたの操作部品が並ぶ自分のページを持ちます。同じ WiFi のスマホならどれでも開けます。
+Open the control panel|操作パネルを開く
+Your own program on a real board|自分のプログラムを本物のボードへ
+No board was found nearby.|近くにボードが見つかりませんでした。
+Another program is on this board. The controls work only when it is the panel program.|このボードには別のプログラムが入っています。操作できるのはパネルのプログラムのときだけです。
+Put the control program on my board|操作プログラムをボードに入れる
+This board needs its panel once from a computer. After that the phone can control it.|このボードには、最初に一度パソコンからパネルを入れる必要があります。そのあとはスマホで操作できます。
+By Bluetooth|Bluetooth で
+The Bluetooth module needs two pins.|Bluetooth モジュールにはピンが 2 本必要です。
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|このブラウザーはケーブルを使えません。パソコンの Chrome か Edge、または Android アプリなら使えます。
+Put this panel on the board once from a computer. After that the phone talks to it directly.|最初に一度パソコンからこのパネルをボードに入れてください。そのあとはスマホが直接通信します。
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|このパネルを入れたボードは自分のページを持ちます。同じ WiFi のスマホやタブレットならどれでも開けます。iPhone でも大丈夫です。
+Open the page of the board|ボードのページを開く
+Bluetooth module HC-05 or HM-10|Bluetooth モジュール HC-05 または HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|このブラウザーには Bluetooth がありません。Android アプリ、デスクトップアプリ、または Chrome か Edge を使ってください。
+Looking for boards near you…|近くのボードを探しています…
+Look for my board|ボードを探す
+Paired with this phone|このスマホとペアリング済み
+Speaks the language of the panel|パネルの言葉が通じます
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|命令にはすべて署名と番号が付くので、誰も偽の命令を作ったり繰り返したりできません。この小さなボードには暗号化の余裕がなく、近くの人がセンサーの値を読む可能性があります。
+Use it from an iPhone or any other phone|iPhone やほかのスマホから使う
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|そのスマホのブラウザーでボードのアドレスを開き、このキーを一度入力します。ページ自体は暗号化されずに届くので、信頼できる WiFi でだけ行ってください。
+Opening the cable|ケーブルを開いています
+Asking the board who it is|ボードの種類を確認しています
+Reading it back to be sure|読み返して確かめています
+Telling it your controls|操作部品を伝えています
+It holds the parts without soldering.|はんだ付けなしで部品を固定します。
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|このスマホは USB 機器に電気を送って読み取ることができません。WiFi か Bluetooth を使ってください。
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|ケーブルの先にボードが見つかりません。アダプターは OTG 対応、ケーブルはデータ通信用が必要です。
+The program is on the board, but it does not answer. Press its reset button once and connect again.|プログラムは入りましたが、ボードが応答しません。リセットボタンを一度押して、もう一度接続してください。
+This board has an older panel on it. Put the panel on it again, by cable.|このボードには古いパネルが入っています。ケーブルでもう一度パネルを入れてください。
+This device does not speak the language of the panel.|この機器はパネルの言葉が通じません。
+This board cannot be used with Bluetooth here.|このボードは、ここでは Bluetooth で使えません。
+The board does not answer. Is the panel program on it?|ボードが応答しません。パネルのプログラムは入っていますか？
+The board stopped answering. Check the cable and try again.|ボードの応答が止まりました。ケーブルを確認して、もう一度試してください。
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|このチップは ATmega328P でも ATmega2560 でもありません。一度パソコンからパネルを入れてください。
+The program is too large for this board.|プログラムがこのボードには大きすぎます。
+The board did not keep the program as it was sent. Try another cable, then load it again.|ボードに残ったプログラムが、送ったものと違います。別のケーブルでもう一度入れてください。
+The board does not answer. Press its reset button once and try again, or try another cable.|ボードが応答しません。リセットボタンを一度押してもう一度試すか、別のケーブルを使ってください。
+The board does not accept this panel. Choose other pins.|ボードがこのパネルを受け付けません。ほかのピンを選んでください。
+This is not a valid key.|このキーは正しくありません。
+This is not a valid command.|この命令は正しくありません。
+The board refused the key, or it is not your board.|ボードがキーを拒否したか、あなたのボードではありません。
+The board refused the key.|ボードがキーを拒否しました。
+The answer was not signed by your board. Someone may be pretending to be it.|応答にあなたのボードの署名がありません。誰かがなりすましているかもしれません。
+The board does not answer. Is it switched on and near you?|ボードが応答しません。電源は入っていて、近くにありますか？
+The ready-made program can hold 12 controls.|用意済みのプログラムに入る操作部品は 12 個までです。
+The ready-made program can hold 4 servos.|用意済みのプログラムに入るサーボは 4 個までです。
+The phone was not allowed to use the cable.|スマホがケーブルを使う許可を得られませんでした。
+No board was found on the cable.|ケーブルの先にボードが見つかりません。
+Another question is still open.|別の質問がまだ開いています。
+The cable could not be opened.|ケーブルを開けませんでした。
+The cable does not answer.|ケーブルが応答しません。
+Only devices in your own home network can be used.|自分の家のネットワークにある機器だけ使えます。
+The phone was not allowed to use Bluetooth.|スマホが Bluetooth を使う許可を得られませんでした。
+This phone has no Bluetooth.|このスマホには Bluetooth がありません。
+Bluetooth is switched off.|Bluetooth がオフになっています。
+Look for the board first.|先にボードを探してください。
+The board does not keep up.|ボードの処理が追いつきません。
+There is nothing to send.|送るものがありません。
+Yellow wire|黄色の線
+Blue wire|青の線
+Orange wire|オレンジの線
+White wire|白の線
+Purple wire|紫の線
+Turquoise wire|ターコイズの線
+Pink wire|ピンクの線
+Light green wire|黄緑の線
+{p} to the row marked +.|{p} を + の印の列へ。
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|このボードには {p} ピンがありません。別の電源を使い、その GND を青いレールにつないでください。
+Power to the red rail|赤いレールに電源
+{p} to the red rail on the right|{p} を右の赤いレールへ
+Ground to the blue rail|青いレールに GND
+A red wire from the red rail on the left to the red rail on the right.|赤い線を左の赤いレールから右の赤いレールへ。
+A black wire from the blue rail on the left to the blue rail on the right.|黒い線を左の青いレールから右の青いレールへ。
+Never join the two red rails. The left one has {a}, the right one {b}.|2 本の赤いレールは絶対につながないでください。左は {a}、右は {b} です。
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|長いブレッドボードには、レールが真ん中で切れているものがあります。短い線でつないでください。
+Join both sides|両側をつなぐ
+Check, then plug in|確認してから挿す
+Compare every wire once more. Then plug in the USB cable.|すべての線をもう一度見比べます。それから USB ケーブルを挿します。
+Black wire from its {n} to the blue rail.|黒い線を {n} から青いレールへ。
+Black wire from {a} to the blue rail.|黒い線を {a} から青いレールへ。
+Red wire from its {n} to the red rail on the right.|赤い線を {n} から右の赤いレールへ。
+Red wire from {a} to the red rail on the right.|赤い線を {a} から右の赤いレールへ。
+Red wire from its {n} to the red rail.|赤い線を {n} から赤いレールへ。
+Red wire from {a} to the red rail.|赤い線を {a} から赤いレールへ。
+{w} from {a} to pin {p}.|{w}を {a} からピン {p} へ。
+Legs in {a} and {b}, either way round.|足を {a} と {b} へ。向きは自由です。
+{r} resistor|{r} の抵抗
+The long leg in {a}, the short leg in {b}.|長い足を {a}、短い足を {b} へ。
+The longest leg in {b}, the others in {a}, {c} and {d}.|一番長い足を {b}、ほかを {a}、{c}、{d} へ。
+One over the gap, from {a} to {b}.|1 本は溝をまたいで {a} から {b} へ。
+Three {r} resistors|{r} の抵抗 3 本
+Three wires to the board|ボードへの線 3 本
+The leg marked + (or the red one) in {a}, the other in {b}.|+ の印の足（または赤い足）を {a}、もう一方を {b} へ。
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|溝をまたいで差し込み、足を {a}、{b}、{c}、{d} へ。
+Legs in {a}, {b} and {c}.|足を {a}、{b}、{c} へ。
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|平らな面を文字 {e} の側へ。{x} は {a}、{y} は {b}、{z} は {c}。
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|正面を文字 {e} の側へ。{x} は {a}、{y} は {b}、{z} は {c}。
+{n} is for what you want to switch or measure, not for the board.|{n} は切り替えたいものや測りたいもの用で、ボードにはつなぎません。
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|溝をまたいで差し込みます。切り欠きを 1 列目の側に向け、1 番の足を {a} へ。
+Power for the chip|チップの電源
+Wires to the board|ボードへの線
+Leave it beside the breadboard and join it with wires.|ブレッドボードの横に置いて、線でつなぎます。
+{w} from its {n} to pin {p}.|{w}を {n} からピン {p} へ。
+{w} from its {n} to {a}.|{w}を {n} から {a} へ。
+Two resistors bring the 5 V signal down to a safe 3.3 V.|2 本の抵抗で 5 V の信号を安全な 3.3 V に下げます。
+Step|手順
+On the breadboard|ブレッドボードの上
+black|黒
+brown|茶
+red|赤
+orange|橙
+yellow|黄
+green|緑
+blue|青
+violet|紫
+grey|灰
+white|白
+gold|金
+This board cannot be used with Bluetooth here|このボードは、ここでは Bluetooth で使えません
+Step {a} of {b}.|手順 {a} / {b}。
+Back|戻る
+Every control has new pins.|すべての操作部品のピンが新しくなりました。
+Use the changed panel|変更したパネルを使う
+It is on it already, connect|もう入っています、接続する
+Choose working pins for me|使えるピンを選んでもらう
+hold|押し続ける
 `;export{e as default};

@@ -188,7 +188,7 @@ Use it from my phone|휴대폰에서 쓰기
 Made by|만든 사람
 No account, no tracking, no ads.|계정 없음, 추적 없음, 광고 없음.
 Press Run first.|먼저 실행을 누르세요.
-Write one sentence. IoT NEXT picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|한 문장을 쓰세요. IoT NEXT가 부품을 고르고, 전선을 그리고, 코드를 써서 옆의 보드에서 실행합니다. 인터넷도 부품도 필요 없습니다.
+Write one sentence. IoT NEXT IDE picks the parts, draws the wires, writes the code and runs it on the board beside this text. No internet and no hardware needed.|한 문장을 쓰세요. IoT NEXT IDE가 부품을 고르고, 전선을 그리고, 코드를 써서 옆의 보드에서 실행합니다. 인터넷도 부품도 필요 없습니다.
 It is running. Touch the parts, or look inside.|실행 중입니다. 부품을 만지거나 안을 보세요.
 Ready to run.|실행할 준비가 됐습니다.
 Look inside|안을 보기
@@ -467,7 +467,7 @@ The last messages from the board:|보드가 마지막으로 보낸 메시지:
 What comes next|다음에 할 일
 Program|프로그램
 Project report|프로젝트 보고서
-Made with IoT NEXT|IoT NEXT로 만듦
+Made with IoT NEXT IDE|IoT NEXT IDE로 만듦
 High voltage can kill. Only a qualified person may connect it, in a closed box.|높은 전압은 목숨을 앗아 갈 수 있습니다. 자격이 있는 사람만 닫힌 상자 안에서 연결하세요.
 It can get hot or burn. Do not leave it on without someone near it.|뜨거워지거나 탈 수 있습니다. 옆에 사람이 없으면 켜 두지 마세요.
 This is a learning model, not a medical device.|이것은 학습용 모형이며 의료 기기가 아닙니다.
@@ -628,4 +628,146 @@ Signal|신호
 Higher voltage|더 높은 전압
 Font|글꼴
 This font belongs to your device. A device without it shows the closest one it has.|이 글꼴은 기기에 있는 것입니다. 없는 기기에서는 가장 비슷한 글꼴로 보입니다.
+Put it here|여기에 놓기
+The green holes in one row are joined inside, like one wire. Faint parts come later.|한 줄의 초록 구멍은 안에서 전선 하나처럼 이어져 있습니다. 흐린 부품은 나중에 나옵니다.
+How the wires are shown|전선을 보여 주는 방식
+Simple wires|간단한 전선
+Breadboard|브레드보드
+All checked|모두 확인함
+It is in, next|꽂았어요, 다음
+Build it for real|진짜로 만들기
+Everything is in its place.|모두 제자리에 있습니다.
+The USB cable stays out until the end.|USB 케이블은 끝까지 꽂지 않습니다.
+The pins of this board stick out. Take wires with a socket on one end.|이 보드는 핀이 튀어나와 있습니다. 한쪽이 소켓인 전선을 쓰세요.
+These parts did not fit on one breadboard:|이 부품은 브레드보드 하나에 들어가지 않았습니다:
+Control a board from here|여기서 보드 제어하기
+An Uno, Nano or Mega can get its control program straight from this device, through the USB cable. A phone needs an OTG adapter for it. After that you switch, turn and read everything from the control panel.|Uno, Nano, Mega는 USB 케이블로 이 기기에서 바로 제어 프로그램을 받을 수 있습니다. 휴대폰에는 OTG 어댑터가 필요합니다. 그다음부터는 제어판에서 켜고, 돌리고, 읽을 수 있습니다.
+A board with WiFi has its own page with your controls. Any phone in the same WiFi can open it.|WiFi가 있는 보드는 내 버튼이 있는 자기 페이지를 가집니다. 같은 WiFi의 어떤 휴대폰이든 열 수 있습니다.
+Open the control panel|제어판 열기
+Your own program on a real board|내 프로그램을 실제 보드에
+No board was found nearby.|가까이에서 보드를 찾지 못했습니다.
+Another program is on this board. The controls work only when it is the panel program.|이 보드에는 다른 프로그램이 있습니다. 제어판 프로그램일 때만 버튼이 작동합니다.
+Put the control program on my board|제어 프로그램을 내 보드에 넣기
+This board needs its panel once from a computer. After that the phone can control it.|이 보드에는 컴퓨터로 제어판을 한 번 넣어야 합니다. 그다음에는 휴대폰으로 제어할 수 있습니다.
+By Bluetooth|블루투스로
+The Bluetooth module needs two pins.|블루투스 모듈에는 핀 두 개가 필요합니다.
+This browser cannot use a cable. Chrome or Edge on a computer and the Android app can.|이 브라우저는 케이블을 쓸 수 없습니다. 컴퓨터의 Chrome이나 Edge, 그리고 Android 앱은 쓸 수 있습니다.
+Put this panel on the board once from a computer. After that the phone talks to it directly.|이 제어판을 컴퓨터로 보드에 한 번 넣으세요. 그다음에는 휴대폰이 보드와 직접 통신합니다.
+A board with this panel has its own page. Any phone or tablet in the same WiFi can open it, also an iPhone.|이 제어판이 있는 보드는 자기 페이지를 가집니다. 같은 WiFi의 어떤 휴대폰이나 태블릿이든 열 수 있고, iPhone도 됩니다.
+Open the page of the board|보드의 페이지 열기
+Bluetooth module HC-05 or HM-10|블루투스 모듈 HC-05 또는 HM-10
+This browser has no Bluetooth. Use the Android app, the desktop app, or Chrome or Edge.|이 브라우저에는 블루투스가 없습니다. Android 앱, 데스크톱 앱, 또는 Chrome이나 Edge를 쓰세요.
+Looking for boards near you…|가까운 보드를 찾는 중…
+Look for my board|내 보드 찾기
+Paired with this phone|이 휴대폰과 연결된 기기
+Speaks the language of the panel|제어판의 말을 알아듣습니다
+Every order is signed and numbered, so nobody can invent or repeat one. This small board has no room for encryption: someone near you could read the sensor values.|모든 명령에는 서명과 번호가 있어서 아무도 꾸며 내거나 되풀이할 수 없습니다. 이 작은 보드에는 암호화할 공간이 없어서, 가까이 있는 사람이 센서 값을 읽을 수도 있습니다.
+Use it from an iPhone or any other phone|iPhone이나 다른 휴대폰에서 쓰기
+Open the address of the board in the browser of that phone and type this key once. Do it only in a WiFi you trust, because the page itself comes to the phone without encryption.|그 휴대폰의 브라우저에서 보드 주소를 열고 이 키를 한 번 입력하세요. 페이지 자체는 암호화 없이 휴대폰으로 오므로 믿을 수 있는 WiFi에서만 하세요.
+Opening the cable|케이블을 여는 중
+Asking the board who it is|보드가 무엇인지 묻는 중
+Reading it back to be sure|다시 읽어 확인하는 중
+Telling it your controls|내 버튼을 알려 주는 중
+It holds the parts without soldering.|납땜 없이 부품을 잡아 줍니다.
+This phone cannot power and read USB devices. Use WiFi or Bluetooth.|이 휴대폰은 USB 기기에 전원을 주고 읽을 수 없습니다. WiFi나 블루투스를 쓰세요.
+No board was found on the cable. The adapter has to be an OTG one, and the cable has to carry data.|케이블에서 보드를 찾지 못했습니다. 어댑터는 OTG용이어야 하고 케이블은 데이터를 전달해야 합니다.
+The program is on the board, but it does not answer. Press its reset button once and connect again.|프로그램은 보드에 있지만 답하지 않습니다. 리셋 버튼을 한 번 누르고 다시 연결하세요.
+This board has an older panel on it. Put the panel on it again, by cable.|이 보드에는 예전 제어판이 있습니다. 케이블로 제어판을 다시 넣으세요.
+This device does not speak the language of the panel.|이 기기는 제어판의 말을 알아듣지 못합니다.
+This board cannot be used with Bluetooth here.|이 보드는 여기서 블루투스로 쓸 수 없습니다.
+The board does not answer. Is the panel program on it?|보드가 답하지 않습니다. 제어판 프로그램이 들어 있나요?
+The board stopped answering. Check the cable and try again.|보드가 답을 멈췄습니다. 케이블을 확인하고 다시 해 보세요.
+This chip is not an ATmega328P or ATmega2560. Put the panel on this board once from a computer.|이 칩은 ATmega328P나 ATmega2560이 아닙니다. 컴퓨터로 이 보드에 제어판을 한 번 넣으세요.
+The program is too large for this board.|프로그램이 이 보드에는 너무 큽니다.
+The board did not keep the program as it was sent. Try another cable, then load it again.|보드에 저장된 프로그램이 보낸 것과 다릅니다. 다른 케이블로 다시 넣으세요.
+The board does not answer. Press its reset button once and try again, or try another cable.|보드가 답하지 않습니다. 리셋 버튼을 한 번 누르고 다시 해 보거나 다른 케이블을 쓰세요.
+The board does not accept this panel. Choose other pins.|보드가 이 제어판을 받지 않습니다. 다른 핀을 고르세요.
+This is not a valid key.|올바른 키가 아닙니다.
+This is not a valid command.|올바른 명령이 아닙니다.
+The board refused the key, or it is not your board.|보드가 키를 거부했거나, 내 보드가 아닙니다.
+The board refused the key.|보드가 키를 거부했습니다.
+The answer was not signed by your board. Someone may be pretending to be it.|답에 내 보드의 서명이 없습니다. 누군가 보드인 척하고 있을 수 있습니다.
+The board does not answer. Is it switched on and near you?|보드가 답하지 않습니다. 켜져 있고 가까이 있나요?
+The ready-made program can hold 12 controls.|준비된 프로그램에는 버튼을 12개까지 넣을 수 있습니다.
+The ready-made program can hold 4 servos.|준비된 프로그램에는 서보를 4개까지 넣을 수 있습니다.
+The phone was not allowed to use the cable.|휴대폰이 케이블을 쓰도록 허용되지 않았습니다.
+No board was found on the cable.|케이블에서 보드를 찾지 못했습니다.
+Another question is still open.|다른 질문이 아직 열려 있습니다.
+The cable could not be opened.|케이블을 열 수 없습니다.
+The cable does not answer.|케이블이 답하지 않습니다.
+Only devices in your own home network can be used.|내 집 네트워크에 있는 기기만 쓸 수 있습니다.
+The phone was not allowed to use Bluetooth.|휴대폰이 블루투스를 쓰도록 허용되지 않았습니다.
+This phone has no Bluetooth.|이 휴대폰에는 블루투스가 없습니다.
+Bluetooth is switched off.|블루투스가 꺼져 있습니다.
+Look for the board first.|먼저 보드를 찾으세요.
+The board does not keep up.|보드가 따라오지 못합니다.
+There is nothing to send.|보낼 것이 없습니다.
+Yellow wire|노란 전선
+Blue wire|파란 전선
+Orange wire|주황 전선
+White wire|흰 전선
+Purple wire|보라 전선
+Turquoise wire|청록 전선
+Pink wire|분홍 전선
+Light green wire|연두 전선
+{p} to the row marked +.|{p}를 + 표시 줄로.
+This board has no {p} pin. Take it from a separate supply and join its ground to the blue rail.|이 보드에는 {p} 핀이 없습니다. 별도 전원을 쓰고 그 접지를 파란 레일에 이으세요.
+Power to the red rail|빨간 레일에 전원
+{p} to the red rail on the right|{p}를 오른쪽 빨간 레일로
+Ground to the blue rail|파란 레일에 접지
+A red wire from the red rail on the left to the red rail on the right.|빨간 전선을 왼쪽 빨간 레일에서 오른쪽 빨간 레일로.
+A black wire from the blue rail on the left to the blue rail on the right.|검은 전선을 왼쪽 파란 레일에서 오른쪽 파란 레일로.
+Never join the two red rails. The left one has {a}, the right one {b}.|두 빨간 레일은 절대 잇지 마세요. 왼쪽은 {a}, 오른쪽은 {b}입니다.
+On some long breadboards the rails have a gap in the middle. Bridge it with short wires.|긴 브레드보드 중에는 레일이 가운데에서 끊긴 것이 있습니다. 짧은 전선으로 이으세요.
+Join both sides|양쪽 잇기
+Check, then plug in|확인하고 꽂기
+Compare every wire once more. Then plug in the USB cable.|모든 전선을 한 번 더 비교하세요. 그다음 USB 케이블을 꽂으세요.
+Black wire from its {n} to the blue rail.|검은 전선을 {n}에서 파란 레일로.
+Black wire from {a} to the blue rail.|검은 전선을 {a}에서 파란 레일로.
+Red wire from its {n} to the red rail on the right.|빨간 전선을 {n}에서 오른쪽 빨간 레일로.
+Red wire from {a} to the red rail on the right.|빨간 전선을 {a}에서 오른쪽 빨간 레일로.
+Red wire from its {n} to the red rail.|빨간 전선을 {n}에서 빨간 레일로.
+Red wire from {a} to the red rail.|빨간 전선을 {a}에서 빨간 레일로.
+{w} from {a} to pin {p}.|{w}을 {a}에서 핀 {p}로.
+Legs in {a} and {b}, either way round.|다리를 {a}와 {b}에, 방향은 상관없습니다.
+{r} resistor|{r} 저항
+The long leg in {a}, the short leg in {b}.|긴 다리는 {a}, 짧은 다리는 {b}.
+The longest leg in {b}, the others in {a}, {c} and {d}.|가장 긴 다리는 {b}, 나머지는 {a}, {c}, {d}.
+One over the gap, from {a} to {b}.|하나는 홈을 건너 {a}에서 {b}로.
+Three {r} resistors|{r} 저항 세 개
+Three wires to the board|보드로 가는 전선 세 개
+The leg marked + (or the red one) in {a}, the other in {b}.|+ 표시 다리(또는 빨간 다리)는 {a}, 다른 다리는 {b}.
+Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|홈 위에 꽂아 다리가 {a}, {b}, {c}, {d}에 오게 하세요.
+Legs in {a}, {b} and {c}.|다리를 {a}, {b}, {c}에.
+The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|평평한 면이 글자 {e} 쪽을 봅니다. {x}는 {a}, {y}는 {b}, {z}는 {c}.
+The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|앞면이 글자 {e} 쪽을 봅니다. {x}는 {a}, {y}는 {b}, {z}는 {c}.
+{n} is for what you want to switch or measure, not for the board.|{n}은 켜고 끄거나 재려는 것에 쓰며, 보드에는 잇지 않습니다.
+Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|홈 위에 꽂으세요. 파인 곳이 1번 줄을 보고, 1번 다리는 {a}에 들어갑니다.
+Power for the chip|칩의 전원
+Wires to the board|보드로 가는 전선
+Leave it beside the breadboard and join it with wires.|브레드보드 옆에 두고 전선으로 이으세요.
+{w} from its {n} to pin {p}.|{w}을 {n}에서 핀 {p}로.
+{w} from its {n} to {a}.|{w}을 {n}에서 {a}로.
+Two resistors bring the 5 V signal down to a safe 3.3 V.|저항 두 개가 5 V 신호를 안전한 3.3 V로 낮춥니다.
+Step|단계
+On the breadboard|브레드보드 위에
+black|검정
+brown|갈색
+red|빨강
+orange|주황
+yellow|노랑
+green|초록
+blue|파랑
+violet|보라
+grey|회색
+white|흰색
+gold|금색
+This board cannot be used with Bluetooth here|이 보드는 여기서 블루투스로 쓸 수 없습니다
+Step {a} of {b}.|{b}단계 중 {a}단계.
+Back|뒤로
+Every control has new pins.|모든 버튼의 핀이 새로 정해졌습니다.
+Use the changed panel|바뀐 제어판 쓰기
+It is on it already, connect|이미 들어 있어요, 연결
+Choose working pins for me|맞는 핀을 골라 주세요
+hold|누르고 있기
 `;export{e as default};
