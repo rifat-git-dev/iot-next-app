@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>배선이 있는 부품</td>
+<td align="center" width="150"><h3>311</h3>배선이 있는 부품</td>
 <td align="center" width="150"><h3>34</h3>보드</td>
 <td align="center" width="150"><h3>21</h3>학생 프로젝트</td>
 <td align="center" width="150"><h3>23</h3>안내형 미션</td>

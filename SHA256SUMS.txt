@@ -1,5 +1,5 @@
-dce8c8997556941315d72ae6845d657c9ea0a5ca11cad1701ca91b2a42260170  IoT-NEXT-IDE-0.2.0-windows-setup.exe
-e6c9066af95ed4bfd319e48dde3fe3cbf4654b85a3cec9d8884c1a3fe3ecc572  IoT-NEXT-IDE-0.2.0-windows-portable.exe
-11780d9e04352837c1a46c5c2eb9a7ecc871dec74754503a5abb3e000229cf03  IoT-NEXT-IDE-0.2.0-linux-x86_64.AppImage
-2fd0ca7c5fbd0780457aacadc8c6f1ffc4ae418de10d90c6015dbe62501c1d1f  IoT-NEXT-IDE-0.2.0-linux-amd64.deb
-13c911c59c8c31c072df2ac67431f0b9c9ecb6d3d413cafcca908deeaa0b723e  IoT-NEXT-IDE-0.2.0-android.apk
+201cedbd301054a1483b94f627b05016e2cc1dafd59e663232e7e8d1078408c8  IoT-NEXT-IDE-0.3.0-windows-setup.exe
+e0d312c725bede51f339536be265618b2627e91b20fff24535071cfcfcae2ca2  IoT-NEXT-IDE-0.3.0-windows-portable.exe
+cf28c27dff73058d727a67d7e07538415ce06888d6be2765d191ae0625d47055  IoT-NEXT-IDE-0.3.0-linux-x86_64.AppImage
+48baba8fdffb4448c863f90fc3bfb56793fbe64ae5e9d8da0d99ca2385d68738  IoT-NEXT-IDE-0.3.0-linux-amd64.deb
+3d255e56464b937bc660bda7a6dddd0b97c420db039df9f00d41def80e82fac5  IoT-NEXT-IDE-0.3.0-android.apk

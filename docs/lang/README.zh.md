@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>个带接线图的零件</td>
+<td align="center" width="150"><h3>311</h3>个带接线图的零件</td>
 <td align="center" width="150"><h3>34</h3>种开发板</td>
 <td align="center" width="150"><h3>21</h3>个学生项目</td>
 <td align="center" width="150"><h3>23</h3>个引导任务</td>

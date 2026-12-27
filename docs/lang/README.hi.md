@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>तारों सहित पुर्जे</td>
+<td align="center" width="150"><h3>311</h3>तारों सहित पुर्जे</td>
 <td align="center" width="150"><h3>34</h3>बोर्ड</td>
 <td align="center" width="150"><h3>21</h3>छात्र प्रोजेक्ट</td>
 <td align="center" width="150"><h3>23</h3>सिखाने वाले मिशन</td>

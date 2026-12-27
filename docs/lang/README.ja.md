@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>配線付きの部品</td>
+<td align="center" width="150"><h3>311</h3>配線付きの部品</td>
 <td align="center" width="150"><h3>34</h3>ボード</td>
 <td align="center" width="150"><h3>21</h3>学生向けプロジェクト</td>
 <td align="center" width="150"><h3>23</h3>案内付きミッション</td>

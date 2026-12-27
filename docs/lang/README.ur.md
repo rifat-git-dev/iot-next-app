@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>تاروں سمیت پرزے</td>
+<td align="center" width="150"><h3>311</h3>تاروں سمیت پرزے</td>
 <td align="center" width="150"><h3>34</h3>بورڈ</td>
 <td align="center" width="150"><h3>21</h3>طلبہ کے منصوبے</td>
 <td align="center" width="150"><h3>23</h3>سکھانے والے مشن</td>

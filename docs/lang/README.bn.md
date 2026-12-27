@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>তারের ছবিসহ যন্ত্রাংশ</td>
+<td align="center" width="150"><h3>311</h3>তারের ছবিসহ যন্ত্রাংশ</td>
 <td align="center" width="150"><h3>34</h3>বোর্ড</td>
 <td align="center" width="150"><h3>21</h3>শিক্ষার্থীদের প্রকল্প</td>
 <td align="center" width="150"><h3>23</h3>ধাপে ধাপে মিশন</td>

@@ -23,7 +23,7 @@ Ito ang pumipili ng piyesa, gumuguhit ng mga kawad, sumusulat ng programa at nag
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>piyesang may wiring</td>
+<td align="center" width="150"><h3>311</h3>piyesang may wiring</td>
 <td align="center" width="150"><h3>34</h3>board</td>
 <td align="center" width="150"><h3>21</h3>proyekto ng estudyante</td>
 <td align="center" width="150"><h3>23</h3>misyong may gabay</td>

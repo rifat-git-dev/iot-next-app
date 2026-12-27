@@ -23,7 +23,7 @@ Elige las piezas, dibuja los cables, escribe el programa y lo pone en marcha en 
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>piezas con su cableado</td>
+<td align="center" width="150"><h3>311</h3>piezas con su cableado</td>
 <td align="center" width="150"><h3>34</h3>placas</td>
 <td align="center" width="150"><h3>21</h3>proyectos para estudiantes</td>
 <td align="center" width="150"><h3>23</h3>misiones guiadas</td>

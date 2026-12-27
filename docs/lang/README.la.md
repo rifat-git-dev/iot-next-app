@@ -23,7 +23,7 @@ Partes eligit, fila pingit, programma scribit et in tabula trium dimensionum agi
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>partes cum filis</td>
+<td align="center" width="150"><h3>311</h3>partes cum filis</td>
 <td align="center" width="150"><h3>34</h3>tabulae</td>
 <td align="center" width="150"><h3>21</h3>proposita discipulorum</td>
 <td align="center" width="150"><h3>23</h3>missiones cum duce</td>

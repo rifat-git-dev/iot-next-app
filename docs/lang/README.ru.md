@@ -23,7 +23,7 @@
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>деталей со схемой</td>
+<td align="center" width="150"><h3>311</h3>деталей со схемой</td>
 <td align="center" width="150"><h3>34</h3>платы</td>
 <td align="center" width="150"><h3>21</h3>учебный проект</td>
 <td align="center" width="150"><h3>23</h3>миссии с подсказками</td>

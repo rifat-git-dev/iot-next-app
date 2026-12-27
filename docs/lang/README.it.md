@@ -23,7 +23,7 @@ Sceglie i pezzi, disegna i fili, scrive il programma e lo fa girare su una sched
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>pezzi con i collegamenti</td>
+<td align="center" width="150"><h3>311</h3>pezzi con i collegamenti</td>
 <td align="center" width="150"><h3>34</h3>schede</td>
 <td align="center" width="150"><h3>21</h3>progetti per studenti</td>
 <td align="center" width="150"><h3>23</h3>missioni guidate</td>

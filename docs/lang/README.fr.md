@@ -23,7 +23,7 @@ Il choisit les pièces, dessine les fils, écrit le programme et le fait tourner
 
 <table>
 <tr>
-<td align="center" width="150"><h3>309</h3>pièces avec leur câblage</td>
+<td align="center" width="150"><h3>311</h3>pièces avec leur câblage</td>
 <td align="center" width="150"><h3>34</h3>cartes</td>
 <td align="center" width="150"><h3>21</h3>projets d'élèves</td>
 <td align="center" width="150"><h3>23</h3>missions guidées</td>
