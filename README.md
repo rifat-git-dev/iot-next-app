@@ -15,16 +15,16 @@ It picks the parts, draws the wires, writes the program and runs it on a 3D boar
 
 <br>
 
-<img alt="Version 0.3.0" src="https://img.shields.io/badge/Version-0.3.0-00A85A?style=for-the-badge">
+<img alt="Version 0.3.1" src="https://img.shields.io/badge/Version-0.3.1-00A85A?style=for-the-badge">
 <img alt="Works offline" src="https://img.shields.io/badge/Works-offline-0B3B27?style=for-the-badge">
 <img alt="No account" src="https://img.shields.io/badge/Account-not%20needed-D21F2F?style=for-the-badge">
 <img alt="Price: free" src="https://img.shields.io/badge/Price-free-F5B81C?style=for-the-badge">
 
 <br>
 
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-windows-setup.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20128%20MB)-0078D4?style=for-the-badge"></a>
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-linux-x86_64.AppImage"><img alt="Download for Linux" height="42" src="https://img.shields.io/badge/Download-Linux%20(AppImage%2C%20134%20MB)-0B3B27?style=for-the-badge"></a>
-<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-android.apk"><img alt="Download for Android" height="42" src="https://img.shields.io/badge/Download-Android%20(APK%2C%2011%20MB)-3DDC84?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-windows-setup.exe"><img alt="Download for Windows" height="42" src="https://img.shields.io/badge/Download-Windows%20(setup%2C%20128%20MB)-0078D4?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-linux-x86_64.AppImage"><img alt="Download for Linux" height="42" src="https://img.shields.io/badge/Download-Linux%20(AppImage%2C%20134%20MB)-0B3B27?style=for-the-badge"></a>
+<a href="https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-android.apk"><img alt="Download for Android" height="42" src="https://img.shields.io/badge/Download-Android%20(APK%2C%2011%20MB)-3DDC84?style=for-the-badge"></a>
 <a href="https://rifat-git-dev.github.io/iot-next-app/"><img alt="Open the web app" height="42" src="https://img.shields.io/badge/Open-iPhone%2C%20iPad%20and%20web%20app-D21F2F?style=for-the-badge"></a>
 
 <br><br>
@@ -124,13 +124,15 @@ flowchart LR
 | **Operate what you built** | **Design a drone show** |
 | <img src="docs/img/operate.png" alt="Control panel with switches and meters" width="100%"> | <img src="docs/img/drones.png" alt="A heart made of 200 drones" width="100%"> |
 
-### New in 0.3.0
+### New in 0.3
 
 <div align="center">
 
 <img src="docs/img/sign.png" alt="A colour LED panel shows running text beside its program" width="100%">
 
 **Program an LED sign.** Type the words, pick a red P10 or a full colour HUB75 panel, and watch the text run before you buy anything
+
+**0.3.1 came out of a test on a real Android phone.** The back button goes one page back, the row of tabs follows your finger while the board runs, a page at rest saves battery, and the control panel no longer starts with a false heat alarm
 
 </div>
 
@@ -193,11 +195,11 @@ No parts, no cable and no account needed.
 
 | For | File | Size | How |
 |---|---|--:|---|
-| Windows, installer | [**IoT-NEXT-IDE-0.3.0-windows-setup.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-windows-setup.exe) | 128&nbsp;MB | Start the file. Windows 10 or 11, 64 bit |
-| Windows, without installing | [**IoT-NEXT-IDE-0.3.0-windows-portable.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-windows-portable.exe) | 117&nbsp;MB | Runs from any folder or a USB stick |
-| Linux, any | [**IoT-NEXT-IDE-0.3.0-linux-x86_64.AppImage**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-linux-x86_64.AppImage) | 134&nbsp;MB | Allow it to run, then open it |
-| Linux, Debian and Ubuntu | [**IoT-NEXT-IDE-0.3.0-linux-amd64.deb**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-linux-amd64.deb) | 108&nbsp;MB | Open it with the package installer |
-| Android | [**IoT-NEXT-IDE-0.3.0-android.apk**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.0/IoT-NEXT-IDE-0.3.0-android.apk) | 11&nbsp;MB | Allow the installation from your browser when Android asks |
+| Windows, installer | [**IoT-NEXT-IDE-0.3.1-windows-setup.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-windows-setup.exe) | 128&nbsp;MB | Start the file. Windows 10 or 11, 64 bit |
+| Windows, without installing | [**IoT-NEXT-IDE-0.3.1-windows-portable.exe**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-windows-portable.exe) | 117&nbsp;MB | Runs from any folder or a USB stick |
+| Linux, any | [**IoT-NEXT-IDE-0.3.1-linux-x86_64.AppImage**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-linux-x86_64.AppImage) | 134&nbsp;MB | Allow it to run, then open it |
+| Linux, Debian and Ubuntu | [**IoT-NEXT-IDE-0.3.1-linux-amd64.deb**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-linux-amd64.deb) | 108&nbsp;MB | Open it with the package installer |
+| Android | [**IoT-NEXT-IDE-0.3.1-android.apk**](https://github.com/rifat-git-dev/iot-next-app/releases/download/v0.3.1/IoT-NEXT-IDE-0.3.1-android.apk) | 11&nbsp;MB | Allow the installation from your browser when Android asks |
 
 Windows may say that it does not know the publisher, because the app has no paid certificate yet. Download it only from this page and compare its fingerprint below. If the fingerprint matches, choose **More info** and **Run anyway**.
 
@@ -205,11 +207,11 @@ Windows may say that it does not know the publisher, because the app has no paid
 <summary><b>Fingerprints (SHA-256)</b></summary>
 
 ```
-201cedbd301054a1483b94f627b05016e2cc1dafd59e663232e7e8d1078408c8  IoT-NEXT-IDE-0.3.0-windows-setup.exe
-e0d312c725bede51f339536be265618b2627e91b20fff24535071cfcfcae2ca2  IoT-NEXT-IDE-0.3.0-windows-portable.exe
-cf28c27dff73058d727a67d7e07538415ce06888d6be2765d191ae0625d47055  IoT-NEXT-IDE-0.3.0-linux-x86_64.AppImage
-48baba8fdffb4448c863f90fc3bfb56793fbe64ae5e9d8da0d99ca2385d68738  IoT-NEXT-IDE-0.3.0-linux-amd64.deb
-3d255e56464b937bc660bda7a6dddd0b97c420db039df9f00d41def80e82fac5  IoT-NEXT-IDE-0.3.0-android.apk
+730ffd097b7b268a938a6942873dff597e04a4a48e7bf02a6887be30ba6e5545  IoT-NEXT-IDE-0.3.1-windows-setup.exe
+b20630209769d37d89e1cf378b2cd5cd5bb0477c56fb9b6ca31921d6c6fde240  IoT-NEXT-IDE-0.3.1-windows-portable.exe
+f34416708e8ac4e835b9ddb8de76f252fccede7cd0f526ddcae298bd51d0bfa7  IoT-NEXT-IDE-0.3.1-linux-x86_64.AppImage
+d9a4904233fcfe53ab8e452e91bdf33c202c3f278f3249bd950046b80b7615f9  IoT-NEXT-IDE-0.3.1-linux-amd64.deb
+910bb38978c2e0746092dde486809cae755c51969cc38f9fe487d01c1d098c61  IoT-NEXT-IDE-0.3.1-android.apk
 ```
 
 On Windows: `Get-FileHash file.exe`. On Linux: `sha256sum file`.
@@ -240,12 +242,12 @@ These numbers come from automatic tests of this version.
 
 | Checked | Result |
 |---|---|
-| **Programs for real boards** | 1,584 of 1,584 compiled with the original compilers, for 24 boards from the Uno to the ESP32-P4 and Pico 2. The 41 new ones for LED signs were compiled for this version, the others are the same as in 0.2.0 |
-| **Core, helper and languages** | 1,277 of 1,277 checks passed |
+| **Programs for real boards** | 1,584 of 1,584 compiled with the original compilers, for 24 boards from the Uno to the ESP32-P4 and Pico 2. The 41 new ones for LED signs were compiled for this version, the others are the same as in 0.2.0. The programs did not change in 0.3.1 |
+| **Core, helper and languages** | 1,278 of 1,278 checks passed |
 | **Attacks on the app, the vault, the bridge and the board link** | 39 of 39 checks passed |
-| **Every screen in Chrome** | 17 of 17 steps on a computer, 3 of 3 on a phone |
+| **Every screen in Chrome** | 17 of 17 steps on a computer, 7 of 7 on a phone |
 | **Every screen in the engine of Safari** | iPhone and iPad sizes, upright and sideways, all passed |
-| **Packed apps** | Windows: 9 of 9 checks, and it compiled the program of a colour LED panel for the ESP32 itself. Linux: both files start on Ubuntu 24.04. Android 15 emulator: 21 of 21 checks, projects from 0.2.0 are still there after the update |
+| **Packed apps** | Windows: 9 of 9 checks, and it compiled a program for the ESP32 itself. Linux: both files start on Ubuntu 24.04. Android 15 emulator: 26 of 26 checks, projects from 0.3.0 are still there after the update |
 | **Phone control** | 7 of 7 steps by cable, Bluetooth and WiFi against a simulated board that runs the real boot programs. The page of the board passed in Chrome and in the engine of Safari |
 | **Offline** | Reloaded without a network and kept working. No request left the computer during the tests |
 
@@ -269,7 +271,7 @@ No program can promise that it can never be hacked. If you find a weakness, plea
 ## Known limits
 
 - **Not tried on real hardware yet.** The programs were translated by the real compilers and ran on the virtual board, but no board, camera, Tello or Crazyflie was connected during the tests.
-- **Phones and tablets:** Android ran on an emulator, iPhone and iPad in the engine of Safari. No real phone or tablet was used. The Mac version has not been built.
+- **Phones and tablets:** 0.3.0 was tried on one real Android phone (Android 12). 0.3.1 repairs what was found there, but has run on an emulator only so far. iPhone and iPad ran in the engine of Safari, not on a real one. The Mac version has not been built.
 - **A phone cannot translate your own program.** By cable it loads the ready-made control program, with up to 12 controls and 4 servos. For everything else it uses your computer. Phone control ran on a simulated board with the real boot programs of Uno, Nano and Mega; no real cable, adapter or Bluetooth module was tried.
 - **Small boards with a Bluetooth module** check a signature on every order, but have no room for encryption. Someone nearby could read the sensor values.
 - **The page of a WiFi board** reaches the phone without encryption. Orders and readings are protected, but use the page only in a WiFi you trust.
