@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Insértalo sobr
 Legs in {a}, {b} and {c}.|Patas en {a}, {b} y {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|El lado plano mira hacia la letra {e}. {x} en {a}, {y} en {b}, {z} en {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|El frente mira hacia la letra {e}. {x} en {a}, {y} en {b}, {z} en {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} va a una fuente de 5 V aparte, no a la placa. Une la masa de esa fuente con GND.
 {n} is for what you want to switch or measure, not for the board.|{n} es para lo que quieres encender o medir, no para la placa.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Insértalo sobre la ranura. La muesca mira hacia la fila 1 y la pata 1 va en {a}.
 Power for the chip|Corriente para el chip

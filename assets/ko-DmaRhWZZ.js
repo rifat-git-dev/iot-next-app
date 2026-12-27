@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|홈 위에 꽂�
 Legs in {a}, {b} and {c}.|다리를 {a}, {b}, {c}에.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|평평한 면이 글자 {e} 쪽을 봅니다. {x}는 {a}, {y}는 {b}, {z}는 {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|앞면이 글자 {e} 쪽을 봅니다. {x}는 {a}, {y}는 {b}, {z}는 {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n}은(는) 보드가 아니라 별도의 5 V 전원에 연결합니다. 그 전원의 접지를 GND와 이어 주세요.
 {n} is for what you want to switch or measure, not for the board.|{n}은 켜고 끄거나 재려는 것에 쓰며, 보드에는 잇지 않습니다.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|홈 위에 꽂으세요. 파인 곳이 1번 줄을 보고, 1번 다리는 {a}에 들어갑니다.
 Power for the chip|칩의 전원

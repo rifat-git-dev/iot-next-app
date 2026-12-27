@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Insere super ri
 Legs in {a}, {b} and {c}.|Crura in {a}, {b} et {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Latus planum ad litteram {e} spectat. {x} in {a}, {y} in {b}, {z} in {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Frons ad litteram {e} spectat. {x} in {a}, {y} in {b}, {z} in {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} ad fontem 5 V separatum pertinet, non ad tabulam. Terram illius fontis cum GND coniunge.
 {n} is for what you want to switch or measure, not for the board.|{n} est ad id quod accendere vel metiri vis, non ad tabulam.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Insere super rimam. Incisura ad ordinem 1 spectat, et crus 1 in {a} it.
 Power for the chip|Vis lamello

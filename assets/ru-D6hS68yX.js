@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Вставь н
 Legs in {a}, {b} and {c}.|Ножки в {a}, {b} и {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Плоская сторона смотрит на букву {e}. {x} в {a}, {y} в {b}, {z} в {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Лицевая сторона смотрит на букву {e}. {x} в {a}, {y} в {b}, {z} в {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} подключается к отдельному источнику 5 V, а не к плате. Соедините землю этого источника с GND.
 {n} is for what you want to switch or measure, not for the board.|{n} нужен для того, что ты хочешь включать или измерять, а не для платы.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Вставь над канавкой. Выемка смотрит на ряд 1, ножка 1 входит в {a}.
 Power for the chip|Питание чипа

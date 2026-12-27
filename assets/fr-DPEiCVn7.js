@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Enfonce-le au-d
 Legs in {a}, {b} and {c}.|Pattes dans {a}, {b} et {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Le côté plat regarde vers la lettre {e}. {x} dans {a}, {y} dans {b}, {z} dans {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|L'avant regarde vers la lettre {e}. {x} dans {a}, {y} dans {b}, {z} dans {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} va à une alimentation 5 V séparée, pas à la carte. Reliez la masse de cette alimentation à GND.
 {n} is for what you want to switch or measure, not for the board.|{n} est pour ce que tu veux allumer ou mesurer, pas pour la carte.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Enfonce-le au-dessus de la rainure. L'encoche regarde vers la rangée 1 et la patte 1 va dans {a}.
 Power for the chip|Alimentation de la puce

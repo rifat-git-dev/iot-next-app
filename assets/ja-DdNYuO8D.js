@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|溝をまたい
 Legs in {a}, {b} and {c}.|足を {a}、{b}、{c} へ。
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|平らな面を文字 {e} の側へ。{x} は {a}、{y} は {b}、{z} は {c}。
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|正面を文字 {e} の側へ。{x} は {a}、{y} は {b}、{z} は {c}。
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} はボードではなく別の 5 V 電源につなぎます。その電源のグランドを GND とつないでください。
 {n} is for what you want to switch or measure, not for the board.|{n} は切り替えたいものや測りたいもの用で、ボードにはつなぎません。
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|溝をまたいで差し込みます。切り欠きを 1 列目の側に向け、1 番の足を {a} へ。
 Power for the chip|チップの電源

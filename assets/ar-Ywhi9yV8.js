@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|أدخله فو
 Legs in {a}, {b} and {c}.|الأرجل في {a} و {b} و {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|الجانب المسطح نحو الحرف {e}. {x} في {a}، {y} في {b}، {z} في {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|الواجهة نحو الحرف {e}. {x} في {a}، {y} في {b}، {z} في {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|يوصل {n} بمصدر تغذية منفصل 5 V وليس باللوحة. صل أرضي هذا المصدر مع GND.
 {n} is for what you want to switch or measure, not for the board.|{n} لما تريد تشغيله أو قياسه، وليس للوحة.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|أدخله فوق الفراغ الأوسط. الثلمة نحو الصف 1، والرجل 1 في {a}.
 Power for the chip|تغذية الشريحة

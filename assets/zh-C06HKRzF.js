@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|跨过中间的
 Legs in {a}, {b} and {c}.|各脚插入 {a}、{b} 和 {c}。
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|平的一面朝向字母 {e}。{x} 在 {a}，{y} 在 {b}，{z} 在 {c}。
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|正面朝向字母 {e}。{x} 在 {a}，{y} 在 {b}，{z} 在 {c}。
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} 接单独的 5 V 电源，不接开发板。把该电源的地线与 GND 连在一起。
 {n} is for what you want to switch or measure, not for the board.|{n} 用来接你想开关或测量的东西，不接开发板。
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|跨过中间的槽插入。缺口朝向第 1 排，1 号脚插入 {a}。
 Power for the chip|芯片供电

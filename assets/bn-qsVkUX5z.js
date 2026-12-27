@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|মাঝের
 Legs in {a}, {b} and {c}.|পাগুলো {a}, {b} ও {c}-তে।
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|চ্যাপ্টা দিক {e} অক্ষরের দিকে থাকবে। {x} যাবে {a}-তে, {y} যাবে {b}-তে, {z} যাবে {c}-তে।
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|সামনের দিক {e} অক্ষরের দিকে থাকবে। {x} যাবে {a}-তে, {y} যাবে {b}-তে, {z} যাবে {c}-তে।
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} যাবে আলাদা একটি 5 V পাওয়ার সাপ্লাইতে, বোর্ডে নয়। ওই সাপ্লাইয়ের গ্রাউন্ড GND-এর সঙ্গে জুড়ে দিন।
 {n} is for what you want to switch or measure, not for the board.|{n} সেই জিনিসের জন্য যা চালু বা মাপতে চান, বোর্ডের জন্য নয়।
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|মাঝের ফাঁকের ওপর চেপে বসান। খাঁজটি ১ নম্বর সারির দিকে থাকবে, আর ১ নম্বর পা যাবে {a}-তে।
 Power for the chip|চিপের বিদ্যুৎ

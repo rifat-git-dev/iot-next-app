@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|Itulak ito sa i
 Legs in {a}, {b} and {c}.|Mga paa sa {a}, {b} at {c}.
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Nakaharap sa letrang {e} ang patag na gilid. {x} sa {a}, {y} sa {b}, {z} sa {c}.
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|Nakaharap sa letrang {e} ang harapan. {x} sa {a}, {y} sa {b}, {z} sa {c}.
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|Sa hiwalay na 5 V na supply papunta ang {n}, hindi sa board. Idugtong ang ground ng supply na iyon sa GND.
 {n} is for what you want to switch or measure, not for the board.|Ang {n} ay para sa gusto mong buksan o sukatin, hindi para sa board.
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|Itulak ito sa ibabaw ng uka. Nakaharap sa hanay 1 ang bingaw, at ang paa 1 ay sa {a}.
 Power for the chip|Kuryente para sa chip

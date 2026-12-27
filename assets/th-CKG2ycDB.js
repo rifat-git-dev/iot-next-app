@@ -741,6 +741,7 @@ Push it in over the gap, with its legs in {a}, {b}, {c} and {d}.|เสียบ
 Legs in {a}, {b} and {c}.|ขาอยู่ที่ {a}, {b} และ {c}
 The flat side looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|ด้านแบนหันไปทางตัวอักษร {e} โดย {x} ที่ {a}, {y} ที่ {b}, {z} ที่ {c}
 The front looks towards the letter {e}. {x} in {a}, {y} in {b}, {z} in {c}.|ด้านหน้าหันไปทางตัวอักษร {e} โดย {x} ที่ {a}, {y} ที่ {b}, {z} ที่ {c}
+{n} goes to a separate 5 V supply, not to the board. Join the ground of that supply to GND.|{n} ต่อเข้ากับแหล่งจ่ายไฟ 5 V แยกต่างหาก ไม่ใช่ที่บอร์ด แล้วต่อกราวด์ของแหล่งจ่ายนั้นเข้ากับ GND
 {n} is for what you want to switch or measure, not for the board.|{n} ใช้กับสิ่งที่คุณอยากเปิดปิดหรือวัด ไม่ใช่สำหรับบอร์ด
 Push it in over the gap. The notch looks towards row 1, and leg 1 goes in {a}.|เสียบคร่อมร่องกลาง ให้รอยบากหันไปทางแถว 1 และขา 1 อยู่ที่ {a}
 Power for the chip|ไฟเลี้ยงชิป
